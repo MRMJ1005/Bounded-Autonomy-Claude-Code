@@ -1,0 +1,55 @@
+2026-10-10 19:20:15.184 [info] Extension host with pid 99 started
+2026-10-10 19:20:15.203 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/43edcbe6/vscode.lock': Lock acquired.
+2026-10-10 19:20:15.563 [info] ExtensionService#_doActivateExtension formulahendry.auto-close-tag, startup: true, activationEvent: '*'
+2026-10-10 19:20:15.564 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-10-10 19:20:15.569 [info] ExtensionService#_doActivateExtension synedra.auto-run-command, startup: true, activationEvent: '*'
+2026-10-10 19:20:15.853 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-10-10 19:20:15.853 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-10-10 19:20:16.556 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-10-10 19:20:16.798 [info] Eager extensions activated
+2026-10-10 19:20:16.799 [info] ExtensionService#_doActivateExtension Anthropic.claude-code, startup: false, activationEvent: 'onStartupFinished'
+2026-10-10 19:20:16.804 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2026-10-10 19:20:16.809 [info] ExtensionService#_doActivateExtension cweijan.vscode-database-client2, startup: false, activationEvent: 'onStartupFinished'
+2026-10-10 19:20:16.809 [info] ExtensionService#_doActivateExtension dbaeumer.vscode-eslint, startup: false, activationEvent: 'onStartupFinished'
+2026-10-10 19:20:16.814 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-10-10 19:20:16.814 [info] ExtensionService#_doActivateExtension ecmel.vscode-html-css, startup: false, activationEvent: 'onStartupFinished'
+2026-10-10 19:20:16.819 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-10-10 19:20:16.819 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: false, activationEvent: 'onStartupFinished'
+2026-10-10 19:20:17.467 [warning] [Decorations] CAPPING events from decorations provider vscode.git 341
+2026-10-10 19:20:17.864 [warning] [Decorations] CAPPING events from decorations provider vscode.git 341
+2026-10-10 19:20:17.866 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-10-10 19:20:18.686 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-10-10 19:20:18.686 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-10-10 19:20:18.691 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-10-10 19:20:18.847 [warning] DiagnosticCollection with name 'eslint' does already exist.
+2026-10-10 19:20:18.861 [error] Error: Extension dbclient-jdbc not found!
+	at r.upgradeJDBC (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/cweijan.vscode-database-client2-8.4.0/out/extension.js:177276:13)
+	at r.initTreeView (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/cweijan.vscode-database-client2-8.4.0/out/extension.js:187998:8)
+	at r.init (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/cweijan.vscode-database-client2-8.4.0/out/extension.js:187995:52)
+	at _Lr (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/cweijan.vscode-database-client2-8.4.0/out/extension.js:188948:10)
+	at vy.kb (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:116:15342)
+	at vy.jb (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:116:15087)
+	at file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:116:13245
+	at async Lb.n (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:13382)
+	at async Lb.m (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:13345)
+	at async Lb.l (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:12801)
+2026-10-10 19:22:45.614 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-10-10 19:23:51.927 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-10-10 19:23:59.043 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-10-10 19:27:27.556 [warning] [Decorations] CAPPING events from decorations provider vscode.git 556
+2026-10-10 19:27:28.032 [warning] [Decorations] CAPPING events from decorations provider vscode.git 556
+2026-10-10 19:27:43.707 [error] Error: Failed to execute git
+	at t.Git._exec (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/git/dist/main.js:2:34808)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async t.Git.exec (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/git/dist/main.js:2:33931)
+	at async z.exec (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/git/dist/main.js:2:39705)
+	at async z.getRemotesGit (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/git/dist/main.js:2:63777)
+	at async z.getRemotes (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/git/dist/main.js:2:63509)
+	at async Promise.all (index 1)
+	at async O._updateModelState (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/git/dist/main.js:2:561932)
+	at async O.updateModelState (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/git/dist/main.js:2:561755)
+	at async O.run (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/git/dist/main.js:2:560969)
+	at async O.status (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/git/dist/main.js:2:540568)
+2026-10-10 19:31:52.994 [info] Extension host terminating: received terminate message from renderer
+2026-10-10 19:31:52.996 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/43edcbe6/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2026-10-10 19:31:53.034 [info] Extension host with pid 99 exiting with code 0

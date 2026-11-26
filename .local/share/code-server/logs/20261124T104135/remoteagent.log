@@ -1,0 +1,14 @@
+2026-11-24 10:41:36.058 [info] 
+
+
+
+
+2026-11-24 10:41:36.069 [info] Extension host agent started.
+2026-11-24 10:41:41.280 [info] [172.16.6.1][b7d300a2][ManagementConnection] New connection established.
+2026-11-24 10:41:45.997 [info] [172.16.6.1][e69b57a7][ExtensionHostConnection] New connection established.
+2026-11-24 10:41:46.013 [info] [172.16.6.1][e69b57a7][ExtensionHostConnection] <72> Launched Extension Host Process.
+2026-11-24 11:36:38.683 [info] [172.16.6.1][b7d300a2][ManagementConnection] The client has reconnected.
+2026-11-24 11:36:39.144 [info] [172.16.6.1][e69b57a7][ExtensionHostConnection] The client has reconnected.
+2026-11-24 11:40:05.718 [info] [172.16.6.1][b7d300a2][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2026-11-24 14:39:42.518 [info] [172.16.6.1][e69b57a7][ExtensionHostConnection] <72> Extension Host Process exited with code: 0, signal: null.
+2026-11-24 14:40:12.654 [info] [172.16.6.1][b7d300a2][ManagementConnection] The reconnection grace time of 3h has expired, so the connection will be disposed.

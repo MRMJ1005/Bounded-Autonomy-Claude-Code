@@ -1,0 +1,701 @@
+2026-11-26T07:43:13.530Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-11-26T07:43:13.530Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-11-26T07:43:13.530Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-11-26T07:43:13.537Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-11-26T07:43:13.588Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-11-26T07:43:13.591Z [DEBUG] Total LSP servers loaded: 0
+2026-11-26T07:43:13.592Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-11-26T07:43:13.592Z [DEBUG] LSP manager initialized with 0 servers
+2026-11-26T07:43:13.593Z [DEBUG] LSP server manager initialized successfully
+2026-11-26T07:43:13.593Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-11-26T07:43:13.593Z [DEBUG] [STARTUP] MCP configs loaded in 56ms
+2026-11-26T07:43:13.664Z [DEBUG] [STARTUP] Running setup()...
+2026-11-26T07:43:13.704Z [DEBUG] Stats cache is up to date
+2026-11-26T07:43:13.806Z [DEBUG] Loading skills from: managed=/etc/claude-code/.claude/skills, user=/voc/work/.claude/skills, project=[/voc/work/cd14715-claude-code-classroom/project/starter/.claude/skills]
+2026-11-26T07:43:13.824Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-11-26T07:43:13.886Z [DEBUG] Writing to temp file: /voc/work/.claude/todos/4e92c826-c07a-4957-936d-4e5b6e3c3e9c-agent-4e92c826-c07a-4957-936d-4e5b6e3c3e9c.json.tmp.15297.1795678993886
+2026-11-26T07:43:13.905Z [DEBUG] Temp file written successfully, size: 2 bytes
+2026-11-26T07:43:13.905Z [DEBUG] Renaming /voc/work/.claude/todos/4e92c826-c07a-4957-936d-4e5b6e3c3e9c-agent-4e92c826-c07a-4957-936d-4e5b6e3c3e9c.json.tmp.15297.1795678993886 to /voc/work/.claude/todos/4e92c826-c07a-4957-936d-4e5b6e3c3e9c-agent-4e92c826-c07a-4957-936d-4e5b6e3c3e9c.json
+2026-11-26T07:43:13.910Z [DEBUG] File /voc/work/.claude/todos/4e92c826-c07a-4957-936d-4e5b6e3c3e9c-agent-4e92c826-c07a-4957-936d-4e5b6e3c3e9c.json written atomically
+2026-11-26T07:43:13.935Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-11-26T07:43:13.935Z [DEBUG] Total plugin skills loaded: 0
+2026-11-26T07:43:13.935Z [DEBUG] Total plugin commands loaded: 0
+2026-11-26T07:43:13.935Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-11-26T07:43:13.988Z [DEBUG] [STARTUP] setup() completed in 324ms
+2026-11-26T07:43:13.988Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-11-26T07:43:14.010Z [DEBUG] Total plugin agents loaded: 0
+2026-11-26T07:43:14.010Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, legacy commands: 0)
+2026-11-26T07:43:14.085Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.15297.1795678994085
+2026-11-26T07:43:14.086Z [DEBUG] Preserving file permissions: 100600
+2026-11-26T07:43:14.108Z [DEBUG] Temp file written successfully, size: 6055 bytes
+2026-11-26T07:43:14.113Z [DEBUG] Applied original permissions to temp file
+2026-11-26T07:43:14.113Z [DEBUG] Renaming /voc/work/.claude.json.tmp.15297.1795678994085 to /voc/work/.claude.json
+2026-11-26T07:43:14.125Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-11-26T07:43:14.141Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills
+2026-11-26T07:43:14.151Z [DEBUG] [STARTUP] Commands and agents loaded in 163ms
+2026-11-26T07:43:14.168Z [DEBUG] MCP server "github": Starting connection with timeout of 30000ms
+2026-11-26T07:43:14.203Z [DEBUG] MCP server "eslint": Starting connection with timeout of 30000ms
+2026-11-26T07:43:14.836Z [DEBUG] Git remote URL: https://github.com/udacity/cd14715-claude-code-classroom
+2026-11-26T07:43:14.836Z [DEBUG] Parsed repository: udacity/cd14715-claude-code-classroom from https://github.com/udacity/cd14715-claude-code-classroom
+2026-11-26T07:43:14.836Z [DEBUG] Parsed repository: udacity/cd14715-claude-code-classroom from URL: https://github.com/udacity/cd14715-claude-code-classroom
+2026-11-26T07:43:14.836Z [DEBUG] Path /voc/work/cd14715-claude-code-classroom/project/starter already tracked for repo udacity/cd14715-claude-code-classroom
+2026-11-26T07:43:15.080Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2026-11-26T07:43:15.081Z [DEBUG] Looking for shell config file: /voc/work/.bashrc
+2026-11-26T07:43:15.082Z [DEBUG] Snapshots directory: /voc/work/.claude/shell-snapshots
+2026-11-26T07:43:15.087Z [DEBUG] Creating snapshot at: /voc/work/.claude/shell-snapshots/snapshot-bash-1795678995082-f7g21i.sh
+2026-11-26T07:43:15.088Z [DEBUG] Shell binary exists: true
+2026-11-26T07:43:15.088Z [DEBUG] Execution timeout: 10000ms
+2026-11-26T07:43:15.121Z [DEBUG] Ripgrep first use test: PASSED (mode=builtin, path=/voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/vendor/ripgrep/x64-linux/rg)
+2026-11-26T07:43:15.160Z [DEBUG] Watching for changes in skill directories: /voc/work/cd14715-claude-code-classroom/project/starter/.claude/skills...
+2026-11-26T07:43:15.307Z [DEBUG] Getting matching hook commands for SubagentStart with query: Explore
+2026-11-26T07:43:15.307Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:15.308Z [DEBUG] Matched 0 unique hooks for query "Explore" (0 before deduplication)
+2026-11-26T07:43:15.308Z [DEBUG] Getting matching hook commands for SubagentStart with query: Plan
+2026-11-26T07:43:15.308Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:15.308Z [DEBUG] Matched 0 unique hooks for query "Plan" (0 before deduplication)
+2026-11-26T07:43:15.308Z [DEBUG] Getting matching hook commands for SubagentStart with query: Bash
+2026-11-26T07:43:15.308Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:15.308Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T07:43:15.601Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:15.601Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:15.684Z [DEBUG] Skills and commands included in Skill tool:
+2026-11-26T07:43:15.786Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:15.801Z [DEBUG] Shell snapshot created successfully (2035 bytes)
+2026-11-26T07:43:16.350Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:16.364Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:16.429Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:18.217Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T07:43:18.217Z [DEBUG] executePreToolHooks called for tool: Read
+2026-11-26T07:43:18.218Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T07:43:18.218Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:18.218Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T07:43:18.218Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-11-26T07:43:18.218Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:18.218Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:43:18.271Z [DEBUG] executePreToolHooks called for tool: Read
+2026-11-26T07:43:18.271Z [DEBUG] executePreToolHooks called for tool: Read
+2026-11-26T07:43:18.272Z [DEBUG] executePreToolHooks called for tool: Read
+2026-11-26T07:43:18.273Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-11-26T07:43:18.273Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:18.273Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:43:18.274Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-11-26T07:43:18.274Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:18.274Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:43:18.274Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-11-26T07:43:18.274Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:18.274Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:43:18.723Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T07:43:18.723Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T07:43:18.727Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T07:43:18.727Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:18.727Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T07:43:18.728Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T07:43:18.728Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:18.728Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T07:43:18.773Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:18.894Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:18.987Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:19.076Z [ERROR] Error: Error: 1P event logging: 60 events failed to export
+    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)
+    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)
+2026-11-26T07:43:19.315Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:19.490Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:19.506Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:19.597Z [ERROR] MCP server "github" Server stderr: GitHub MCP Server running on stdio
+2026-11-26T07:43:19.607Z [DEBUG] MCP server "github": Successfully connected to stdio server in 5442ms
+2026-11-26T07:43:19.608Z [DEBUG] MCP server "github": Connection established with capabilities: {"hasTools":true,"hasPrompts":false,"hasResources":false,"serverVersion":{"name":"github-mcp-server","version":"0.6.2"}}
+2026-11-26T07:43:20.432Z [DEBUG] executePreToolHooks called for tool: Read
+2026-11-26T07:43:20.432Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-11-26T07:43:20.432Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:20.432Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:43:20.464Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T07:43:20.464Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T07:43:20.464Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:20.464Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T07:43:20.511Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:20.568Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:20.768Z [ERROR] MCP server "eslint" Server stderr: node:internal/modules/cjs/loader:1219
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module 'ajv'
+Require stack:
+- /voc/work/.npm/_npx/917ffaa823e769de/node_modules/ajv-formats/dist/limit.js
+- /voc/work/.npm/_npx/917ffaa823e769de/node_modules/ajv-formats/dist/index.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1219:15)
+    at Module._load (node:internal/modules/cjs/loader:1045:27)
+    at TracingChannel.traceSync (node:diagnostics_channel:315:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:215:24)
+    at Module.require (node:internal/modules/cjs/loader:1304:12)
+    at require (node:internal/modules/helpers:123:16)
+    at Object.<anonymous> (/voc/work/.npm/_npx/917ffaa823e769de/node_modules/ajv-formats/dist/limit.js:4:15)
+    at Module._compile (node:internal/modules/cjs/loader:1467:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1551:10)
+    at Module.load (node:internal/modules/cjs/loader:1282:32) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/ajv-formats/dist/limit.js',
+    '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/ajv-formats/dist/index.js'
+  ]
+}
+
+Node.js v22.4.1
+2026-11-26T07:43:20.788Z [ERROR] MCP server "eslint" Server stderr: npm notice
+npm notice New major version of npm available! 10.9.4 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+2026-11-26T07:43:20.813Z [DEBUG] MCP server "eslint": Connection failed after 6612ms: MCP error -32000: Connection closed
+2026-11-26T07:43:20.813Z [ERROR] MCP server "eslint" Connection failed: MCP error -32000: Connection closed
+2026-11-26T07:43:20.832Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-11-26T07:43:20.840Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2026-11-26T07:43:20.840Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:20.840Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2026-11-26T07:43:20.841Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:20.861Z [DEBUG] Total plugin output styles loaded: 0
+2026-11-26T07:43:20.892Z [DEBUG] Added session hook for event Stop in session 4e92c826-c07a-4957-936d-4e5b6e3c3e9c
+2026-11-26T07:43:20.895Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T07:43:20.895Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T07:43:20.895Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T07:43:20.895Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T07:43:20.900Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-11-26T07:43:20.900Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:20.900Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-11-26T07:43:20.903Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:21.077Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:21.199Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:21.615Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:21.905Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T07:43:21.905Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T07:43:21.905Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:21.905Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T07:43:21.943Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:21.985Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T07:43:21.985Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T07:43:21.985Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T07:43:21.985Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T07:43:21.985Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:21.985Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T07:43:21.985Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T07:43:21.985Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:21.985Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T07:43:21.986Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T07:43:21.986Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:21.986Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T07:43:22.132Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:22.515Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:22.664Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:23.813Z [DEBUG] executePreToolHooks called for tool: mcp__github__get_pull_request
+2026-11-26T07:43:23.814Z [DEBUG] Getting matching hook commands for PreToolUse with query: mcp__github__get_pull_request
+2026-11-26T07:43:23.814Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:23.814Z [DEBUG] Matched 0 unique hooks for query "mcp__github__get_pull_request" (0 before deduplication)
+2026-11-26T07:43:23.816Z [DEBUG] MCP server "github": Calling MCP tool: get_pull_request
+2026-11-26T07:43:24.362Z [DEBUG] MCP server "github": Tool 'get_pull_request' completed successfully in 546ms
+2026-11-26T07:43:24.365Z [DEBUG] Getting matching hook commands for PostToolUse with query: mcp__github__get_pull_request
+2026-11-26T07:43:24.365Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:24.365Z [DEBUG] Matched 0 unique hooks for query "mcp__github__get_pull_request" (0 before deduplication)
+2026-11-26T07:43:24.441Z [DEBUG] executePreToolHooks called for tool: mcp__github__get_pull_request_files
+2026-11-26T07:43:24.441Z [DEBUG] Getting matching hook commands for PreToolUse with query: mcp__github__get_pull_request_files
+2026-11-26T07:43:24.441Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:24.441Z [DEBUG] Matched 0 unique hooks for query "mcp__github__get_pull_request_files" (0 before deduplication)
+2026-11-26T07:43:24.442Z [DEBUG] MCP server "github": Calling MCP tool: get_pull_request_files
+2026-11-26T07:43:24.514Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-11-26T07:43:24.514Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:24.514Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-11-26T07:43:24.647Z [ERROR] "Error: Error: 1P event logging: 71 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:43:24.647Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 71 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 71 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:43:24.768Z [DEBUG] MCP server "github": Tool 'get_pull_request_files' completed successfully in 326ms
+2026-11-26T07:43:24.770Z [DEBUG] Getting matching hook commands for PostToolUse with query: mcp__github__get_pull_request_files
+2026-11-26T07:43:24.770Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:24.770Z [DEBUG] Matched 0 unique hooks for query "mcp__github__get_pull_request_files" (0 before deduplication)
+2026-11-26T07:43:24.809Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T07:43:24.809Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T07:43:24.809Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T07:43:24.809Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T07:43:24.814Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:25.092Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-11-26T07:43:25.092Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:25.092Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-11-26T07:43:25.185Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-11-26T07:43:25.185Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:25.185Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-11-26T07:43:25.361Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:26.693Z [DEBUG] executePreToolHooks called for tool: mcp__github__get_file_contents
+2026-11-26T07:43:26.694Z [DEBUG] Getting matching hook commands for PreToolUse with query: mcp__github__get_file_contents
+2026-11-26T07:43:26.694Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:26.694Z [DEBUG] Matched 0 unique hooks for query "mcp__github__get_file_contents" (0 before deduplication)
+2026-11-26T07:43:26.696Z [DEBUG] MCP server "github": Calling MCP tool: get_file_contents
+2026-11-26T07:43:26.798Z [DEBUG] MCP server "github": Tool 'get_file_contents' failed after 0s: MCP error -32603: Not Found: Resource not found: No commit found for the ref fix/weights-option-type
+2026-11-26T07:43:26.798Z [ERROR] "McpError: McpError: MCP error -32603: Not Found: Resource not found: No commit found for the ref fix/weights-option-type\n    at q9.fromError (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1681:17407)\n    at x51._onresponse (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1681:28198)\n    at _transport.onmessage (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1681:23477)\n    at IZ0.processReadBuffer (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1690:2000)\n    at Socket.<anonymous> (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1690:1366)\n    at Socket.emit (node:events:520:28)\n    at Socket.emit (node:domain:488:12)\n    at addChunk (node:internal/streams/readable:559:12)\n    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)\n    at Readable.push (node:internal/streams/readable:390:5)"
+2026-11-26T07:43:26.799Z [DEBUG] Getting matching hook commands for PostToolUseFailure with query: mcp__github__get_file_contents
+2026-11-26T07:43:26.799Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:26.799Z [DEBUG] Matched 0 unique hooks for query "mcp__github__get_file_contents" (0 before deduplication)
+2026-11-26T07:43:26.836Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T07:43:26.836Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T07:43:26.836Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T07:43:26.836Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T07:43:26.839Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:27.405Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:28.543Z [DEBUG] executePreToolHooks called for tool: mcp__github__get_file_contents
+2026-11-26T07:43:28.544Z [DEBUG] Getting matching hook commands for PreToolUse with query: mcp__github__get_file_contents
+2026-11-26T07:43:28.544Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:28.544Z [DEBUG] Matched 0 unique hooks for query "mcp__github__get_file_contents" (0 before deduplication)
+2026-11-26T07:43:28.546Z [DEBUG] MCP server "github": Calling MCP tool: get_file_contents
+2026-11-26T07:43:28.719Z [DEBUG] MCP server "github": Tool 'get_file_contents' completed successfully in 173ms
+2026-11-26T07:43:29.175Z [DEBUG] Persisted tool result to /voc/work/.claude/projects/-voc-work-cd14715-claude-code-classroom-project-starter/4e92c826-c07a-4957-936d-4e5b6e3c3e9c/tool-results/mcp-github-get_file_contents-1795679009108.txt (81.8KB)
+2026-11-26T07:43:29.182Z [DEBUG] Getting matching hook commands for PostToolUse with query: mcp__github__get_file_contents
+2026-11-26T07:43:29.182Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:29.182Z [DEBUG] Matched 0 unique hooks for query "mcp__github__get_file_contents" (0 before deduplication)
+2026-11-26T07:43:29.236Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T07:43:29.236Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T07:43:29.236Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T07:43:29.236Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T07:43:29.241Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:29.798Z [ERROR] "Error: Error: 1P event logging: 39 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:43:29.798Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 39 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 39 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:43:29.867Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:31.033Z [DEBUG] executePreToolHooks called for tool: Read
+2026-11-26T07:43:31.033Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-11-26T07:43:31.033Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:31.033Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:43:31.064Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-11-26T07:43:31.064Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:31.064Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:43:31.132Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T07:43:31.132Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T07:43:31.132Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T07:43:31.132Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T07:43:31.140Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:31.719Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:33.213Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T07:43:33.214Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T07:43:33.214Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:33.214Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T07:43:33.315Z [DEBUG] tree-sitter: loaded from disk
+2026-11-26T07:43:33.348Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:33.946Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:34.116Z [DEBUG] "Permission suggestions for Bash: [\n  {\n    \"type\": \"addRules\",\n    \"rules\": [\n      {\n        \"toolName\": \"Bash\",\n        \"ruleContent\": \"cat:*\"\n      }\n    ],\n    \"behavior\": \"allow\",\n    \"destination\": \"localSettings\"\n  }\n]"
+2026-11-26T07:43:34.205Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T07:43:34.205Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T07:43:34.205Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T07:43:34.205Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T07:43:34.214Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:34.741Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:36.067Z [ERROR] "Error: Error: 1P event logging: 34 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:43:36.067Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 34 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 34 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:43:47.640Z [DEBUG] executePreToolHooks called for tool: Task
+2026-11-26T07:43:47.640Z [DEBUG] executePreToolHooks called for tool: Task
+2026-11-26T07:43:47.640Z [DEBUG] executePreToolHooks called for tool: Task
+2026-11-26T07:43:47.641Z [DEBUG] Getting matching hook commands for PreToolUse with query: Task
+2026-11-26T07:43:47.641Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:47.641Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:43:47.641Z [DEBUG] Getting matching hook commands for PreToolUse with query: Task
+2026-11-26T07:43:47.641Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:47.641Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:43:47.641Z [DEBUG] Getting matching hook commands for PreToolUse with query: Task
+2026-11-26T07:43:47.641Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:47.641Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:43:47.691Z [DEBUG] Getting matching hook commands for SubagentStart with query: code-quality-analyzer
+2026-11-26T07:43:47.691Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:47.691Z [DEBUG] Matched 0 unique hooks for query "code-quality-analyzer" (0 before deduplication)
+2026-11-26T07:43:47.711Z [DEBUG] Getting matching hook commands for SubagentStart with query: test-coverage-analyzer
+2026-11-26T07:43:47.711Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:47.711Z [DEBUG] Matched 0 unique hooks for query "test-coverage-analyzer" (0 before deduplication)
+2026-11-26T07:43:47.729Z [DEBUG] Getting matching hook commands for SubagentStart with query: refactoring-suggester
+2026-11-26T07:43:47.729Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:47.729Z [DEBUG] Matched 0 unique hooks for query "refactoring-suggester" (0 before deduplication)
+2026-11-26T07:43:47.778Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:47.812Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:47.861Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:48.358Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:48.393Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:48.460Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:49.513Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:49.536Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:50.015Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:50.119Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:50.944Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:43:50.944Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:43:50.944Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:50.944Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:51.038Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:43:51.038Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:43:51.038Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:51.038Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:51.179Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:43:51.179Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:43:51.179Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:43:51.180Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:43:51.180Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:51.180Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:51.180Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:43:51.180Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:51.180Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:51.180Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:43:51.180Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:51.180Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:51.895Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:43:51.895Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:51.895Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:51.917Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:43:51.918Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:51.918Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:52.607Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:43:52.607Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:52.607Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:52.675Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:52.728Z [ERROR] "Error: Error: 1P event logging: 74 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:43:52.729Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 74 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 74 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:43:53.346Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:53.459Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:43:53.459Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:53.459Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:53.499Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:54.000Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:54.906Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:43:54.907Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:43:54.907Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:54.907Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:54.907Z [DEBUG] executePreToolHooks called for tool: Read
+2026-11-26T07:43:54.907Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-11-26T07:43:54.907Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:54.907Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:43:54.926Z [ERROR] "Error: Error: EISDIR: illegal operation on a directory, read\n    at Module.readFileSync (node:fs:442:20)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:9:457\n    at QK (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:8:33658)\n    at Object.readFileSync (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:9:426)\n    at UsB (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:4876:23151)\n    at Object.call (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1681:942)\n    at LG7 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:3438:26195)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+2026-11-26T07:43:54.929Z [DEBUG] Getting matching hook commands for PostToolUseFailure with query: Read
+2026-11-26T07:43:54.929Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:54.929Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:43:55.228Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:43:55.228Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:43:55.228Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:55.228Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:57.252Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:43:57.252Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:57.252Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:57.274Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:43:57.274Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:57.274Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:57.292Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:43:57.292Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:57.292Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:57.326Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:57.351Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:57.376Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:57.757Z [ERROR] "Error: Error: 1P event logging: 61 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:43:57.757Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 61 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 61 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:43:57.846Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:57.887Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:57.942Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:58.636Z [DEBUG] executePreToolHooks called for tool: Read
+2026-11-26T07:43:58.636Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-11-26T07:43:58.636Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:58.636Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:43:58.638Z [ERROR] "Error: Error: EISDIR: illegal operation on a directory, read\n    at Module.readFileSync (node:fs:442:20)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:9:457\n    at QK (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:8:33658)\n    at Object.readFileSync (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:9:426)\n    at UsB (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:4876:23151)\n    at Object.call (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1681:942)\n    at LG7 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:3438:26195)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+2026-11-26T07:43:58.639Z [DEBUG] Getting matching hook commands for PostToolUseFailure with query: Read
+2026-11-26T07:43:58.639Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:58.639Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:43:58.683Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:58.771Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:43:58.771Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:43:58.771Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:58.771Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:58.808Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:43:58.808Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:43:58.808Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:58.808Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:58.848Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:43:58.848Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:58.848Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:58.884Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:43:58.884Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:43:58.884Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:43:58.911Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:58.930Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:43:59.151Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:59.461Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:43:59.567Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:00.800Z [DEBUG] executePreToolHooks called for tool: Grep
+2026-11-26T07:44:00.801Z [DEBUG] Getting matching hook commands for PreToolUse with query: Grep
+2026-11-26T07:44:00.801Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:00.801Z [DEBUG] Matched 0 unique hooks for query "Grep" (0 before deduplication)
+2026-11-26T07:44:00.891Z [DEBUG] Getting matching hook commands for PostToolUse with query: Grep
+2026-11-26T07:44:00.891Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:00.891Z [DEBUG] Matched 0 unique hooks for query "Grep" (0 before deduplication)
+2026-11-26T07:44:00.918Z [DEBUG] executePreToolHooks called for tool: Grep
+2026-11-26T07:44:00.918Z [DEBUG] Getting matching hook commands for PreToolUse with query: Grep
+2026-11-26T07:44:00.918Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:00.919Z [DEBUG] Matched 0 unique hooks for query "Grep" (0 before deduplication)
+2026-11-26T07:44:00.968Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:01.132Z [DEBUG] Getting matching hook commands for PostToolUse with query: Grep
+2026-11-26T07:44:01.132Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:01.132Z [DEBUG] Matched 0 unique hooks for query "Grep" (0 before deduplication)
+2026-11-26T07:44:01.173Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:01.470Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:01.666Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:01.892Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-11-26T07:44:01.892Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:01.892Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-11-26T07:44:01.894Z [DEBUG] Getting matching hook commands for PostToolUse with query: Task
+2026-11-26T07:44:01.894Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:01.894Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:44:03.605Z [ERROR] "Error: Error: 1P event logging: 74 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:44:03.605Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 74 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 74 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:44:04.545Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-11-26T07:44:04.546Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:04.546Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-11-26T07:44:04.548Z [DEBUG] Getting matching hook commands for PostToolUse with query: Task
+2026-11-26T07:44:04.548Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:04.548Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:44:05.136Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-11-26T07:44:05.136Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:05.136Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-11-26T07:44:05.138Z [DEBUG] Getting matching hook commands for PostToolUse with query: Task
+2026-11-26T07:44:05.138Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:05.138Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:44:05.192Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T07:44:05.192Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T07:44:05.192Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T07:44:05.192Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T07:44:05.195Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:05.772Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:09.569Z [ERROR] "Error: Error: 1P event logging: 15 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:44:09.570Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 15 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 15 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:44:20.398Z [DEBUG] executePreToolHooks called for tool: Task
+2026-11-26T07:44:20.398Z [DEBUG] executePreToolHooks called for tool: Task
+2026-11-26T07:44:20.398Z [DEBUG] executePreToolHooks called for tool: Task
+2026-11-26T07:44:20.399Z [DEBUG] Getting matching hook commands for PreToolUse with query: Task
+2026-11-26T07:44:20.399Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:20.399Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:44:20.399Z [DEBUG] Getting matching hook commands for PreToolUse with query: Task
+2026-11-26T07:44:20.399Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:20.399Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:44:20.399Z [DEBUG] Getting matching hook commands for PreToolUse with query: Task
+2026-11-26T07:44:20.399Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:20.399Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:44:20.463Z [DEBUG] Getting matching hook commands for SubagentStart with query: code-quality-analyzer
+2026-11-26T07:44:20.463Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:20.463Z [DEBUG] Matched 0 unique hooks for query "code-quality-analyzer" (0 before deduplication)
+2026-11-26T07:44:20.483Z [DEBUG] Getting matching hook commands for SubagentStart with query: test-coverage-analyzer
+2026-11-26T07:44:20.483Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:20.483Z [DEBUG] Matched 0 unique hooks for query "test-coverage-analyzer" (0 before deduplication)
+2026-11-26T07:44:20.502Z [DEBUG] Getting matching hook commands for SubagentStart with query: refactoring-suggester
+2026-11-26T07:44:20.502Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:20.502Z [DEBUG] Matched 0 unique hooks for query "refactoring-suggester" (0 before deduplication)
+2026-11-26T07:44:20.543Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:20.573Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:20.611Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:21.078Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:21.148Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:21.184Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:22.162Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:22.257Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:22.761Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:22.766Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:22.985Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:44:22.986Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:44:22.986Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:22.986Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:23.106Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:44:23.106Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:23.106Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:23.164Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:23.478Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:44:23.478Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:44:23.478Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:23.478Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:23.526Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:44:23.526Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:23.526Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:23.563Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:23.644Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:24.218Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:25.025Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:44:25.025Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:44:25.025Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:44:25.025Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:25.025Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:25.025Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:44:25.025Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:25.025Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:25.107Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:44:25.107Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:25.107Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:25.130Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:44:25.130Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:25.130Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:25.134Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:44:25.135Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:44:25.135Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:25.135Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:25.193Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:44:25.193Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:25.193Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:25.225Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:25.243Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:25.432Z [ERROR] "Error: Error: 1P event logging: 116 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:44:25.432Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 116 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 116 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:44:25.704Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:25.771Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:27.052Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:44:27.052Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:44:27.052Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:27.052Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:27.097Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:44:27.097Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:27.097Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:27.147Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:27.159Z [DEBUG] executePreToolHooks called for tool: Read
+2026-11-26T07:44:27.160Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-11-26T07:44:27.160Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:27.160Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:44:27.162Z [ERROR] "Error: Error: EISDIR: illegal operation on a directory, read\n    at Module.readFileSync (node:fs:442:20)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:9:457\n    at QK (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:8:33658)\n    at Object.readFileSync (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:9:426)\n    at UsB (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:4876:23151)\n    at Object.call (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1681:942)\n    at LG7 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:3438:26195)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+2026-11-26T07:44:27.163Z [DEBUG] Getting matching hook commands for PostToolUseFailure with query: Read
+2026-11-26T07:44:27.163Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:27.163Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:44:27.211Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:27.703Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:27.806Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:30.553Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-11-26T07:44:30.553Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:30.553Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-11-26T07:44:30.556Z [DEBUG] Getting matching hook commands for PostToolUse with query: Task
+2026-11-26T07:44:30.556Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:30.556Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:44:31.981Z [ERROR] "Error: Error: 1P event logging: 31 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:44:31.981Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 31 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 31 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:44:33.349Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-11-26T07:44:33.349Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:33.349Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-11-26T07:44:33.351Z [DEBUG] Getting matching hook commands for PostToolUse with query: Task
+2026-11-26T07:44:33.351Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:33.352Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:44:38.380Z [ERROR] "Error: Error: 1P event logging: 3 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:44:38.381Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 3 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 3 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:44:41.629Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-11-26T07:44:41.629Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:41.629Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-11-26T07:44:41.631Z [DEBUG] Getting matching hook commands for PostToolUse with query: Task
+2026-11-26T07:44:41.631Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:41.631Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:44:41.679Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T07:44:41.679Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T07:44:41.679Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T07:44:41.679Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T07:44:41.683Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:42.324Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:46.656Z [ERROR] "Error: Error: 1P event logging: 12 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:44:46.656Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 12 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 12 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:44:49.301Z [DEBUG] executePreToolHooks called for tool: Task
+2026-11-26T07:44:49.302Z [DEBUG] Getting matching hook commands for PreToolUse with query: Task
+2026-11-26T07:44:49.302Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:49.302Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:44:49.324Z [DEBUG] Getting matching hook commands for SubagentStart with query: test-coverage-analyzer
+2026-11-26T07:44:49.324Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:49.324Z [DEBUG] Matched 0 unique hooks for query "test-coverage-analyzer" (0 before deduplication)
+2026-11-26T07:44:49.373Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:49.950Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:52.666Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:44:52.666Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:44:52.666Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:44:52.666Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:44:52.666Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:52.666Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:52.666Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:44:52.666Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:52.666Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:52.666Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:44:52.666Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:52.666Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:53.413Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:44:53.413Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:53.413Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:53.437Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:44:53.437Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:53.437Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:53.444Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:44:53.444Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:53.444Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:53.585Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:44:54.099Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:44:54.386Z [ERROR] "Error: Error: 1P event logging: 35 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:44:54.386Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 35 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 35 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:44:56.303Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:44:56.303Z [DEBUG] executePreToolHooks called for tool: Grep
+2026-11-26T07:44:56.303Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:44:56.303Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:56.303Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:44:56.303Z [DEBUG] Getting matching hook commands for PreToolUse with query: Grep
+2026-11-26T07:44:56.303Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:56.303Z [DEBUG] Matched 0 unique hooks for query "Grep" (0 before deduplication)
+2026-11-26T07:44:56.395Z [DEBUG] Getting matching hook commands for PostToolUse with query: Grep
+2026-11-26T07:44:56.395Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:44:56.395Z [DEBUG] Matched 0 unique hooks for query "Grep" (0 before deduplication)
+2026-11-26T07:45:00.273Z [ERROR] "Error: Error: 1P event logging: 8 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:45:00.273Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 8 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 8 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:45:03.988Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:45:03.988Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:45:03.988Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:45:04.030Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:45:04.626Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:45:05.387Z [DEBUG] executePreToolHooks called for tool: Read
+2026-11-26T07:45:05.388Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-11-26T07:45:05.388Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:45:05.388Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:45:05.390Z [ERROR] "Error: Error: EISDIR: illegal operation on a directory, read\n    at Module.readFileSync (node:fs:442:20)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:9:457\n    at QK (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:8:33658)\n    at Object.readFileSync (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:9:426)\n    at UsB (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:4876:23151)\n    at Object.call (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1681:942)\n    at LG7 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:3438:26195)\n    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)"
+2026-11-26T07:45:05.391Z [DEBUG] Getting matching hook commands for PostToolUseFailure with query: Read
+2026-11-26T07:45:05.391Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:45:05.391Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:45:05.431Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:45:06.006Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:45:06.854Z [DEBUG] executePreToolHooks called for tool: Glob
+2026-11-26T07:45:06.855Z [DEBUG] Getting matching hook commands for PreToolUse with query: Glob
+2026-11-26T07:45:06.855Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:45:06.855Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:45:06.892Z [DEBUG] Getting matching hook commands for PostToolUse with query: Glob
+2026-11-26T07:45:06.892Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:45:06.892Z [DEBUG] Matched 0 unique hooks for query "Glob" (0 before deduplication)
+2026-11-26T07:45:06.943Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:45:07.489Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:45:09.011Z [ERROR] "Error: Error: 1P event logging: 37 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:45:09.011Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 37 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 37 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:45:09.839Z [DEBUG] executePreToolHooks called for tool: Read
+2026-11-26T07:45:09.840Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-11-26T07:45:09.840Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:45:09.840Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:45:09.867Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-11-26T07:45:09.867Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:45:09.867Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-11-26T07:45:09.963Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:45:10.484Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:45:14.277Z [DEBUG] Getting matching hook commands for SubagentStop with query: undefined
+2026-11-26T07:45:14.277Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:45:14.277Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-11-26T07:45:14.280Z [DEBUG] Getting matching hook commands for PostToolUse with query: Task
+2026-11-26T07:45:14.280Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:45:14.280Z [DEBUG] Matched 0 unique hooks for query "Task" (0 before deduplication)
+2026-11-26T07:45:14.332Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T07:45:14.332Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T07:45:14.332Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T07:45:14.332Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T07:45:14.339Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:45:14.817Z [ERROR] "Error: Error: 1P event logging: 27 events failed to export\n    at Ki1.queueFailedEvents (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1994)\n    at async Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1151)"
+2026-11-26T07:45:14.817Z [ERROR] "Error: Error: {\"stack\":\"Error: Failed to export 27 events\\n    at Ki1.doExport (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:262:1253)\",\"message\":\"Failed to export 27 events\",\"name\":\"Error\"}\n    at HK0.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:1879:34862)\n    at jc1.error (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:10434)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:41459\n    at tv3 (file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:256:42005)\n    at file:///voc/work/cd14715-claude-code-classroom/node_modules/@anthropic-ai/claude-agent-sdk/cli.js:257:20245"
+2026-11-26T07:45:14.972Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:45:52.053Z [DEBUG] executePreToolHooks called for tool: StructuredOutput
+2026-11-26T07:45:52.053Z [DEBUG] Getting matching hook commands for PreToolUse with query: StructuredOutput
+2026-11-26T07:45:52.053Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:45:52.053Z [DEBUG] Matched 0 unique hooks for query "StructuredOutput" (0 before deduplication)
+2026-11-26T07:45:52.057Z [DEBUG] Getting matching hook commands for PostToolUse with query: StructuredOutput
+2026-11-26T07:45:52.057Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:45:52.057Z [DEBUG] Matched 0 unique hooks for query "StructuredOutput" (0 before deduplication)
+2026-11-26T07:45:52.102Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T07:45:52.102Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T07:45:52.102Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T07:45:52.102Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T07:45:52.105Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T07:45:52.634Z [DEBUG] Stream started - received first chunk
+2026-11-26T07:45:52.745Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2026-11-26T07:45:52.745Z [DEBUG] Found 2 hook matchers in settings
+2026-11-26T07:45:52.745Z [DEBUG] Matched 1 unique hooks for query "no match query" (1 before deduplication)
+2026-11-26T07:45:52.751Z [DEBUG] Getting matching hook commands for SessionEnd with query: other
+2026-11-26T07:45:52.751Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T07:45:52.751Z [DEBUG] Matched 0 unique hooks for query "other" (0 before deduplication)

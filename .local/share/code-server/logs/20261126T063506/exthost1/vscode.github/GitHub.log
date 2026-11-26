@@ -1,0 +1,2 @@
+2026-11-26 06:35:21.700 [info] Log level: Info
+2026-11-26 06:35:26.192 [warning] [GitHubBranchProtectionProvider][updateRepositoryBranchProtection] Failed to update repository branch protection: No GitHub authentication session available.

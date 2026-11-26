@@ -1,0 +1,15 @@
+{"debug":"Starting connection with timeout of 30000ms","timestamp":"2026-11-26T08:43:46.862Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Successfully connected to ws-ide server in 102ms","timestamp":"2026-11-26T08:43:46.958Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Connection established with capabilities: {\"hasTools\":true,\"hasPrompts\":false,\"hasResources\":false,\"serverVersion\":{\"name\":\"Claude Code code-server MCP\",\"version\":\"1.0.108\"}}","timestamp":"2026-11-26T08:43:46.958Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Calling MCP tool: closeAllDiffTabs","timestamp":"2026-11-26T08:44:34.808Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Tool 'closeAllDiffTabs' completed successfully in 46ms","timestamp":"2026-11-26T08:44:34.854Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Calling MCP tool: getDiagnostics","timestamp":"2026-11-26T08:44:39.087Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Tool 'getDiagnostics' completed successfully in 8ms","timestamp":"2026-11-26T08:44:39.095Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Calling MCP tool: getDiagnostics","timestamp":"2026-11-26T08:48:04.202Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Tool 'getDiagnostics' completed successfully in 8ms","timestamp":"2026-11-26T08:48:04.210Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Calling MCP tool: getDiagnostics","timestamp":"2026-11-26T08:48:36.526Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Tool 'getDiagnostics' completed successfully in 5ms","timestamp":"2026-11-26T08:48:36.530Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Calling MCP tool: getDiagnostics","timestamp":"2026-11-26T08:48:38.777Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Tool 'getDiagnostics' completed successfully in 11ms","timestamp":"2026-11-26T08:48:38.788Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Calling MCP tool: getDiagnostics","timestamp":"2026-11-26T08:49:44.395Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}
+{"debug":"Tool 'getDiagnostics' completed successfully in 8ms","timestamp":"2026-11-26T08:49:44.403Z","sessionId":"a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a","cwd":"/voc/work"}

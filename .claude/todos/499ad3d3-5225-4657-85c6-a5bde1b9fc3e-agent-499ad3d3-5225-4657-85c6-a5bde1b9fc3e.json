@@ -1,0 +1,62 @@
+[
+  {
+    "content": "Design 4-6 specialized agents and create multi-agent.mmd diagram",
+    "status": "pending",
+    "activeForm": "Designing specialized agents and creating multi-agent.mmd diagram"
+  },
+  {
+    "content": "Complete Agent Definitions table with agent designs",
+    "status": "pending",
+    "activeForm": "Completing Agent Definitions table with agent designs"
+  },
+  {
+    "content": "List advantages of multi-agent approach (Pros)",
+    "status": "pending",
+    "activeForm": "Listing advantages of multi-agent approach"
+  },
+  {
+    "content": "List disadvantages of multi-agent approach (Cons)",
+    "status": "pending",
+    "activeForm": "Listing disadvantages of multi-agent approach"
+  },
+  {
+    "content": "Provide performance estimates for multi-agent approach",
+    "status": "pending",
+    "activeForm": "Providing performance estimates for multi-agent approach"
+  },
+  {
+    "content": "Create detailed workflow diagram in workflow.mmd",
+    "status": "pending",
+    "activeForm": "Creating detailed workflow diagram in workflow.mmd"
+  },
+  {
+    "content": "Create sequence diagram in sequence.mmd",
+    "status": "pending",
+    "activeForm": "Creating sequence diagram in sequence.mmd"
+  },
+  {
+    "content": "Design escalation agent for SLA monitoring in sla-monitoring.mmd",
+    "status": "pending",
+    "activeForm": "Designing escalation agent for SLA monitoring in sla-monitoring.mmd"
+  },
+  {
+    "content": "Complete failure mode analysis table",
+    "status": "pending",
+    "activeForm": "Completing failure mode analysis table"
+  },
+  {
+    "content": "Choose Option A or B and justify the decision",
+    "status": "pending",
+    "activeForm": "Choosing Option A or B and justifying the decision"
+  },
+  {
+    "content": "Provide specific performance estimates for chosen approach",
+    "status": "pending",
+    "activeForm": "Providing specific performance estimates for chosen approach"
+  },
+  {
+    "content": "Write 3-4 key learnings/takeaways",
+    "status": "pending",
+    "activeForm": "Writing key learnings/takeaways"
+  }
+]

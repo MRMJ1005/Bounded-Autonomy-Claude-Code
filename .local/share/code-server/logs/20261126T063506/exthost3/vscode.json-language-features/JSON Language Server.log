@@ -1,0 +1,11 @@
+2026-11-26 09:46:55.265 [info] read schema from vscode: vscode://schemas/vscode-extensions
+2026-11-26 09:46:55.709 [info] read schema from vscode: vscode://schemas/toolsParameters
+2026-11-26 09:46:55.710 [info] read schema from vscode: vscode://schemas/settings/configurationDefaults
+2026-11-26 09:46:56.681 [info] read schema from vscode: vscode://schemas/settings/resourceLanguage
+2026-11-26 09:46:56.694 [info] read schema from vscode: vscode://schemas/token-styling
+2026-11-26 09:46:56.696 [info] read schema from vscode: vscode://schemas/textmate-colors
+2026-11-26 09:46:56.700 [info] read schema from vscode: vscode://schemas/workbench-colors
+2026-11-26 09:46:56.895 [info] schema change detected vscode://schemas/settings/configurationDefaults
+2026-11-26 09:46:58.773 [info] cancelled
+2026-11-26 09:46:58.779 [info] read schema from vscode: vscode://schemas/vscode-extensions
+2026-11-26 09:46:59.138 [info] read schema from vscode: vscode://schemas/settings/configurationDefaults

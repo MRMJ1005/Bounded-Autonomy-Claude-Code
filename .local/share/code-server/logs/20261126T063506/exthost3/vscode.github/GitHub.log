@@ -1,0 +1,4 @@
+2026-11-26 08:33:12.944 [info] Log level: Info
+2026-11-26 08:33:21.602 [warning] [GitHubBranchProtectionProvider][updateRepositoryBranchProtection] Failed to update repository branch protection: No GitHub authentication session available.
+2026-11-26 08:43:50.628 [warning] [GitHubBranchProtectionProvider][updateRepositoryBranchProtection] Failed to update repository branch protection: No GitHub authentication session available.
+2026-11-26 09:56:45.544 [warning] [GitHubSourceControlHistoryItemDetailsProvider][_loadAssignableUsers] Failed to load assignable user(s) for udacity/cd14715-claude-code-classroom: Error: No GitHub authentication session available.

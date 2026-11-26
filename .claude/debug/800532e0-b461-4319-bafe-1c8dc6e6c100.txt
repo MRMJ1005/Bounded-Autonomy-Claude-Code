@@ -1,0 +1,704 @@
+2026-10-10T19:26:18.195Z [ERROR] Failed to save config with lock: Error: ENOENT: no such file or directory, lstat '/voc/work/.claude.json'
+2026-10-10T19:26:18.196Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660378196
+2026-10-10T19:26:18.196Z [DEBUG] Setting permissions for new file: 600
+2026-10-10T19:26:18.207Z [DEBUG] Temp file written successfully, size: 82 bytes
+2026-10-10T19:26:18.207Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660378196 to /voc/work/.claude.json
+2026-10-10T19:26:18.212Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:18.275Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660378274
+2026-10-10T19:26:18.275Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:18.285Z [DEBUG] Temp file written successfully, size: 130 bytes
+2026-10-10T19:26:18.289Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:18.289Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660378274 to /voc/work/.claude.json
+2026-10-10T19:26:18.294Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:18.300Z [DEBUG] [init] configureGlobalMTLS starting
+2026-10-10T19:26:18.300Z [DEBUG] [init] configureGlobalMTLS complete
+2026-10-10T19:26:18.300Z [DEBUG] [init] configureGlobalAgents starting
+2026-10-10T19:26:18.300Z [DEBUG] [init] configureGlobalAgents complete
+2026-10-10T19:26:18.355Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660378355
+2026-10-10T19:26:18.355Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:18.365Z [DEBUG] Temp file written successfully, size: 167 bytes
+2026-10-10T19:26:18.369Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:18.369Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660378355 to /voc/work/.claude.json
+2026-10-10T19:26:18.374Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:18.423Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660378423
+2026-10-10T19:26:18.423Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:18.433Z [DEBUG] Temp file written successfully, size: 202 bytes
+2026-10-10T19:26:18.437Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:18.437Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660378423 to /voc/work/.claude.json
+2026-10-10T19:26:18.443Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:18.494Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660378494
+2026-10-10T19:26:18.494Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:18.504Z [DEBUG] Temp file written successfully, size: 238 bytes
+2026-10-10T19:26:18.509Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:18.509Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660378494 to /voc/work/.claude.json
+2026-10-10T19:26:18.514Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:18.565Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660378565
+2026-10-10T19:26:18.565Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:18.575Z [DEBUG] Temp file written successfully, size: 275 bytes
+2026-10-10T19:26:18.579Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:18.579Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660378565 to /voc/work/.claude.json
+2026-10-10T19:26:18.585Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:18.602Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-10-10T19:26:18.602Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-10-10T19:26:18.602Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-10-10T19:26:18.605Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-10-10T19:26:18.636Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-10-10T19:26:18.636Z [DEBUG] Total LSP servers loaded: 0
+2026-10-10T19:26:18.636Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-10-10T19:26:18.636Z [DEBUG] LSP manager initialized with 0 servers
+2026-10-10T19:26:18.636Z [DEBUG] [STARTUP] MCP configs loaded in 31ms
+2026-10-10T19:26:18.636Z [DEBUG] LSP server manager initialized successfully
+2026-10-10T19:26:18.636Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-10-10T19:26:18.637Z [DEBUG] [STARTUP] Running setup()...
+2026-10-10T19:26:18.676Z [DEBUG] Loading skills from: managed=/etc/claude-code/.claude/skills, user=/voc/work/.claude/skills, project=[]
+2026-10-10T19:26:18.684Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-10-10T19:26:18.698Z [DEBUG] Error log sink initialized
+2026-10-10T19:26:18.715Z [DEBUG] Writing to temp file: /voc/work/.claude/todos/800532e0-b461-4319-bafe-1c8dc6e6c100-agent-800532e0-b461-4319-bafe-1c8dc6e6c100.json.tmp.1772.1791660378715
+2026-10-10T19:26:18.726Z [DEBUG] Temp file written successfully, size: 2 bytes
+2026-10-10T19:26:18.727Z [DEBUG] Renaming /voc/work/.claude/todos/800532e0-b461-4319-bafe-1c8dc6e6c100-agent-800532e0-b461-4319-bafe-1c8dc6e6c100.json.tmp.1772.1791660378715 to /voc/work/.claude/todos/800532e0-b461-4319-bafe-1c8dc6e6c100-agent-800532e0-b461-4319-bafe-1c8dc6e6c100.json
+2026-10-10T19:26:18.731Z [DEBUG] File /voc/work/.claude/todos/800532e0-b461-4319-bafe-1c8dc6e6c100-agent-800532e0-b461-4319-bafe-1c8dc6e6c100.json written atomically
+2026-10-10T19:26:18.745Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-10-10T19:26:18.745Z [DEBUG] Total plugin skills loaded: 0
+2026-10-10T19:26:18.745Z [DEBUG] Total plugin commands loaded: 0
+2026-10-10T19:26:18.745Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-10-10T19:26:18.750Z [DEBUG] [STARTUP] setup() completed in 113ms
+2026-10-10T19:26:18.750Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-10-10T19:26:18.766Z [DEBUG] Total plugin agents loaded: 0
+2026-10-10T19:26:18.766Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, legacy commands: 0)
+2026-10-10T19:26:18.768Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 0 bundled skills
+2026-10-10T19:26:18.768Z [DEBUG] [STARTUP] Commands and agents loaded in 18ms
+2026-10-10T19:26:18.768Z [DEBUG] [STARTUP] Running showSetupScreens()...
+2026-10-10T19:26:18.771Z [DEBUG] [render] initYoga starting
+2026-10-10T19:26:18.791Z [DEBUG] [Claude in Chrome] Chrome base path does not exist: /voc/work/.config/google-chrome
+2026-10-10T19:26:18.826Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660378826
+2026-10-10T19:26:18.826Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:18.836Z [DEBUG] Temp file written successfully, size: 318 bytes
+2026-10-10T19:26:18.841Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:18.841Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660378826 to /voc/work/.claude.json
+2026-10-10T19:26:18.847Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:18.859Z [DEBUG] [render] initYoga complete
+2026-10-10T19:26:18.879Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2026-10-10T19:26:18.879Z [DEBUG] Looking for shell config file: /voc/work/.bashrc
+2026-10-10T19:26:18.879Z [DEBUG] Snapshots directory: /voc/work/.claude/shell-snapshots
+2026-10-10T19:26:18.885Z [DEBUG] Creating snapshot at: /voc/work/.claude/shell-snapshots/snapshot-bash-1791660378879-r4m7pv.sh
+2026-10-10T19:26:18.885Z [DEBUG] Shell binary exists: true
+2026-10-10T19:26:18.885Z [DEBUG] Execution timeout: 10000ms
+2026-10-10T19:26:18.893Z [DEBUG] [keybindings] KeybindingSetup initialized with 40 bindings, 0 warnings
+2026-10-10T19:26:18.942Z [DEBUG] [keybindings] Skipping file watcher - user customization disabled
+2026-10-10T19:26:19.009Z [DEBUG] Shell snapshot created successfully (1648 bytes)
+2026-10-10T19:26:19.116Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660379116
+2026-10-10T19:26:19.116Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:19.127Z [DEBUG] Temp file written successfully, size: 540 bytes
+2026-10-10T19:26:19.131Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:19.131Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660379116 to /voc/work/.claude.json
+2026-10-10T19:26:19.137Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:19.186Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660379186
+2026-10-10T19:26:19.186Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:19.197Z [DEBUG] Temp file written successfully, size: 575 bytes
+2026-10-10T19:26:19.201Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:19.201Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660379186 to /voc/work/.claude.json
+2026-10-10T19:26:19.207Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:19.284Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660379284
+2026-10-10T19:26:19.284Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:19.293Z [DEBUG] Temp file written successfully, size: 603 bytes
+2026-10-10T19:26:19.298Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:19.298Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660379284 to /voc/work/.claude.json
+2026-10-10T19:26:19.304Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:19.351Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660379351
+2026-10-10T19:26:19.351Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:19.362Z [DEBUG] Temp file written successfully, size: 655 bytes
+2026-10-10T19:26:19.366Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:19.366Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660379351 to /voc/work/.claude.json
+2026-10-10T19:26:19.371Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:19.419Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660379419
+2026-10-10T19:26:19.419Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:19.429Z [DEBUG] Temp file written successfully, size: 694 bytes
+2026-10-10T19:26:19.434Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:19.434Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660379419 to /voc/work/.claude.json
+2026-10-10T19:26:19.439Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:19.486Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660379486
+2026-10-10T19:26:19.486Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:19.496Z [DEBUG] Temp file written successfully, size: 732 bytes
+2026-10-10T19:26:19.500Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:19.500Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660379486 to /voc/work/.claude.json
+2026-10-10T19:26:19.505Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:19.553Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660379553
+2026-10-10T19:26:19.553Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:19.563Z [DEBUG] Temp file written successfully, size: 1600 bytes
+2026-10-10T19:26:19.567Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:19.567Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660379553 to /voc/work/.claude.json
+2026-10-10T19:26:19.573Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:19.622Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660379622
+2026-10-10T19:26:19.622Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:19.633Z [DEBUG] Temp file written successfully, size: 1630 bytes
+2026-10-10T19:26:19.637Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:19.637Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660379622 to /voc/work/.claude.json
+2026-10-10T19:26:19.643Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:19.691Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660379691
+2026-10-10T19:26:19.691Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:19.701Z [DEBUG] Temp file written successfully, size: 1660 bytes
+2026-10-10T19:26:19.705Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:19.705Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660379691 to /voc/work/.claude.json
+2026-10-10T19:26:19.711Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:19.760Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660379760
+2026-10-10T19:26:19.760Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:19.772Z [DEBUG] Temp file written successfully, size: 1685 bytes
+2026-10-10T19:26:19.776Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:19.776Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660379760 to /voc/work/.claude.json
+2026-10-10T19:26:19.782Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:19.838Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660379838
+2026-10-10T19:26:19.838Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:19.848Z [DEBUG] Temp file written successfully, size: 1726 bytes
+2026-10-10T19:26:19.852Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:19.852Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660379838 to /voc/work/.claude.json
+2026-10-10T19:26:19.857Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:21.911Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660381911
+2026-10-10T19:26:21.911Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:21.923Z [DEBUG] Temp file written successfully, size: 1794 bytes
+2026-10-10T19:26:21.928Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:21.928Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660381911 to /voc/work/.claude.json
+2026-10-10T19:26:21.933Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:23.820Z [ERROR] Error: Error: 1P event logging: 5 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:26:29.591Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660389591
+2026-10-10T19:26:29.591Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:29.603Z [DEBUG] Temp file written successfully, size: 1794 bytes
+2026-10-10T19:26:29.607Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:29.607Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660389591 to /voc/work/.claude.json
+2026-10-10T19:26:29.612Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:29.663Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660389663
+2026-10-10T19:26:29.663Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:29.674Z [DEBUG] Temp file written successfully, size: 1794 bytes
+2026-10-10T19:26:29.678Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:29.678Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660389663 to /voc/work/.claude.json
+2026-10-10T19:26:29.684Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:34.712Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:26:38.449Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660398449
+2026-10-10T19:26:38.449Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:26:38.459Z [DEBUG] Temp file written successfully, size: 1901 bytes
+2026-10-10T19:26:38.464Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:26:38.464Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660398449 to /voc/work/.claude.json
+2026-10-10T19:26:38.469Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:26:43.496Z [ERROR] Error: Error: 1P event logging: 1 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:27:10.940Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660430940
+2026-10-10T19:27:10.941Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:10.952Z [DEBUG] Temp file written successfully, size: 1942 bytes
+2026-10-10T19:27:10.957Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:10.957Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660430940 to /voc/work/.claude.json
+2026-10-10T19:27:10.963Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:11.022Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660431022
+2026-10-10T19:27:11.022Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:11.033Z [DEBUG] Temp file written successfully, size: 2012 bytes
+2026-10-10T19:27:11.038Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:11.038Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660431022 to /voc/work/.claude.json
+2026-10-10T19:27:11.043Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:11.064Z [DEBUG] [render] initYoga starting
+2026-10-10T19:27:11.064Z [DEBUG] [render] initYoga complete
+2026-10-10T19:27:11.068Z [DEBUG] [keybindings] KeybindingSetup initialized with 40 bindings, 0 warnings
+2026-10-10T19:27:11.081Z [DEBUG] [keybindings] Skipping file watcher - user customization disabled
+2026-10-10T19:27:15.336Z [ERROR] Error: Error: 1P event logging: 3 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:27:22.033Z [DEBUG] [STARTUP] showSetupScreens() completed in 63265ms
+2026-10-10T19:27:22.040Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-10-10T19:27:22.082Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660442082
+2026-10-10T19:27:22.082Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:22.091Z [DEBUG] Temp file written successfully, size: 2032 bytes
+2026-10-10T19:27:22.096Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:22.096Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660442082 to /voc/work/.claude.json
+2026-10-10T19:27:22.101Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:22.119Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2026-10-10T19:27:22.119Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:27:22.119Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2026-10-10T19:27:22.121Z [DEBUG] [render] initYoga starting
+2026-10-10T19:27:22.122Z [DEBUG] [render] initYoga complete
+2026-10-10T19:27:22.144Z [DEBUG] Skills and commands included in Skill tool:
+2026-10-10T19:27:22.145Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:27:22.145Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:27:22.147Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:27:22.152Z [DEBUG] Git remote URL: null
+2026-10-10T19:27:22.152Z [DEBUG] No git remote URL found
+2026-10-10T19:27:22.152Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2026-10-10T19:27:22.163Z [DEBUG] [keybindings] KeybindingSetup initialized with 40 bindings, 0 warnings
+2026-10-10T19:27:22.313Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660442313
+2026-10-10T19:27:22.313Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:22.323Z [DEBUG] Temp file written successfully, size: 2067 bytes
+2026-10-10T19:27:22.328Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:22.328Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660442313 to /voc/work/.claude.json
+2026-10-10T19:27:22.334Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:22.386Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660442386
+2026-10-10T19:27:22.386Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:22.396Z [DEBUG] Temp file written successfully, size: 2473 bytes
+2026-10-10T19:27:22.401Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:22.401Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660442386 to /voc/work/.claude.json
+2026-10-10T19:27:22.406Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:22.422Z [DEBUG] [keybindings] Skipping file watcher - user customization disabled
+2026-10-10T19:27:22.422Z [DEBUG] [REPL:mount] REPL mounted, disabled=false
+2026-10-10T19:27:22.424Z [DEBUG] performStartupChecks called
+2026-10-10T19:27:22.426Z [DEBUG] Starting background plugin installations
+2026-10-10T19:27:22.427Z [DEBUG] performBackgroundPluginInstallations called
+2026-10-10T19:27:22.444Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-10-10T19:27:22.482Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660442482
+2026-10-10T19:27:22.482Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:22.493Z [DEBUG] Temp file written successfully, size: 2530 bytes
+2026-10-10T19:27:22.497Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:22.497Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660442482 to /voc/work/.claude.json
+2026-10-10T19:27:22.503Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:22.551Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660442551
+2026-10-10T19:27:22.551Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:22.562Z [DEBUG] Temp file written successfully, size: 2603 bytes
+2026-10-10T19:27:22.566Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:22.566Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660442551 to /voc/work/.claude.json
+2026-10-10T19:27:22.572Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:22.621Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660442621
+2026-10-10T19:27:22.621Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:22.631Z [DEBUG] Temp file written successfully, size: 2651 bytes
+2026-10-10T19:27:22.635Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:22.635Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660442621 to /voc/work/.claude.json
+2026-10-10T19:27:22.641Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:22.691Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660442691
+2026-10-10T19:27:22.691Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:22.701Z [DEBUG] Temp file written successfully, size: 2684 bytes
+2026-10-10T19:27:22.705Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:22.705Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660442691 to /voc/work/.claude.json
+2026-10-10T19:27:22.710Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:22.762Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660442762
+2026-10-10T19:27:22.762Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:22.774Z [DEBUG] Temp file written successfully, size: 2724 bytes
+2026-10-10T19:27:22.778Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:22.778Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660442762 to /voc/work/.claude.json
+2026-10-10T19:27:22.783Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:22.810Z [DEBUG] Setting installation status: 0 marketplaces, 0 installable plugins, 0 uninstallable plugins
+2026-10-10T19:27:22.811Z [DEBUG] Attempting to auto-install official marketplace
+2026-10-10T19:27:22.830Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2026-10-10T19:27:22.864Z [DEBUG] MCP server "ide": Starting connection with timeout of 30000ms
+2026-10-10T19:27:22.929Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660442929
+2026-10-10T19:27:22.929Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:22.939Z [DEBUG] Temp file written successfully, size: 2905 bytes
+2026-10-10T19:27:22.943Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:22.943Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660442929 to /voc/work/.claude.json
+2026-10-10T19:27:22.949Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:22.965Z [DEBUG] MCP server "ide": Successfully connected to ws-ide server in 107ms
+2026-10-10T19:27:22.965Z [DEBUG] MCP server "ide": Connection established with capabilities: {"hasTools":true,"hasPrompts":false,"hasResources":false,"serverVersion":{"name":"Claude Code code-server MCP","version":"1.0.108"}}
+2026-10-10T19:27:23.112Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660443112
+2026-10-10T19:27:23.112Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:23.122Z [DEBUG] Temp file written successfully, size: 2905 bytes
+2026-10-10T19:27:23.127Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:23.127Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660443112 to /voc/work/.claude.json
+2026-10-10T19:27:23.132Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:23.276Z [INFO] SSH not configured for GitHub, using HTTPS for anthropics/claude-plugins-official
+2026-10-10T19:27:23.386Z [ERROR] Error: Error: 1: Command failed with ENOENT: code --force --install-extension anthropic.claude-code
+spawn code ENOENT 
+    at F27 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:3004:3956)
+    at async K27 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:3004:1579)
+2026-10-10T19:27:23.539Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2026-10-10T19:27:23.539Z [DEBUG] AutoUpdater: Using global update method
+2026-10-10T19:27:23.689Z [ERROR] hK1: hK1: Insufficient permissions for global npm install.
+    at Uq0 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2929:1139)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async XEA (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2939:43)
+    at async file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:4935:32615
+2026-10-10T19:27:27.034Z [ERROR] Error: Error: 1P event logging: 14 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:27:27.034Z [ERROR] Error: Error: {"stack":"Error: Failed to export 14 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 14 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-10-10T19:27:43.648Z [ERROR] Failed to auto-install official marketplace: Invalid schema: plugins.0.source: Invalid input, plugins.1.source: Invalid input, plugins.6.source: Invalid input, plugins.7.source: Invalid input, plugins.7: Unrecognized key: "displayName", plugins.8.source: Invalid input, plugins.12.source: Invalid input, plugins.13.source: Invalid input, plugins.14.source: Invalid input, plugins.15.source: Invalid input, plugins.25.source: Invalid input, plugins.26.source: Invalid input, plugins.27.source: Invalid input, plugins.28.source: Invalid input, plugins.29.source: Invalid input, plugins.30.source: Invalid input, plugins.31.source: Invalid input, plugins.32.source: Invalid input, plugins.33.source: Invalid input, plugins.38.source: Invalid input, plugins.40.source: Invalid input, plugins.44.source: Invalid input, plugins.46.source: Invalid input, plugins.48.source: Invalid input, plugins.49.source: Invalid input, plugins.50.source: Invalid input, plugins.56.source: Invalid input, plugins.63.source: Invalid input, plugins.80: Unrecognized key: "displayName", plugins.90.source: Invalid input, plugins.91.source: Invalid input, plugins.96.source: Invalid input, plugins.98.source: Invalid input, plugins.99.source: Invalid input, plugins.102.source: Invalid input, plugins.107.source: Invalid input, plugins.119: Unrecognized key: "displayName", plugins.126.source: Invalid input, plugins.127.source: Invalid input, plugins.128.source: Invalid input, plugins.129.source: Invalid input, plugins.131.source: Invalid input, plugins.133: Unrecognized key: "displayName", plugins.137.source: Invalid input, plugins.139.source: Invalid input, plugins.140.source: Invalid input, plugins.150.source: Invalid input, plugins.152.source: Invalid input, plugins.154.source: Invalid input, plugins.155.source: Invalid input, plugins.156.source: Invalid input, plugins.157.source: Invalid input, plugins.158.source: Invalid input, plugins.168.source: Invalid input, plugins.171.source: Invalid input, plugins.174.source: Invalid input, plugins.176.source: Invalid input, plugins.179.source: Invalid input, plugins.180.source: Invalid input, plugins.181.source: Invalid input, plugins.182.source: Invalid input, plugins.184.source: Invalid input, plugins.185.source: Invalid input, plugins.186.source: Invalid input, plugins.187: Unrecognized key: "displayName", plugins.190.source: Invalid input, plugins.192.source: Invalid input, plugins.193.source: Invalid input, plugins.194.source: Invalid input, plugins.195.source: Invalid input, plugins.197.source: Invalid input, plugins.200.source: Invalid input, plugins.201.source: Invalid input, plugins.202.source: Invalid input, plugins.215.source: Invalid input, plugins.218.source: Invalid input, plugins.221.source: Invalid input, plugins.221: Unrecognized key: "displayName", plugins.222.source: Invalid input, plugins.222: Unrecognized key: "displayName", plugins.225.source: Invalid input, plugins.229.source: Invalid input, plugins.239.source: Invalid input, plugins.240.source: Invalid input, plugins.243.source: Invalid input, plugins.246.source: Invalid input, plugins.247: Unrecognized key: "displayName", plugins.249.source: Invalid input, plugins.251.source: Invalid input, plugins.253.source: Invalid input, plugins.255.source: Invalid input, plugins.256.source: Invalid input, plugins.257.source: Invalid input, plugins.261.source: Invalid input, plugins.267.source: Invalid input, plugins.268.source: Invalid input, plugins.270.source: Invalid input, plugins.276.source: Invalid input, plugins.284.source: Invalid input, plugins.285.source: Invalid input, plugins.286.source: Invalid input, plugins.287.source: Invalid input, plugins.288: Unrecognized key: "displayName", plugins.290.source: Invalid input, plugins.300.source: Invalid input, plugins.302.source: Invalid input, plugins.310: Unrecognized key: "displayName", plugins.311.source: Invalid input, plugins.311: Unrecognized key: "displayName", plugins.312: Unrecognized key: "displayName", plugins.313: Unrecognized key: "displayName", plugins.314: Unrecognized key: "displayName"
+2026-10-10T19:27:43.648Z [ERROR] ConfigParseError: ConfigParseError: Invalid schema: plugins.0.source: Invalid input, plugins.1.source: Invalid input, plugins.6.source: Invalid input, plugins.7.source: Invalid input, plugins.7: Unrecognized key: "displayName", plugins.8.source: Invalid input, plugins.12.source: Invalid input, plugins.13.source: Invalid input, plugins.14.source: Invalid input, plugins.15.source: Invalid input, plugins.25.source: Invalid input, plugins.26.source: Invalid input, plugins.27.source: Invalid input, plugins.28.source: Invalid input, plugins.29.source: Invalid input, plugins.30.source: Invalid input, plugins.31.source: Invalid input, plugins.32.source: Invalid input, plugins.33.source: Invalid input, plugins.38.source: Invalid input, plugins.40.source: Invalid input, plugins.44.source: Invalid input, plugins.46.source: Invalid input, plugins.48.source: Invalid input, plugins.49.source: Invalid input, plugins.50.source: Invalid input, plugins.56.source: Invalid input, plugins.63.source: Invalid input, plugins.80: Unrecognized key: "displayName", plugins.90.source: Invalid input, plugins.91.source: Invalid input, plugins.96.source: Invalid input, plugins.98.source: Invalid input, plugins.99.source: Invalid input, plugins.102.source: Invalid input, plugins.107.source: Invalid input, plugins.119: Unrecognized key: "displayName", plugins.126.source: Invalid input, plugins.127.source: Invalid input, plugins.128.source: Invalid input, plugins.129.source: Invalid input, plugins.131.source: Invalid input, plugins.133: Unrecognized key: "displayName", plugins.137.source: Invalid input, plugins.139.source: Invalid input, plugins.140.source: Invalid input, plugins.150.source: Invalid input, plugins.152.source: Invalid input, plugins.154.source: Invalid input, plugins.155.source: Invalid input, plugins.156.source: Invalid input, plugins.157.source: Invalid input, plugins.158.source: Invalid input, plugins.168.source: Invalid input, plugins.171.source: Invalid input, plugins.174.source: Invalid input, plugins.176.source: Invalid input, plugins.179.source: Invalid input, plugins.180.source: Invalid input, plugins.181.source: Invalid input, plugins.182.source: Invalid input, plugins.184.source: Invalid input, plugins.185.source: Invalid input, plugins.186.source: Invalid input, plugins.187: Unrecognized key: "displayName", plugins.190.source: Invalid input, plugins.192.source: Invalid input, plugins.193.source: Invalid input, plugins.194.source: Invalid input, plugins.195.source: Invalid input, plugins.197.source: Invalid input, plugins.200.source: Invalid input, plugins.201.source: Invalid input, plugins.202.source: Invalid input, plugins.215.source: Invalid input, plugins.218.source: Invalid input, plugins.221.source: Invalid input, plugins.221: Unrecognized key: "displayName", plugins.222.source: Invalid input, plugins.222: Unrecognized key: "displayName", plugins.225.source: Invalid input, plugins.229.source: Invalid input, plugins.239.source: Invalid input, plugins.240.source: Invalid input, plugins.243.source: Invalid input, plugins.246.source: Invalid input, plugins.247: Unrecognized key: "displayName", plugins.249.source: Invalid input, plugins.251.source: Invalid input, plugins.253.source: Invalid input, plugins.255.source: Invalid input, plugins.256.source: Invalid input, plugins.257.source: Invalid input, plugins.261.source: Invalid input, plugins.267.source: Invalid input, plugins.268.source: Invalid input, plugins.270.source: Invalid input, plugins.276.source: Invalid input, plugins.284.source: Invalid input, plugins.285.source: Invalid input, plugins.286.source: Invalid input, plugins.287.source: Invalid input, plugins.288: Unrecognized key: "displayName", plugins.290.source: Invalid input, plugins.300.source: Invalid input, plugins.302.source: Invalid input, plugins.310: Unrecognized key: "displayName", plugins.311.source: Invalid input, plugins.311: Unrecognized key: "displayName", plugins.312: Unrecognized key: "displayName", plugins.313: Unrecognized key: "displayName", plugins.314: Unrecognized key: "displayName"
+    at J32 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:1759:809)
+    at VI0 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:1759:2668)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async NS (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:1761:681)
+    at async ZH9 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:4985:18167)
+2026-10-10T19:27:43.685Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660463685
+2026-10-10T19:27:43.685Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:27:43.695Z [DEBUG] Temp file written successfully, size: 3237 bytes
+2026-10-10T19:27:43.700Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:27:43.700Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660463685 to /voc/work/.claude.json
+2026-10-10T19:27:43.705Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:27:43.716Z [DEBUG] Showing marketplace installation failure notification
+2026-10-10T19:27:48.736Z [ERROR] Error: Error: 1P event logging: 1 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:27:48.736Z [ERROR] Error: Error: {"stack":"Error: Failed to export 1 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 1 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-10-10T19:30:21.751Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-10T19:30:21.752Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-10T19:30:21.752Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-10T19:30:21.752Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-10T19:30:21.816Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660621816
+2026-10-10T19:30:21.816Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:30:21.826Z [DEBUG] Temp file written successfully, size: 3275 bytes
+2026-10-10T19:30:21.831Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:30:21.831Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660621816 to /voc/work/.claude.json
+2026-10-10T19:30:21.836Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:30:21.859Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-10-10T19:30:21.859Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:30:21.859Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-10-10T19:30:21.888Z [DEBUG] FileHistory: Added snapshot for 61d28b0c-b852-4327-b616-7fa32a5b5958, tracking 0 files
+2026-10-10T19:30:21.905Z [DEBUG] MCP server "ide": Calling MCP tool: closeAllDiffTabs
+2026-10-10T19:30:21.932Z [DEBUG] Tool search disabled for model 'claude-haiku-4-5-20251001': model does not support tool_reference blocks. This feature is only available on Claude Sonnet 4+, Opus 4+, and newer models.
+2026-10-10T19:30:21.971Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660621971
+2026-10-10T19:30:21.971Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:30:21.981Z [DEBUG] Temp file written successfully, size: 3479 bytes
+2026-10-10T19:30:21.986Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:30:21.986Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660621971 to /voc/work/.claude.json
+2026-10-10T19:30:21.991Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:30:22.003Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:30:22.003Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:30:22.005Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:30:22.005Z [DEBUG] Total plugin output styles loaded: 0
+2026-10-10T19:30:22.050Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660622050
+2026-10-10T19:30:22.050Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:30:22.060Z [DEBUG] Temp file written successfully, size: 3526 bytes
+2026-10-10T19:30:22.065Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:30:22.065Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660622050 to /voc/work/.claude.json
+2026-10-10T19:30:22.071Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:30:22.090Z [DEBUG] MCP server "ide": Tool 'closeAllDiffTabs' completed successfully in 185ms
+2026-10-10T19:30:22.133Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660622133
+2026-10-10T19:30:22.133Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:30:22.143Z [DEBUG] Temp file written successfully, size: 3572 bytes
+2026-10-10T19:30:22.147Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:30:22.147Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660622133 to /voc/work/.claude.json
+2026-10-10T19:30:22.153Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:30:22.163Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-10-10T19:30:22.173Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:30:22.173Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:30:22.173Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:30:23.035Z [DEBUG] Stream started - received first chunk
+2026-10-10T19:30:23.684Z [DEBUG] Stream started - received first chunk
+2026-10-10T19:30:25.816Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2026-10-10T19:30:25.816Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-10T19:30:25.816Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-10T19:30:25.816Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-10T19:30:25.816Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-10T19:30:25.822Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 6ms
+2026-10-10T19:30:25.842Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-10-10T19:30:25.850Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:30:25.850Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:30:25.850Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:30:26.756Z [ERROR] Error: Error: 1P event logging: 20 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:30:26.757Z [ERROR] Error: Error: {"stack":"Error: Failed to export 20 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 20 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-10-10T19:30:26.930Z [DEBUG] Stream started - received first chunk
+2026-10-10T19:30:28.642Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-10-10T19:30:28.650Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-10-10T19:30:28.650Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:30:28.650Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-10-10T19:30:28.661Z [DEBUG] tree-sitter: WASM files not found
+2026-10-10T19:30:28.697Z [DEBUG] No session environment scripts found
+2026-10-10T19:30:28.719Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-10-10T19:30:28.720Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:30:28.720Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:30:28.720Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:30:28.734Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-10-10T19:30:28.734Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:30:28.734Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-10-10T19:30:28.748Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2026-10-10T19:30:28.748Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-10T19:30:28.748Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-10T19:30:28.748Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-10T19:30:28.748Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-10T19:30:28.752Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 4ms
+2026-10-10T19:30:28.770Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-10-10T19:30:28.778Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:30:28.778Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:30:28.778Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:30:29.299Z [DEBUG] Stream started - received first chunk
+2026-10-10T19:30:30.011Z [DEBUG] Stream started - received first chunk
+2026-10-10T19:30:32.390Z [DEBUG] executePreToolHooks called for tool: Read
+2026-10-10T19:30:32.397Z [DEBUG] Getting matching hook commands for PreToolUse with query: Read
+2026-10-10T19:30:32.397Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:30:32.397Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-10-10T19:30:32.434Z [DEBUG] Getting matching hook commands for PostToolUse with query: Read
+2026-10-10T19:30:32.434Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:30:32.434Z [DEBUG] Matched 0 unique hooks for query "Read" (0 before deduplication)
+2026-10-10T19:30:32.451Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2026-10-10T19:30:32.452Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-10T19:30:32.452Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-10T19:30:32.452Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-10T19:30:32.452Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-10T19:30:32.455Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 4ms
+2026-10-10T19:30:32.479Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-10-10T19:30:32.486Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:30:32.486Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:30:32.486Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:30:33.570Z [DEBUG] Stream started - received first chunk
+2026-10-10T19:30:33.658Z [ERROR] Error: Error: 1P event logging: 26 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:30:33.658Z [ERROR] Error: Error: {"stack":"Error: Failed to export 26 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 26 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-10-10T19:30:44.072Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2026-10-10T19:30:44.072Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:30:44.072Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-10-10T19:30:44.121Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660644121
+2026-10-10T19:30:44.121Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:30:44.131Z [DEBUG] Temp file written successfully, size: 3621 bytes
+2026-10-10T19:30:44.136Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:30:44.136Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660644121 to /voc/work/.claude.json
+2026-10-10T19:30:44.141Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:30:44.197Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660644197
+2026-10-10T19:30:44.197Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:30:44.207Z [DEBUG] Temp file written successfully, size: 3659 bytes
+2026-10-10T19:30:44.212Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:30:44.212Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660644197 to /voc/work/.claude.json
+2026-10-10T19:30:44.217Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:30:49.085Z [ERROR] Error: Error: 1P event logging: 3 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:30:49.085Z [ERROR] Error: Error: {"stack":"Error: Failed to export 3 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 3 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-10-10T19:31:18.022Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2026-10-10T19:31:18.022Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-10T19:31:18.022Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-10T19:31:18.022Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-10T19:31:18.022Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-10T19:31:18.025Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 3ms
+2026-10-10T19:31:18.041Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-10-10T19:31:18.041Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:31:18.041Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-10-10T19:31:18.044Z [DEBUG] FileHistory: Making snapshot for message 94b4e0ad-a1a3-488e-82b7-a6e2f73a4d44
+2026-10-10T19:31:18.057Z [DEBUG] FileHistory: Added snapshot for 94b4e0ad-a1a3-488e-82b7-a6e2f73a4d44, tracking 0 files
+2026-10-10T19:31:18.071Z [DEBUG] MCP server "ide": Calling MCP tool: closeAllDiffTabs
+2026-10-10T19:31:18.080Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-10-10T19:31:18.081Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:31:18.081Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:31:18.082Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:31:18.089Z [DEBUG] MCP server "ide": Tool 'closeAllDiffTabs' completed successfully in 18ms
+2026-10-10T19:31:18.101Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-10-10T19:31:18.111Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:31:18.111Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:31:18.111Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:31:18.743Z [DEBUG] Stream started - received first chunk
+2026-10-10T19:31:19.260Z [DEBUG] Stream started - received first chunk
+2026-10-10T19:31:21.780Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2026-10-10T19:31:21.780Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:31:21.780Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-10-10T19:31:21.826Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660681826
+2026-10-10T19:31:21.826Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:31:21.836Z [DEBUG] Temp file written successfully, size: 3684 bytes
+2026-10-10T19:31:21.841Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:31:21.841Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660681826 to /voc/work/.claude.json
+2026-10-10T19:31:21.846Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:31:21.900Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660681900
+2026-10-10T19:31:21.900Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:31:21.910Z [DEBUG] Temp file written successfully, size: 3708 bytes
+2026-10-10T19:31:21.914Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:31:21.914Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660681900 to /voc/work/.claude.json
+2026-10-10T19:31:21.920Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:31:22.092Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660682092
+2026-10-10T19:31:22.093Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:31:22.104Z [DEBUG] Temp file written successfully, size: 3730 bytes
+2026-10-10T19:31:22.108Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:31:22.108Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660682092 to /voc/work/.claude.json
+2026-10-10T19:31:22.114Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:31:23.032Z [ERROR] Error: Error: 1P event logging: 15 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:31:23.032Z [ERROR] Error: Error: {"stack":"Error: Failed to export 15 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 15 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-10-10T19:31:26.469Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2026-10-10T19:31:26.469Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-10T19:31:26.469Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-10T19:31:26.469Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-10T19:31:26.469Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-10T19:31:26.475Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 6ms
+2026-10-10T19:31:26.490Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-10-10T19:31:26.490Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:31:26.490Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-10-10T19:31:26.491Z [DEBUG] FileHistory: Making snapshot for message 7c136376-2975-4fcf-b985-9230e6160f46
+2026-10-10T19:31:26.500Z [DEBUG] FileHistory: Added snapshot for 7c136376-2975-4fcf-b985-9230e6160f46, tracking 0 files
+2026-10-10T19:31:26.514Z [DEBUG] MCP server "ide": Calling MCP tool: closeAllDiffTabs
+2026-10-10T19:31:26.529Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-10-10T19:31:26.531Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:31:26.531Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:31:26.532Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:31:26.551Z [DEBUG] MCP server "ide": Tool 'closeAllDiffTabs' completed successfully in 37ms
+2026-10-10T19:31:26.562Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-10-10T19:31:26.571Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:31:26.571Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:31:26.571Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:31:27.170Z [DEBUG] Stream started - received first chunk
+2026-10-10T19:31:28.106Z [DEBUG] Stream started - received first chunk
+2026-10-10T19:31:29.414Z [DEBUG] Getting matching hook commands for Stop with query: undefined
+2026-10-10T19:31:29.414Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:31:29.414Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-10-10T19:31:29.461Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660689461
+2026-10-10T19:31:29.461Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:31:29.470Z [DEBUG] Temp file written successfully, size: 3757 bytes
+2026-10-10T19:31:29.475Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:31:29.475Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660689461 to /voc/work/.claude.json
+2026-10-10T19:31:29.481Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:31:29.537Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660689537
+2026-10-10T19:31:29.537Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:31:29.548Z [DEBUG] Temp file written successfully, size: 3780 bytes
+2026-10-10T19:31:29.552Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:31:29.552Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660689537 to /voc/work/.claude.json
+2026-10-10T19:31:29.558Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:31:31.485Z [ERROR] Error: Error: 1P event logging: 12 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:31:31.485Z [ERROR] Error: Error: {"stack":"Error: Failed to export 12 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 12 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-10-10T19:31:35.424Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2026-10-10T19:31:35.425Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-10-10T19:31:35.425Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-10-10T19:31:35.425Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-10-10T19:31:35.425Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-10-10T19:31:35.429Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 5ms
+2026-10-10T19:31:35.439Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-10-10T19:31:35.439Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:31:35.439Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-10-10T19:31:35.441Z [DEBUG] FileHistory: Making snapshot for message aefc8654-df52-48fb-a398-789b5332fe0d
+2026-10-10T19:31:35.448Z [DEBUG] FileHistory: Added snapshot for aefc8654-df52-48fb-a398-789b5332fe0d, tracking 0 files
+2026-10-10T19:31:35.460Z [DEBUG] MCP server "ide": Calling MCP tool: closeAllDiffTabs
+2026-10-10T19:31:35.475Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-10-10T19:31:35.476Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:31:35.476Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:31:35.477Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:31:35.483Z [DEBUG] MCP server "ide": Tool 'closeAllDiffTabs' completed successfully in 23ms
+2026-10-10T19:31:35.492Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-10-10T19:31:35.500Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-10-10T19:31:35.500Z [DEBUG] [API:auth] OAuth token check starting
+2026-10-10T19:31:35.500Z [DEBUG] [API:auth] OAuth token check complete
+2026-10-10T19:31:36.127Z [DEBUG] Stream started - received first chunk
+2026-10-10T19:31:36.478Z [DEBUG] Stream started - received first chunk
+2026-10-10T19:31:36.635Z [DEBUG] Streaming aborted by user: Request was aborted.
+2026-10-10T19:31:36.635Z [ERROR] Error in non-streaming fallback: Request was aborted.
+2026-10-10T19:31:36.636Z [ERROR] Error: Error: Request was aborted.
+    at OBA._createMessage (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:495:3157)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+2026-10-10T19:31:36.702Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660696702
+2026-10-10T19:31:36.702Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:31:36.713Z [DEBUG] Temp file written successfully, size: 3817 bytes
+2026-10-10T19:31:36.717Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:31:36.717Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660696702 to /voc/work/.claude.json
+2026-10-10T19:31:36.722Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:31:36.781Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660696781
+2026-10-10T19:31:36.781Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:31:36.792Z [DEBUG] Temp file written successfully, size: 3837 bytes
+2026-10-10T19:31:36.796Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:31:36.796Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660696781 to /voc/work/.claude.json
+2026-10-10T19:31:36.804Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:31:36.860Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.1772.1791660696860
+2026-10-10T19:31:36.860Z [DEBUG] Preserving file permissions: 100600
+2026-10-10T19:31:36.871Z [DEBUG] Temp file written successfully, size: 3866 bytes
+2026-10-10T19:31:36.875Z [DEBUG] Applied original permissions to temp file
+2026-10-10T19:31:36.875Z [DEBUG] Renaming /voc/work/.claude.json.tmp.1772.1791660696860 to /voc/work/.claude.json
+2026-10-10T19:31:36.882Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-10-10T19:31:40.437Z [ERROR] Error: Error: 1P event logging: 15 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:31:40.438Z [ERROR] Error: Error: {"stack":"Error: Failed to export 15 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 15 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-10-10T19:31:53.065Z [DEBUG] MCP server "ide": WebSocket transport closed/disconnected, attempting automatic reconnection
+2026-10-10T19:31:53.072Z [DEBUG] MCP server "ide": Starting connection with timeout of 30000ms
+2026-10-10T19:31:53.073Z [DEBUG] MCP server "ide": Connection failed after 5ms: connect ECONNREFUSED 127.0.0.1:44353
+2026-10-10T19:31:53.073Z [ERROR] MCP server "ide" Connection failed: connect ECONNREFUSED 127.0.0.1:44353
+2026-10-10T19:31:53.073Z [DEBUG] MCP server "ide": WebSocket reconnection attempt 1 completed with status: failed
+2026-10-10T19:31:53.073Z [DEBUG] MCP server "ide": Scheduling reconnection attempt 2 in 1000ms
+2026-10-10T19:31:54.088Z [DEBUG] MCP server "ide": Starting connection with timeout of 30000ms
+2026-10-10T19:31:54.089Z [DEBUG] MCP server "ide": Connection failed after 1ms: connect ECONNREFUSED 127.0.0.1:44353
+2026-10-10T19:31:54.089Z [ERROR] MCP server "ide" Connection failed: connect ECONNREFUSED 127.0.0.1:44353
+2026-10-10T19:31:54.089Z [DEBUG] MCP server "ide": WebSocket reconnection attempt 2 completed with status: failed
+2026-10-10T19:31:54.089Z [DEBUG] MCP server "ide": Scheduling reconnection attempt 3 in 2000ms
+2026-10-10T19:31:56.093Z [DEBUG] MCP server "ide": Starting connection with timeout of 30000ms
+2026-10-10T19:31:56.094Z [DEBUG] MCP server "ide": Connection failed after 2ms: connect ECONNREFUSED 127.0.0.1:44353
+2026-10-10T19:31:56.094Z [ERROR] MCP server "ide" Connection failed: connect ECONNREFUSED 127.0.0.1:44353
+2026-10-10T19:31:56.094Z [DEBUG] MCP server "ide": WebSocket reconnection attempt 3 completed with status: failed
+2026-10-10T19:31:56.094Z [DEBUG] MCP server "ide": Scheduling reconnection attempt 4 in 4000ms
+2026-10-10T19:31:58.109Z [ERROR] Error: Error: 1P event logging: 6 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:31:58.109Z [ERROR] Error: Error: {"stack":"Error: Failed to export 6 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 6 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-10-10T19:32:00.098Z [DEBUG] MCP server "ide": Starting connection with timeout of 30000ms
+2026-10-10T19:32:00.100Z [DEBUG] MCP server "ide": Connection failed after 3ms: connect ECONNREFUSED 127.0.0.1:44353
+2026-10-10T19:32:00.100Z [ERROR] MCP server "ide" Connection failed: connect ECONNREFUSED 127.0.0.1:44353
+2026-10-10T19:32:00.100Z [DEBUG] MCP server "ide": WebSocket reconnection attempt 4 completed with status: failed
+2026-10-10T19:32:00.100Z [DEBUG] MCP server "ide": Scheduling reconnection attempt 5 in 8000ms
+2026-10-10T19:32:05.119Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:32:05.119Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 2 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-10-10T19:32:08.104Z [DEBUG] MCP server "ide": Starting connection with timeout of 30000ms
+2026-10-10T19:32:08.105Z [DEBUG] MCP server "ide": Connection failed after 1ms: connect ECONNREFUSED 127.0.0.1:44353
+2026-10-10T19:32:08.105Z [ERROR] MCP server "ide" Connection failed: connect ECONNREFUSED 127.0.0.1:44353
+2026-10-10T19:32:08.105Z [DEBUG] MCP server "ide": WebSocket reconnection attempt 5 completed with status: failed
+2026-10-10T19:32:08.105Z [DEBUG] MCP server "ide": Max reconnection attempts (5) reached, giving up
+2026-10-10T19:32:13.127Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-10-10T19:32:13.128Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 2 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-10-10T19:32:22.131Z [DEBUG] Failed to check metrics opt-out status: Request failed with status code 401
+2026-10-10T19:32:22.131Z [ERROR] AxiosError: AxiosError: Request failed with status code 401
+    at cy (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:55:1138)
+    at BrotliDecompress.<anonymous> (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:56:9867)
+    at BrotliDecompress.emit (node:events:532:35)
+    at BrotliDecompress.emit (node:domain:488:12)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+    at cUA.request (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:58:2132)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async RS5 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:35194)
+    at async G (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:115:26696)
+    at async UI1 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:35748)
+    at async xH0.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:36561)
+2026-10-10T19:32:22.131Z [DEBUG] Metrics export disabled by organization setting
+2026-10-10T19:32:23.257Z [DEBUG] Getting matching hook commands for SessionEnd with query: prompt_input_exit
+2026-10-10T19:32:23.257Z [DEBUG] Found 0 hook matchers in settings
+2026-10-10T19:32:23.257Z [DEBUG] Matched 0 unique hooks for query "prompt_input_exit" (0 before deduplication)

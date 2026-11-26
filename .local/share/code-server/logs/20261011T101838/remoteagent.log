@@ -1,0 +1,16 @@
+2026-10-11 10:18:38.133 [info] 
+
+
+
+
+2026-10-11 10:18:38.133 [info] Extension host agent started.
+2026-10-11 10:18:46.750 [info] [172.16.6.65][5a016ee0][ManagementConnection] New connection established.
+2026-10-11 10:18:49.861 [info] [172.16.6.65][a987dcc6][ExtensionHostConnection] New connection established.
+2026-10-11 10:18:49.865 [info] [172.16.6.65][a987dcc6][ExtensionHostConnection] <97> Launched Extension Host Process.
+2026-10-11 10:23:14.974 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2026-10-11 10:39:59.147 [info] [172.16.6.65][5a016ee0][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2026-10-11 10:39:59.288 [info] [172.16.6.65][a987dcc6][ExtensionHostConnection] <97> Extension Host Process exited with code: 0, signal: null.
+2026-10-11 10:52:52.105 [info] [172.16.6.65][7995a889][ManagementConnection] New connection established.
+2026-10-11 10:52:55.742 [info] [172.16.6.65][7b3e42ff][ExtensionHostConnection] New connection established.
+2026-10-11 10:52:55.747 [info] [172.16.6.65][7b3e42ff][ExtensionHostConnection] <5139> Launched Extension Host Process.
+2026-10-11 13:16:55.191 [info] [172.16.6.65][7995a889][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...

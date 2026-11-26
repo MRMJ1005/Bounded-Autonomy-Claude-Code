@@ -1,0 +1,584 @@
+2026-11-26T08:43:41.201Z [DEBUG] [init] configureGlobalMTLS starting
+2026-11-26T08:43:41.201Z [DEBUG] [init] configureGlobalMTLS complete
+2026-11-26T08:43:41.201Z [DEBUG] [init] configureGlobalAgents starting
+2026-11-26T08:43:41.202Z [DEBUG] [init] configureGlobalAgents complete
+2026-11-26T08:43:41.211Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-11-26T08:43:41.211Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-11-26T08:43:41.211Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-11-26T08:43:41.218Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-11-26T08:43:41.248Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-11-26T08:43:41.248Z [DEBUG] Total LSP servers loaded: 0
+2026-11-26T08:43:41.248Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-11-26T08:43:41.248Z [DEBUG] LSP manager initialized with 0 servers
+2026-11-26T08:43:41.248Z [DEBUG] [STARTUP] MCP configs loaded in 30ms
+2026-11-26T08:43:41.248Z [DEBUG] LSP server manager initialized successfully
+2026-11-26T08:43:41.248Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-11-26T08:43:41.249Z [DEBUG] [STARTUP] Running setup()...
+2026-11-26T08:43:41.323Z [DEBUG] Stats cache is up to date
+2026-11-26T08:43:41.386Z [DEBUG] Loading skills from: managed=/etc/claude-code/.claude/skills, user=/voc/work/.claude/skills, project=[]
+2026-11-26T08:43:41.406Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-11-26T08:43:41.414Z [DEBUG] Error log sink initialized
+2026-11-26T08:43:41.438Z [DEBUG] Writing to temp file: /voc/work/.claude/todos/a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a-agent-a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a.json.tmp.20840.1795682621438
+2026-11-26T08:43:41.455Z [DEBUG] Temp file written successfully, size: 2 bytes
+2026-11-26T08:43:41.455Z [DEBUG] Renaming /voc/work/.claude/todos/a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a-agent-a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a.json.tmp.20840.1795682621438 to /voc/work/.claude/todos/a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a-agent-a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a.json
+2026-11-26T08:43:41.459Z [DEBUG] File /voc/work/.claude/todos/a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a-agent-a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a.json written atomically
+2026-11-26T08:43:41.488Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-11-26T08:43:41.488Z [DEBUG] Total plugin skills loaded: 0
+2026-11-26T08:43:41.488Z [DEBUG] Total plugin commands loaded: 0
+2026-11-26T08:43:41.488Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-11-26T08:43:41.493Z [DEBUG] [STARTUP] setup() completed in 244ms
+2026-11-26T08:43:41.493Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-11-26T08:43:41.506Z [DEBUG] Total plugin agents loaded: 0
+2026-11-26T08:43:41.506Z [DEBUG] Loaded 0 unique skills (managed: 0, user: 0, project: 0, legacy commands: 0)
+2026-11-26T08:43:41.507Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 0 bundled skills
+2026-11-26T08:43:41.508Z [DEBUG] [STARTUP] Commands and agents loaded in 15ms
+2026-11-26T08:43:41.508Z [DEBUG] [STARTUP] Running showSetupScreens()...
+2026-11-26T08:43:41.510Z [DEBUG] [render] initYoga starting
+2026-11-26T08:43:41.741Z [DEBUG] [Claude in Chrome] Chrome base path does not exist: /voc/work/.config/google-chrome
+2026-11-26T08:43:41.747Z [DEBUG] [render] initYoga complete
+2026-11-26T08:43:41.789Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2026-11-26T08:43:41.789Z [DEBUG] Looking for shell config file: /voc/work/.bashrc
+2026-11-26T08:43:41.789Z [DEBUG] Snapshots directory: /voc/work/.claude/shell-snapshots
+2026-11-26T08:43:41.792Z [DEBUG] Creating snapshot at: /voc/work/.claude/shell-snapshots/snapshot-bash-1795682621789-u6854s.sh
+2026-11-26T08:43:41.792Z [DEBUG] Shell binary exists: true
+2026-11-26T08:43:41.792Z [DEBUG] Execution timeout: 10000ms
+2026-11-26T08:43:41.812Z [DEBUG] [keybindings] KeybindingSetup initialized with 40 bindings, 0 warnings
+2026-11-26T08:43:41.881Z [DEBUG] [keybindings] Skipping file watcher - user customization disabled
+2026-11-26T08:43:42.048Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.20840.1795682622048
+2026-11-26T08:43:42.048Z [DEBUG] Preserving file permissions: 100600
+2026-11-26T08:43:42.076Z [DEBUG] Temp file written successfully, size: 6054 bytes
+2026-11-26T08:43:42.080Z [DEBUG] Applied original permissions to temp file
+2026-11-26T08:43:42.080Z [DEBUG] Renaming /voc/work/.claude.json.tmp.20840.1795682622048 to /voc/work/.claude.json
+2026-11-26T08:43:42.092Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-11-26T08:43:42.114Z [DEBUG] Shell snapshot created successfully (1648 bytes)
+2026-11-26T08:43:46.067Z [DEBUG] [STARTUP] showSetupScreens() completed in 4559ms
+2026-11-26T08:43:46.089Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-11-26T08:43:46.137Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.20840.1795682626137
+2026-11-26T08:43:46.137Z [DEBUG] Preserving file permissions: 100600
+2026-11-26T08:43:46.155Z [DEBUG] Temp file written successfully, size: 6054 bytes
+2026-11-26T08:43:46.158Z [DEBUG] Applied original permissions to temp file
+2026-11-26T08:43:46.158Z [DEBUG] Renaming /voc/work/.claude.json.tmp.20840.1795682626137 to /voc/work/.claude.json
+2026-11-26T08:43:46.170Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-11-26T08:43:46.200Z [DEBUG] Getting matching hook commands for SessionStart with query: startup
+2026-11-26T08:43:46.200Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:43:46.200Z [DEBUG] Matched 0 unique hooks for query "startup" (0 before deduplication)
+2026-11-26T08:43:46.202Z [DEBUG] [render] initYoga starting
+2026-11-26T08:43:46.203Z [DEBUG] [render] initYoga complete
+2026-11-26T08:43:46.240Z [DEBUG] Skills and commands included in Skill tool:
+2026-11-26T08:43:46.241Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:43:46.241Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:43:46.243Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:43:46.249Z [DEBUG] Git remote URL: null
+2026-11-26T08:43:46.249Z [DEBUG] No git remote URL found
+2026-11-26T08:43:46.249Z [DEBUG] Not in a GitHub repository, skipping path mapping update
+2026-11-26T08:43:46.261Z [DEBUG] [keybindings] KeybindingSetup initialized with 40 bindings, 0 warnings
+2026-11-26T08:43:46.424Z [DEBUG] [keybindings] Skipping file watcher - user customization disabled
+2026-11-26T08:43:46.424Z [DEBUG] [REPL:mount] REPL mounted, disabled=false
+2026-11-26T08:43:46.427Z [DEBUG] performStartupChecks called
+2026-11-26T08:43:46.429Z [DEBUG] Starting background plugin installations
+2026-11-26T08:43:46.429Z [DEBUG] performBackgroundPluginInstallations called
+2026-11-26T08:43:46.465Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-11-26T08:43:46.595Z [DEBUG] Setting installation status: 0 marketplaces, 0 installable plugins, 0 uninstallable plugins
+2026-11-26T08:43:46.696Z [DEBUG] Attempting to auto-install official marketplace
+2026-11-26T08:43:46.709Z [DEBUG] Loaded plugins - Enabled: 0, Disabled: 0, Commands: 0, Agents: 0, Errors: 0
+2026-11-26T08:43:46.862Z [DEBUG] MCP server "ide": Starting connection with timeout of 30000ms
+2026-11-26T08:43:46.958Z [DEBUG] MCP server "ide": Successfully connected to ws-ide server in 102ms
+2026-11-26T08:43:46.958Z [DEBUG] MCP server "ide": Connection established with capabilities: {"hasTools":true,"hasPrompts":false,"hasResources":false,"serverVersion":{"name":"Claude Code code-server MCP","version":"1.0.108"}}
+2026-11-26T08:43:47.022Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.20840.1795682627022
+2026-11-26T08:43:47.022Z [DEBUG] Preserving file permissions: 100600
+2026-11-26T08:43:47.037Z [DEBUG] Temp file written successfully, size: 6054 bytes
+2026-11-26T08:43:47.041Z [DEBUG] Applied original permissions to temp file
+2026-11-26T08:43:47.041Z [DEBUG] Renaming /voc/work/.claude.json.tmp.20840.1795682627022 to /voc/work/.claude.json
+2026-11-26T08:43:47.060Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-11-26T08:43:47.364Z [INFO] SSH not configured for GitHub, using HTTPS for anthropics/claude-plugins-official
+2026-11-26T08:43:47.461Z [ERROR] Error: Error: 1: Command failed with ENOENT: code --force --install-extension anthropic.claude-code
+spawn code ENOENT 
+    at F27 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:3004:3956)
+    at async K27 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:3004:1579)
+2026-11-26T08:43:47.827Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2026-11-26T08:43:47.827Z [DEBUG] AutoUpdater: Using global update method
+2026-11-26T08:43:48.111Z [ERROR] hK1: hK1: Insufficient permissions for global npm install.
+    at Uq0 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2929:1139)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async XEA (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2939:43)
+    at async file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:4935:32615
+2026-11-26T08:44:11.551Z [ERROR] Error: Error: 1P event logging: 19 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T08:44:11.551Z [ERROR] Error: Error: {"stack":"Error: Failed to export 19 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 19 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T08:44:13.954Z [WARN] Warning: Failed to clean up temporary marketplace cache at /voc/work/.claude/plugins/marketplaces/anthropics-claude-plugins-official: EBUSY: resource busy or locked, unlink '/voc/work/.claude/plugins/marketplaces/anthropics-claude-plugins-official/.git/objects/pack/.nfs6eed4d6736e367020000cce5'
+2026-11-26T08:44:13.954Z [ERROR] Failed to auto-install official marketplace: Invalid schema: plugins.0.source: Invalid input, plugins.1.source: Invalid input, plugins.6.source: Invalid input, plugins.7.source: Invalid input, plugins.7: Unrecognized key: "displayName", plugins.11.source: Invalid input, plugins.12.source: Invalid input, plugins.13.source: Invalid input, plugins.14.source: Invalid input, plugins.24.source: Invalid input, plugins.25.source: Invalid input, plugins.26.source: Invalid input, plugins.27.source: Invalid input, plugins.28.source: Invalid input, plugins.29.source: Invalid input, plugins.30.source: Invalid input, plugins.31.source: Invalid input, plugins.32.source: Invalid input, plugins.37.source: Invalid input, plugins.39.source: Invalid input, plugins.43.source: Invalid input, plugins.45.source: Invalid input, plugins.47.source: Invalid input, plugins.48.source: Invalid input, plugins.49.source: Invalid input, plugins.56.source: Invalid input, plugins.63.source: Invalid input, plugins.80: Unrecognized key: "displayName", plugins.90.source: Invalid input, plugins.91.source: Invalid input, plugins.96.source: Invalid input, plugins.98.source: Invalid input, plugins.99.source: Invalid input, plugins.102.source: Invalid input, plugins.107.source: Invalid input, plugins.119: Unrecognized key: "displayName", plugins.126.source: Invalid input, plugins.127.source: Invalid input, plugins.128.source: Invalid input, plugins.129.source: Invalid input, plugins.131.source: Invalid input, plugins.133: Unrecognized key: "displayName", plugins.137.source: Invalid input, plugins.139.source: Invalid input, plugins.140.source: Invalid input, plugins.150.source: Invalid input, plugins.152.source: Invalid input, plugins.154.source: Invalid input, plugins.155.source: Invalid input, plugins.156.source: Invalid input, plugins.157.source: Invalid input, plugins.158.source: Invalid input, plugins.168.source: Invalid input, plugins.171.source: Invalid input, plugins.174.source: Invalid input, plugins.176.source: Invalid input, plugins.179.source: Invalid input, plugins.180.source: Invalid input, plugins.181.source: Invalid input, plugins.182.source: Invalid input, plugins.184.source: Invalid input, plugins.185.source: Invalid input, plugins.186.source: Invalid input, plugins.187: Unrecognized key: "displayName", plugins.190.source: Invalid input, plugins.192.source: Invalid input, plugins.193.source: Invalid input, plugins.194.source: Invalid input, plugins.195.source: Invalid input, plugins.197.source: Invalid input, plugins.200.source: Invalid input, plugins.201.source: Invalid input, plugins.202.source: Invalid input, plugins.215.source: Invalid input, plugins.218.source: Invalid input, plugins.221.source: Invalid input, plugins.221: Unrecognized key: "displayName", plugins.222.source: Invalid input, plugins.222: Unrecognized key: "displayName", plugins.225.source: Invalid input, plugins.229.source: Invalid input, plugins.237.source: Invalid input, plugins.237: Unrecognized key: "displayName", plugins.239.source: Invalid input, plugins.240.source: Invalid input, plugins.243.source: Invalid input, plugins.246.source: Invalid input, plugins.247: Unrecognized key: "displayName", plugins.249.source: Invalid input, plugins.251.source: Invalid input, plugins.253.source: Invalid input, plugins.255.source: Invalid input, plugins.256.source: Invalid input, plugins.257.source: Invalid input, plugins.261.source: Invalid input, plugins.267.source: Invalid input, plugins.268.source: Invalid input, plugins.270.source: Invalid input, plugins.276.source: Invalid input, plugins.285.source: Invalid input, plugins.286.source: Invalid input, plugins.287.source: Invalid input, plugins.288.source: Invalid input, plugins.289: Unrecognized key: "displayName", plugins.291.source: Invalid input, plugins.301.source: Invalid input, plugins.302.source: Invalid input, plugins.302: Unrecognized key: "displayName", plugins.304.source: Invalid input, plugins.312: Unrecognized key: "displayName", plugins.313.source: Invalid input, plugins.313: Unrecognized key: "displayName", plugins.314: Unrecognized key: "displayName", plugins.315: Unrecognized key: "displayName", plugins.316: Unrecognized key: "displayName"
+2026-11-26T08:44:13.954Z [ERROR] ConfigParseError: ConfigParseError: Invalid schema: plugins.0.source: Invalid input, plugins.1.source: Invalid input, plugins.6.source: Invalid input, plugins.7.source: Invalid input, plugins.7: Unrecognized key: "displayName", plugins.11.source: Invalid input, plugins.12.source: Invalid input, plugins.13.source: Invalid input, plugins.14.source: Invalid input, plugins.24.source: Invalid input, plugins.25.source: Invalid input, plugins.26.source: Invalid input, plugins.27.source: Invalid input, plugins.28.source: Invalid input, plugins.29.source: Invalid input, plugins.30.source: Invalid input, plugins.31.source: Invalid input, plugins.32.source: Invalid input, plugins.37.source: Invalid input, plugins.39.source: Invalid input, plugins.43.source: Invalid input, plugins.45.source: Invalid input, plugins.47.source: Invalid input, plugins.48.source: Invalid input, plugins.49.source: Invalid input, plugins.56.source: Invalid input, plugins.63.source: Invalid input, plugins.80: Unrecognized key: "displayName", plugins.90.source: Invalid input, plugins.91.source: Invalid input, plugins.96.source: Invalid input, plugins.98.source: Invalid input, plugins.99.source: Invalid input, plugins.102.source: Invalid input, plugins.107.source: Invalid input, plugins.119: Unrecognized key: "displayName", plugins.126.source: Invalid input, plugins.127.source: Invalid input, plugins.128.source: Invalid input, plugins.129.source: Invalid input, plugins.131.source: Invalid input, plugins.133: Unrecognized key: "displayName", plugins.137.source: Invalid input, plugins.139.source: Invalid input, plugins.140.source: Invalid input, plugins.150.source: Invalid input, plugins.152.source: Invalid input, plugins.154.source: Invalid input, plugins.155.source: Invalid input, plugins.156.source: Invalid input, plugins.157.source: Invalid input, plugins.158.source: Invalid input, plugins.168.source: Invalid input, plugins.171.source: Invalid input, plugins.174.source: Invalid input, plugins.176.source: Invalid input, plugins.179.source: Invalid input, plugins.180.source: Invalid input, plugins.181.source: Invalid input, plugins.182.source: Invalid input, plugins.184.source: Invalid input, plugins.185.source: Invalid input, plugins.186.source: Invalid input, plugins.187: Unrecognized key: "displayName", plugins.190.source: Invalid input, plugins.192.source: Invalid input, plugins.193.source: Invalid input, plugins.194.source: Invalid input, plugins.195.source: Invalid input, plugins.197.source: Invalid input, plugins.200.source: Invalid input, plugins.201.source: Invalid input, plugins.202.source: Invalid input, plugins.215.source: Invalid input, plugins.218.source: Invalid input, plugins.221.source: Invalid input, plugins.221: Unrecognized key: "displayName", plugins.222.source: Invalid input, plugins.222: Unrecognized key: "displayName", plugins.225.source: Invalid input, plugins.229.source: Invalid input, plugins.237.source: Invalid input, plugins.237: Unrecognized key: "displayName", plugins.239.source: Invalid input, plugins.240.source: Invalid input, plugins.243.source: Invalid input, plugins.246.source: Invalid input, plugins.247: Unrecognized key: "displayName", plugins.249.source: Invalid input, plugins.251.source: Invalid input, plugins.253.source: Invalid input, plugins.255.source: Invalid input, plugins.256.source: Invalid input, plugins.257.source: Invalid input, plugins.261.source: Invalid input, plugins.267.source: Invalid input, plugins.268.source: Invalid input, plugins.270.source: Invalid input, plugins.276.source: Invalid input, plugins.285.source: Invalid input, plugins.286.source: Invalid input, plugins.287.source: Invalid input, plugins.288.source: Invalid input, plugins.289: Unrecognized key: "displayName", plugins.291.source: Invalid input, plugins.301.source: Invalid input, plugins.302.source: Invalid input, plugins.302: Unrecognized key: "displayName", plugins.304.source: Invalid input, plugins.312: Unrecognized key: "displayName", plugins.313.source: Invalid input, plugins.313: Unrecognized key: "displayName", plugins.314: Unrecognized key: "displayName", plugins.315: Unrecognized key: "displayName", plugins.316: Unrecognized key: "displayName"
+    at J32 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:1759:809)
+    at VI0 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:1759:2668)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async NS (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:1761:681)
+    at async ZH9 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:4985:18167)
+2026-11-26T08:44:14.000Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.20840.1795682654000
+2026-11-26T08:44:14.000Z [DEBUG] Preserving file permissions: 100600
+2026-11-26T08:44:14.016Z [DEBUG] Temp file written successfully, size: 6054 bytes
+2026-11-26T08:44:14.020Z [DEBUG] Applied original permissions to temp file
+2026-11-26T08:44:14.020Z [DEBUG] Renaming /voc/work/.claude.json.tmp.20840.1795682654000 to /voc/work/.claude.json
+2026-11-26T08:44:14.033Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-11-26T08:44:14.046Z [DEBUG] Showing marketplace installation failure notification
+2026-11-26T08:44:34.669Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T08:44:34.669Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T08:44:34.669Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T08:44:34.669Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T08:44:34.747Z [DEBUG] Getting matching hook commands for UserPromptSubmit with query: undefined
+2026-11-26T08:44:34.747Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:44:34.747Z [DEBUG] Matched 0 unique hooks for query "no match query" (0 before deduplication)
+2026-11-26T08:44:34.779Z [DEBUG] FileHistory: Added snapshot for c7001060-4a42-48f1-946a-d2a294f9edfa, tracking 0 files
+2026-11-26T08:44:34.808Z [DEBUG] MCP server "ide": Calling MCP tool: closeAllDiffTabs
+2026-11-26T08:44:34.840Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T08:44:34.843Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:44:34.843Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:44:34.844Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:44:34.844Z [DEBUG] Total plugin output styles loaded: 0
+2026-11-26T08:44:34.854Z [DEBUG] MCP server "ide": Tool 'closeAllDiffTabs' completed successfully in 46ms
+2026-11-26T08:44:34.861Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-11-26T08:44:34.873Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:44:34.873Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:44:34.873Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:44:35.537Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:44:35.562Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:44:38.903Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T08:44:38.912Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T08:44:38.912Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:44:38.912Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T08:44:38.926Z [DEBUG] tree-sitter: WASM files not found
+2026-11-26T08:44:38.979Z [DEBUG] No session environment scripts found
+2026-11-26T08:44:39.035Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T08:44:39.037Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:44:39.037Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:44:39.038Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:44:39.059Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-11-26T08:44:39.059Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:44:39.059Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T08:44:39.087Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2026-11-26T08:44:39.087Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T08:44:39.087Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T08:44:39.087Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T08:44:39.087Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T08:44:39.095Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 8ms
+2026-11-26T08:44:39.108Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-11-26T08:44:39.118Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:44:39.118Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:44:39.118Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:44:39.612Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:44:39.702Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:44:43.673Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T08:44:43.683Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T08:44:43.683Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:44:43.683Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T08:44:43.698Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T08:44:43.699Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:44:43.699Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:44:43.699Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:44:44.077Z [ERROR] Error: Error: 1P event logging: 46 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T08:44:44.077Z [ERROR] Error: Error: {"stack":"Error: Failed to export 46 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 46 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T08:44:44.250Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:44:44.414Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "zip:*"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-11-26T08:44:44.432Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-11-26T08:44:44.475Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.20840.1795682684475
+2026-11-26T08:44:44.475Z [DEBUG] Preserving file permissions: 100600
+2026-11-26T08:44:44.489Z [DEBUG] Temp file written successfully, size: 6095 bytes
+2026-11-26T08:44:44.493Z [DEBUG] Applied original permissions to temp file
+2026-11-26T08:44:44.493Z [DEBUG] Renaming /voc/work/.claude.json.tmp.20840.1795682684475 to /voc/work/.claude.json
+2026-11-26T08:44:44.508Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-11-26T08:44:44.530Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-11-26T08:44:44.530Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:44:44.530Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T08:44:50.528Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-11-26T08:44:50.528Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:44:50.528Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-11-26T08:45:14.104Z [ERROR] Error: Error: 1P event logging: 21 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T08:45:14.104Z [ERROR] Error: Error: {"stack":"Error: Failed to export 21 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 21 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T08:46:03.766Z [DEBUG] Persisting permission update: addRules to source 'localSettings'
+2026-11-26T08:46:03.766Z [DEBUG] Persisting 1 allow rule(s) to localSettings
+2026-11-26T08:46:03.767Z [DEBUG] Writing to temp file: /voc/work/.claude/settings.local.json.tmp.20840.1795682763767
+2026-11-26T08:46:03.782Z [DEBUG] Temp file written successfully, size: 68 bytes
+2026-11-26T08:46:03.782Z [DEBUG] Renaming /voc/work/.claude/settings.local.json.tmp.20840.1795682763767 to /voc/work/.claude/settings.local.json
+2026-11-26T08:46:03.787Z [DEBUG] File /voc/work/.claude/settings.local.json written atomically
+2026-11-26T08:46:03.800Z [DEBUG] Applying permission update: Adding 1 allow rule(s) to destination 'localSettings': ["Bash(zip:*)"]
+2026-11-26T08:46:03.853Z [DEBUG] AutoUpdaterWrapper: Installation type: npm-global
+2026-11-26T08:46:04.795Z [DEBUG] AutoUpdater: Detected installation type: npm-global
+2026-11-26T08:46:04.795Z [DEBUG] AutoUpdater: Using global update method
+2026-11-26T08:46:05.192Z [ERROR] hK1: hK1: Insufficient permissions for global npm install.
+    at Uq0 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2929:1139)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async XEA (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2939:43)
+    at async file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:4935:32615
+2026-11-26T08:46:10.902Z [ERROR] Error: Error: 1P event logging: 192 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T08:46:10.902Z [ERROR] Error: Error: {"stack":"Error: Failed to export 192 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 192 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T08:46:40.957Z [ERROR] Error: Error: 1P event logging: 241 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T08:46:40.957Z [ERROR] Error: Error: {"stack":"Error: Failed to export 241 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 241 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T08:47:11.927Z [ERROR] Error: Error: 1P event logging: 30 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T08:47:11.927Z [ERROR] Error: Error: {"stack":"Error: Failed to export 30 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 30 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T08:47:41.987Z [ERROR] Error: Error: 1P event logging: 30 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T08:47:41.988Z [ERROR] Error: Error: {"stack":"Error: Failed to export 30 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 30 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T08:48:04.124Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T08:48:04.132Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:48:04.132Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:48:04.133Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:48:04.167Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-11-26T08:48:04.167Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:48:04.167Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T08:48:04.202Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2026-11-26T08:48:04.204Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T08:48:04.204Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T08:48:04.205Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T08:48:04.205Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T08:48:04.210Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 8ms
+2026-11-26T08:48:04.286Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-11-26T08:48:04.298Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:48:04.298Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:48:04.298Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:48:04.717Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:48:04.875Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:48:06.098Z [DEBUG] executePreToolHooks called for tool: TaskOutput
+2026-11-26T08:48:06.109Z [DEBUG] Getting matching hook commands for PreToolUse with query: TaskOutput
+2026-11-26T08:48:06.109Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:48:06.109Z [DEBUG] Matched 0 unique hooks for query "TaskOutput" (0 before deduplication)
+2026-11-26T08:48:12.086Z [ERROR] Error: Error: 1P event logging: 39 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T08:48:12.086Z [ERROR] Error: Error: {"stack":"Error: Failed to export 39 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 39 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T08:48:36.239Z [DEBUG] Getting matching hook commands for PostToolUse with query: TaskOutput
+2026-11-26T08:48:36.239Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:48:36.239Z [DEBUG] Matched 0 unique hooks for query "TaskOutput" (0 before deduplication)
+2026-11-26T08:48:36.525Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2026-11-26T08:48:36.526Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T08:48:36.526Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T08:48:36.526Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T08:48:36.526Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T08:48:36.530Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 5ms
+2026-11-26T08:48:36.627Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-11-26T08:48:36.635Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:48:36.635Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:48:36.635Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:48:37.317Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:48:38.561Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T08:48:38.579Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T08:48:38.579Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:48:38.579Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T08:48:38.721Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T08:48:38.722Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:48:38.722Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:48:38.723Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:48:38.749Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-11-26T08:48:38.749Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:48:38.749Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T08:48:38.777Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2026-11-26T08:48:38.778Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T08:48:38.778Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T08:48:38.778Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T08:48:38.778Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T08:48:38.788Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 11ms
+2026-11-26T08:48:38.816Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-11-26T08:48:38.849Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:48:38.849Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:48:38.849Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:48:39.315Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:48:39.419Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:48:42.805Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T08:48:42.819Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T08:48:42.819Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:48:42.819Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T08:48:46.222Z [DEBUG] Failed to check metrics opt-out status: Request failed with status code 401
+2026-11-26T08:48:46.222Z [ERROR] AxiosError: AxiosError: Request failed with status code 401
+    at cy (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:55:1138)
+    at IncomingMessage.<anonymous> (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:56:9867)
+    at IncomingMessage.emit (node:events:532:35)
+    at IncomingMessage.emit (node:domain:488:12)
+    at endReadableNT (node:internal/streams/readable:1696:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)
+    at cUA.request (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:58:2132)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async RS5 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:35194)
+    at async G (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:115:26696)
+    at async UI1 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:35748)
+    at async xH0.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:36561)
+2026-11-26T08:48:46.222Z [DEBUG] Metrics export disabled by organization setting
+2026-11-26T08:49:06.360Z [ERROR] Error: Error: 1P event logging: 42 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T08:49:06.360Z [ERROR] Error: Error: {"stack":"Error: Failed to export 42 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 42 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T08:49:17.391Z [DEBUG] Writing to temp file: /voc/work/.claude.json.tmp.20840.1795682957391
+2026-11-26T08:49:17.391Z [DEBUG] Preserving file permissions: 100600
+2026-11-26T08:49:17.411Z [DEBUG] Temp file written successfully, size: 6123 bytes
+2026-11-26T08:49:17.416Z [DEBUG] Applied original permissions to temp file
+2026-11-26T08:49:17.416Z [DEBUG] Renaming /voc/work/.claude.json.tmp.20840.1795682957391 to /voc/work/.claude.json
+2026-11-26T08:49:17.432Z [DEBUG] File /voc/work/.claude.json written atomically
+2026-11-26T08:49:37.156Z [ERROR] Error: Error: 1P event logging: 30 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T08:49:37.156Z [ERROR] Error: Error: {"stack":"Error: Failed to export 30 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 30 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T08:49:44.232Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T08:49:44.234Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:49:44.234Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:49:44.234Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:49:44.303Z [DEBUG] Persisted tool result to /voc/work/.claude/projects/-voc-work/a0e2133c-4f4b-40cd-bfd4-d0ab8d38498a/tool-results/toolu_01MrxRqw3fkFmmhSgFVVM2cj.txt (146KB)
+2026-11-26T08:49:44.312Z [DEBUG] Getting matching hook commands for PostToolUse with query: Bash
+2026-11-26T08:49:44.312Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:49:44.312Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T08:49:44.395Z [DEBUG] MCP server "ide": Calling MCP tool: getDiagnostics
+2026-11-26T08:49:44.397Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-26T08:49:44.397Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-26T08:49:44.397Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-26T08:49:44.397Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-26T08:49:44.403Z [DEBUG] MCP server "ide": Tool 'getDiagnostics' completed successfully in 8ms
+2026-11-26T08:49:44.436Z [DEBUG] Auto tool search disabled: 400 chars (threshold: 50000, 10% of context)
+2026-11-26T08:49:44.450Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:49:44.450Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:49:44.450Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:49:45.025Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:49:45.064Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:49:46.156Z [DEBUG] executePreToolHooks called for tool: Bash
+2026-11-26T08:49:46.161Z [DEBUG] Getting matching hook commands for PreToolUse with query: Bash
+2026-11-26T08:49:46.161Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:49:46.161Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T08:49:46.187Z [DEBUG] Tool search disabled: MCPSearchTool is not available (may have been disallowed via disallowedTools).
+2026-11-26T08:49:46.188Z [DEBUG] [API:request] Creating client, ANTHROPIC_CUSTOM_HEADERS present: false, has Authorization header: false
+2026-11-26T08:49:46.188Z [DEBUG] [API:auth] OAuth token check starting
+2026-11-26T08:49:46.188Z [DEBUG] [API:auth] OAuth token check complete
+2026-11-26T08:49:46.748Z [DEBUG] Stream started - received first chunk
+2026-11-26T08:49:46.928Z [DEBUG] Permission suggestions for Bash: [
+  {
+    "type": "addRules",
+    "rules": [
+      {
+        "toolName": "Bash",
+        "ruleContent": "ls:*"
+      }
+    ],
+    "behavior": "allow",
+    "destination": "localSettings"
+  }
+]
+2026-11-26T08:49:46.944Z [DEBUG] executePermissionRequestHooks called for tool: Bash
+2026-11-26T08:49:46.953Z [DEBUG] Getting matching hook commands for PermissionRequest with query: Bash
+2026-11-26T08:49:46.953Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:49:46.953Z [DEBUG] Matched 0 unique hooks for query "Bash" (0 before deduplication)
+2026-11-26T08:49:52.951Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-11-26T08:49:52.951Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T08:49:52.951Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-11-26T08:50:07.261Z [ERROR] Error: Error: 1P event logging: 30 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T08:50:07.261Z [ERROR] Error: Error: {"stack":"Error: Failed to export 30 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 30 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T08:50:45.589Z [ERROR] Error: Error: 1P event logging: 1 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T08:50:45.589Z [ERROR] Error: Error: {"stack":"Error: Failed to export 1 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 1 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T08:53:46.065Z [DEBUG] Metrics export disabled by organization setting
+2026-11-26T09:45:19.873Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-11-26T09:45:19.873Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T09:45:19.873Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-11-26T09:45:42.963Z [ERROR] Error: Error: 1P event logging: 16 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T09:45:42.963Z [ERROR] Error: Error: {"stack":"Error: Failed to export 16 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 16 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T09:52:13.473Z [ERROR] Error: Error: 1P event logging: 3 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T09:52:13.473Z [ERROR] Error: Error: {"stack":"Error: Failed to export 3 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 3 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T09:52:37.972Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-11-26T09:52:37.972Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T09:52:37.972Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-11-26T09:52:53.041Z [ERROR] Error: Error: 1P event logging: 5 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T09:52:53.041Z [ERROR] Error: Error: {"stack":"Error: Failed to export 5 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 5 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T09:55:26.226Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-11-26T09:55:26.227Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T09:55:26.227Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-11-26T09:55:48.416Z [ERROR] Error: Error: 1P event logging: 3 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T09:55:48.416Z [ERROR] Error: Error: {"stack":"Error: Failed to export 3 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 3 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T09:59:34.545Z [ERROR] Error: Error: 1P event logging: 12 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T09:59:34.545Z [ERROR] Error: Error: {"stack":"Error: Failed to export 12 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 12 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T10:00:40.776Z [ERROR] Error: Error: 1P event logging: 28 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T10:00:40.777Z [ERROR] Error: Error: {"stack":"Error: Failed to export 28 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 28 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T10:01:13.635Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-11-26T10:01:13.635Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T10:01:13.635Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-11-26T10:01:37.446Z [ERROR] Error: Error: 1P event logging: 7 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T10:01:37.446Z [ERROR] Error: Error: {"stack":"Error: Failed to export 7 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 7 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T10:06:47.809Z [DEBUG] Getting matching hook commands for Notification with query: permission_prompt
+2026-11-26T10:06:47.809Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T10:06:47.809Z [DEBUG] Matched 0 unique hooks for query "permission_prompt" (0 before deduplication)
+2026-11-26T10:07:11.829Z [ERROR] Error: Error: 1P event logging: 2 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T10:07:11.829Z [ERROR] Error: Error: {"stack":"Error: Failed to export 2 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 2 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T10:27:07.625Z [ERROR] Error: Error: 1P event logging: 15 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T10:27:07.625Z [ERROR] Error: Error: {"stack":"Error: Failed to export 15 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 15 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T10:29:10.326Z [ERROR] Error: Error: 1P event logging: 11 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T10:29:10.326Z [ERROR] Error: Error: {"stack":"Error: Failed to export 11 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 11 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T10:30:13.956Z [ERROR] Error: Error: 1P event logging: 3 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T10:30:13.956Z [ERROR] Error: Error: {"stack":"Error: Failed to export 3 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 3 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T10:31:04.190Z [ERROR] Error: Error: 1P event logging: 1 events failed to export
+    at ua1.queueFailedEvents (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:2038)
+    at async ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1195)
+2026-11-26T10:31:04.190Z [ERROR] Error: Error: {"stack":"Error: Failed to export 1 events\n    at ua1.doExport (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:261:1297)","message":"Failed to export 1 events","name":"Error"}
+    at TH0.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:2283:34862)
+    at Zn1.error (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:10521)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:41546
+    at $u3 (file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:255:42092)
+    at file:///usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js:256:20245
+2026-11-26T10:51:18.291Z [DEBUG] Getting matching hook commands for SessionEnd with query: other
+2026-11-26T10:51:18.291Z [DEBUG] Found 0 hook matchers in settings
+2026-11-26T10:51:18.291Z [DEBUG] Matched 0 unique hooks for query "other" (0 before deduplication)

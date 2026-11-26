@@ -1,0 +1,611 @@
+2026-11-26 06:35:21.464 [info] [main] Log level: Info
+2026-11-26 06:35:21.465 [info] [main] Validating found git in: "git"
+2026-11-26 06:35:21.469 [info] [main] Using git "2.25.1" from "git"
+2026-11-26 06:35:21.477 [info] [Model][doInitialScan] Initial repository scan started
+2026-11-26 06:35:21.482 [info] > git rev-parse --show-toplevel [141ms]
+2026-11-26 06:35:21.486 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 06:35:21.808 [info] > git rev-parse --show-toplevel [147ms]
+2026-11-26 06:35:21.812 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 06:35:21.921 [info] > git rev-parse --show-toplevel [36ms]
+2026-11-26 06:35:21.927 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 06:35:21.981 [info] > git rev-parse --show-toplevel [18ms]
+2026-11-26 06:35:21.984 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 06:35:22.046 [info] > git rev-parse --show-toplevel [24ms]
+2026-11-26 06:35:22.050 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 06:35:22.093 [info] > git rev-parse --show-toplevel [16ms]
+2026-11-26 06:35:22.098 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 06:35:22.146 [info] > git rev-parse --show-toplevel [19ms]
+2026-11-26 06:35:22.150 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 06:35:23.423 [info] > git rev-parse --show-toplevel [1246ms]
+2026-11-26 06:35:23.427 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 06:35:23.473 [info] > git rev-parse --show-toplevel [23ms]
+2026-11-26 06:35:23.477 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 06:35:23.559 [info] > git rev-parse --show-toplevel [50ms]
+2026-11-26 06:35:23.665 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [67ms]
+2026-11-26 06:35:23.700 [info] [Model][openRepository] Opened repository (path): /voc/work/cd14715-claude-code-classroom
+2026-11-26 06:35:23.704 [info] [Model][openRepository] Opened repository (real path): /voc/work/cd14715-claude-code-classroom
+2026-11-26 06:35:23.707 [info] [Model][openRepository] Opened repository (kind): repository
+2026-11-26 06:35:23.715 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-11-26 06:35:23.897 [info] > git config --get commit.template [153ms]
+2026-11-26 06:35:24.100 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [205ms]
+2026-11-26 06:35:24.346 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [207ms]
+2026-11-26 06:35:24.353 [info] > git status -z -uall [233ms]
+2026-11-26 06:35:24.449 [info] > git config --get commit.template [31ms]
+2026-11-26 06:35:24.457 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [67ms]
+2026-11-26 06:35:24.564 [info] > git config --get --local branch.main.vscode-merge-base [82ms]
+2026-11-26 06:35:24.586 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [139ms]
+2026-11-26 06:35:24.644 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [58ms]
+2026-11-26 06:35:24.818 [info] > git merge-base refs/heads/main refs/remotes/origin/main [147ms]
+2026-11-26 06:35:24.854 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [213ms]
+2026-11-26 06:35:24.861 [info] > git status -z -uall [238ms]
+2026-11-26 06:35:24.866 [info] > git check-ignore -v -z --stdin [54ms]
+2026-11-26 06:35:24.916 [info] > git diff --name-status -z --diff-filter=ADMR 6820a25f893292bacf37063bd7f43e2d5df73f3b...refs/remotes/origin/main [62ms]
+2026-11-26 06:35:25.238 [info] > git merge-base refs/heads/main refs/remotes/origin/main [331ms]
+2026-11-26 06:35:25.392 [info] > git diff --name-status -z --diff-filter=ADMR 6820a25f893292bacf37063bd7f43e2d5df73f3b...refs/remotes/origin/main [95ms]
+2026-11-26 06:39:23.800 [info] > git rev-parse --show-toplevel [9ms]
+2026-11-26 06:39:23.801 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 06:39:35.866 [info] > git rev-parse --show-toplevel [8ms]
+2026-11-26 06:39:35.871 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 06:40:51.611 [info] > git config --get commit.template [21ms]
+2026-11-26 06:40:51.695 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [86ms]
+2026-11-26 06:40:51.832 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [97ms]
+2026-11-26 06:40:52.537 [info] > git status -z -uall [818ms]
+2026-11-26 06:42:15.603 [info] > git check-ignore -v -z --stdin [140ms]
+2026-11-26 06:42:16.780 [info] > git check-ignore -v -z --stdin [42ms]
+2026-11-26 06:42:33.543 [info] > git check-ignore -v -z --stdin [20ms]
+2026-11-26 06:42:35.444 [info] > git check-ignore -v -z --stdin [19ms]
+2026-11-26 06:42:37.595 [info] > git ls-files --stage -- project/starter/.env.example [17ms]
+2026-11-26 06:42:37.629 [info] > git show --textconv :project/starter/.env.example [67ms]
+2026-11-26 06:42:37.642 [info] > git cat-file -s 1e507d47248418d909f35c9591bbcad342a6357c [28ms]
+2026-11-26 06:42:55.808 [info] > git check-ignore -v -z --stdin [21ms]
+2026-11-26 06:43:01.802 [info] > git check-ignore -v -z --stdin [21ms]
+2026-11-26 06:43:04.964 [info] > git check-ignore -v -z --stdin [20ms]
+2026-11-26 06:43:07.816 [info] > git show --textconv :project/starter/src/agents/index.ts [102ms]
+2026-11-26 06:43:07.838 [info] > git ls-files --stage -- project/starter/src/agents/index.ts [64ms]
+2026-11-26 06:43:08.026 [info] > git cat-file -s c26677746b538f3bb233056478d9a2277dbff086 [127ms]
+2026-11-26 06:43:58.602 [info] > git check-ignore -v -z --stdin [63ms]
+2026-11-26 06:44:25.806 [info] > git blame --root --incremental fb145dbd38eea15e8cec7250a212017b6451df5f -- project/starter/src/agents/index.ts [453ms]
+2026-11-26 06:44:29.024 [info] > git config --get commit.template [18ms]
+2026-11-26 06:44:29.073 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [51ms]
+2026-11-26 06:44:29.199 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [81ms]
+2026-11-26 06:44:29.735 [info] > git status -z -uall [636ms]
+2026-11-26 06:46:41.809 [info] > git check-ignore -v -z --stdin [46ms]
+2026-11-26 06:46:41.879 [info] > git config --get commit.template [33ms]
+2026-11-26 06:46:41.971 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [97ms]
+2026-11-26 06:46:42.089 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [79ms]
+2026-11-26 06:46:42.618 [info] > git show --textconv :project/starter/src/agents/code-quality-analyzer.ts [21ms]
+2026-11-26 06:46:42.640 [info] > git ls-files --stage -- project/starter/src/agents/code-quality-analyzer.ts [26ms]
+2026-11-26 06:46:42.668 [info] > git hash-object -t tree /dev/null [29ms]
+2026-11-26 06:46:42.673 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/src/agents/code-quality-analyzer.ts.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Fsrc%2Fagents%2Fcode-quality-analyzer.ts%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 06:46:42.682 [info] > git hash-object -t tree /dev/null [18ms]
+2026-11-26 06:46:42.685 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/src/agents/code-quality-analyzer.ts.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Fsrc%2Fagents%2Fcode-quality-analyzer.ts%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 06:46:42.694 [info] > git status -z -uall [702ms]
+2026-11-26 06:47:10.413 [info] > git check-ignore -v -z --stdin [26ms]
+2026-11-26 06:47:10.639 [info] > git config --get commit.template [20ms]
+2026-11-26 06:47:10.693 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [55ms]
+2026-11-26 06:47:10.803 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [63ms]
+2026-11-26 06:47:10.822 [info] > git status -z -uall [102ms]
+2026-11-26 06:47:11.119 [info] > git show --textconv :project/starter/src/agents/refactoring-suggester.ts [29ms]
+2026-11-26 06:47:11.123 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/src/agents/refactoring-suggester.ts.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Fsrc%2Fagents%2Frefactoring-suggester.ts%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 06:47:11.135 [info] > git ls-files --stage -- project/starter/src/agents/refactoring-suggester.ts [20ms]
+2026-11-26 06:47:11.139 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/src/agents/refactoring-suggester.ts.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Fsrc%2Fagents%2Frefactoring-suggester.ts%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 06:47:31.452 [info] > git check-ignore -v -z --stdin [22ms]
+2026-11-26 06:47:31.641 [info] > git config --get commit.template [19ms]
+2026-11-26 06:47:31.699 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [60ms]
+2026-11-26 06:47:31.804 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [60ms]
+2026-11-26 06:47:31.849 [info] > git status -z -uall [128ms]
+2026-11-26 06:47:32.030 [info] > git show --textconv :project/starter/src/agents/test-coverage-analyzer.ts [66ms]
+2026-11-26 06:47:32.035 [info] > git ls-files --stage -- project/starter/src/agents/test-coverage-analyzer.ts [51ms]
+2026-11-26 06:47:32.039 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/src/agents/test-coverage-analyzer.ts.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Fsrc%2Fagents%2Ftest-coverage-analyzer.ts%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 06:47:32.043 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/src/agents/test-coverage-analyzer.ts.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Fsrc%2Fagents%2Ftest-coverage-analyzer.ts%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 06:47:57.503 [info] > git config --get commit.template [20ms]
+2026-11-26 06:47:57.571 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [71ms]
+2026-11-26 06:47:57.676 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2026-11-26 06:47:58.232 [info] > git status -z -uall [641ms]
+2026-11-26 06:48:18.576 [info] > git config --get commit.template [64ms]
+2026-11-26 06:48:18.701 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [171ms]
+2026-11-26 06:48:18.797 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [58ms]
+2026-11-26 06:48:18.837 [info] > git status -z -uall [113ms]
+2026-11-26 06:48:24.415 [info] > git config --get commit.template [37ms]
+2026-11-26 06:48:24.449 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [52ms]
+2026-11-26 06:48:24.551 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [65ms]
+2026-11-26 06:48:24.585 [info] > git status -z -uall [114ms]
+2026-11-26 06:48:30.241 [info] > git config --get commit.template [19ms]
+2026-11-26 06:48:30.287 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [46ms]
+2026-11-26 06:48:30.411 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [82ms]
+2026-11-26 06:48:30.447 [info] > git status -z -uall [137ms]
+2026-11-26 06:48:38.417 [info] > git config --get commit.template [18ms]
+2026-11-26 06:48:38.457 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [41ms]
+2026-11-26 06:48:38.563 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [57ms]
+2026-11-26 06:48:38.601 [info] > git status -z -uall [115ms]
+2026-11-26 06:49:00.398 [info] > git config --get commit.template [17ms]
+2026-11-26 06:49:00.451 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [55ms]
+2026-11-26 06:49:00.551 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [67ms]
+2026-11-26 06:49:01.148 [info] > git status -z -uall [678ms]
+2026-11-26 06:49:03.677 [info] > git show --textconv :project/starter/src/agents/index.ts [31ms]
+2026-11-26 06:49:03.683 [info] > git ls-files --stage -- project/starter/src/agents/index.ts [21ms]
+2026-11-26 06:49:03.730 [info] > git cat-file -s c26677746b538f3bb233056478d9a2277dbff086 [25ms]
+2026-11-26 06:49:28.285 [info] > git show --textconv :project/starter/src/config/mcp.config.ts [43ms]
+2026-11-26 06:49:28.307 [info] > git ls-files --stage -- project/starter/src/config/mcp.config.ts [37ms]
+2026-11-26 06:49:28.369 [info] > git cat-file -s fc1cb7ce34c0f2711fa04aa10630c711c4e11e0f [36ms]
+2026-11-26 06:50:01.938 [info] > git blame --root --incremental fb145dbd38eea15e8cec7250a212017b6451df5f -- project/starter/src/config/mcp.config.ts [223ms]
+2026-11-26 06:50:06.655 [info] > git config --get commit.template [44ms]
+2026-11-26 06:50:06.717 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [66ms]
+2026-11-26 06:50:06.874 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [89ms]
+2026-11-26 06:50:07.526 [info] > git status -z -uall [771ms]
+2026-11-26 06:50:12.593 [info] > git config --get commit.template [28ms]
+2026-11-26 06:50:12.661 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [70ms]
+2026-11-26 06:50:12.782 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [67ms]
+2026-11-26 06:50:12.800 [info] > git status -z -uall [106ms]
+2026-11-26 06:50:24.329 [info] > git check-ignore -v -z --stdin [50ms]
+2026-11-26 06:51:21.896 [info] > git check-ignore -v -z --stdin [43ms]
+2026-11-26 06:51:22.089 [info] > git config --get commit.template [23ms]
+2026-11-26 06:51:22.163 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [76ms]
+2026-11-26 06:51:22.319 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [111ms]
+2026-11-26 06:51:22.898 [info] > git status -z -uall [710ms]
+2026-11-26 06:51:23.150 [info] > git show --textconv :project/starter/src/prompts/code-qualit [19ms]
+2026-11-26 06:51:23.154 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/src/prompts/code-qualit.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Fsrc%2Fprompts%2Fcode-qualit%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 06:51:23.163 [info] > git ls-files --stage -- project/starter/src/prompts/code-qualit [17ms]
+2026-11-26 06:51:23.167 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/src/prompts/code-qualit.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Fsrc%2Fprompts%2Fcode-qualit%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 06:51:56.812 [info] > git config --get commit.template [17ms]
+2026-11-26 06:51:56.854 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [43ms]
+2026-11-26 06:51:56.949 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [56ms]
+2026-11-26 06:51:56.978 [info] > git status -z -uall [102ms]
+2026-11-26 06:51:59.243 [info] > git check-ignore -v -z --stdin [22ms]
+2026-11-26 06:53:56.092 [info] > git check-ignore -v -z --stdin [40ms]
+2026-11-26 06:53:56.304 [info] > git config --get commit.template [23ms]
+2026-11-26 06:53:56.385 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [83ms]
+2026-11-26 06:53:56.520 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [87ms]
+2026-11-26 06:53:57.172 [info] > git status -z -uall [759ms]
+2026-11-26 06:53:58.140 [info] > git show --textconv :project/starter/src/prompts/orchestrator.prompt.ts [21ms]
+2026-11-26 06:53:58.144 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/src/prompts/orchestrator.prompt.ts.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Fsrc%2Fprompts%2Forchestrator.prompt.ts%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 06:53:58.153 [info] > git ls-files --stage -- project/starter/src/prompts/orchestrator.prompt.ts [19ms]
+2026-11-26 06:53:58.158 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/src/prompts/orchestrator.prompt.ts.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Fsrc%2Fprompts%2Forchestrator.prompt.ts%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 06:54:28.459 [info] > git config --get commit.template [20ms]
+2026-11-26 06:54:28.486 [info] > git check-ignore -v -z --stdin [29ms]
+2026-11-26 06:54:28.521 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [46ms]
+2026-11-26 06:54:28.617 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [57ms]
+2026-11-26 06:54:28.660 [info] > git status -z -uall [118ms]
+2026-11-26 06:55:01.618 [info] > git check-ignore -v -z --stdin [28ms]
+2026-11-26 06:55:01.769 [info] > git config --get commit.template [19ms]
+2026-11-26 06:55:01.828 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [61ms]
+2026-11-26 06:55:01.949 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [81ms]
+2026-11-26 06:55:02.533 [info] > git status -z -uall [684ms]
+2026-11-26 06:55:23.948 [info] > git show --textconv :project/starter/src/prompts/index.ts [31ms]
+2026-11-26 06:55:23.951 [info] > git ls-files --stage -- project/starter/src/prompts/index.ts [17ms]
+2026-11-26 06:55:24.000 [info] > git cat-file -s 274e3e3b17d16bb79e1b7f5106dc35ebaebc9b1c [31ms]
+2026-11-26 06:56:33.881 [info] > git config --get commit.template [44918ms]
+2026-11-26 06:56:34.404 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [319ms]
+2026-11-26 06:56:34.408 [info] > git blame --root --incremental fb145dbd38eea15e8cec7250a212017b6451df5f -- project/starter/src/prompts/index.ts [45470ms]
+2026-11-26 06:56:34.808 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [176ms]
+2026-11-26 06:56:35.082 [info] > git status -z -uall [518ms]
+2026-11-26 06:56:40.155 [info] > git config --get commit.template [33ms]
+2026-11-26 06:56:40.217 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [65ms]
+2026-11-26 06:56:40.339 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [65ms]
+2026-11-26 06:56:40.361 [info] > git status -z -uall [112ms]
+2026-11-26 06:56:43.182 [info] > git check-ignore -v -z --stdin [28ms]
+2026-11-26 06:56:56.517 [info] > git show --textconv :project/starter/src/types/analysis-results.ts [30ms]
+2026-11-26 06:56:56.524 [info] > git ls-files --stage -- project/starter/src/types/analysis-results.ts [21ms]
+2026-11-26 06:56:56.576 [info] > git cat-file -s 7f2a9397db28718f400f2a18c0fce8900a0ff962 [34ms]
+2026-11-26 06:57:21.903 [info] > git show --textconv :project/starter/src/types/index.ts [29ms]
+2026-11-26 06:57:21.906 [info] > git ls-files --stage -- project/starter/src/types/index.ts [17ms]
+2026-11-26 06:57:21.962 [info] > git cat-file -s 4344fc8863d34dad9098799319f6ccefdf13e0b9 [38ms]
+2026-11-26 06:57:29.028 [info] > git show --textconv :project/starter/src/types/report-types.ts [36ms]
+2026-11-26 06:57:29.033 [info] > git ls-files --stage -- project/starter/src/types/report-types.ts [23ms]
+2026-11-26 06:57:29.098 [info] > git cat-file -s f415e0ecf293b5bf3c1d2dbf2f22100fe4690bcb [42ms]
+2026-11-26 06:58:15.002 [info] > git check-ignore -v -z --stdin [35ms]
+2026-11-26 06:58:22.224 [info] > git ls-files --stage -- project/starter/src/utils/error-handler.ts [18ms]
+2026-11-26 06:58:22.244 [info] > git show --textconv :project/starter/src/utils/error-handler.ts [53ms]
+2026-11-26 06:58:22.275 [info] > git cat-file -s d83f768cd522377d824bfff4a86c7cc8ffe315ed [31ms]
+2026-11-26 06:58:26.172 [info] > git show --textconv :project/starter/src/utils/index.ts [26ms]
+2026-11-26 06:58:26.178 [info] > git ls-files --stage -- project/starter/src/utils/index.ts [18ms]
+2026-11-26 06:58:26.223 [info] > git cat-file -s d036517e8d6a2f462ff8b65cb2fb468a156ee74b [29ms]
+2026-11-26 06:58:31.264 [info] > git show --textconv :project/starter/src/utils/error-handler.ts [28ms]
+2026-11-26 06:58:31.270 [info] > git ls-files --stage -- project/starter/src/utils/error-handler.ts [20ms]
+2026-11-26 06:58:31.313 [info] > git cat-file -s d83f768cd522377d824bfff4a86c7cc8ffe315ed [25ms]
+2026-11-26 06:59:06.656 [info] > git blame --root --incremental fb145dbd38eea15e8cec7250a212017b6451df5f -- project/starter/src/utils/error-handler.ts [180ms]
+2026-11-26 06:59:46.603 [info] > git config --get commit.template [23ms]
+2026-11-26 06:59:46.659 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [58ms]
+2026-11-26 06:59:46.777 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [83ms]
+2026-11-26 06:59:47.379 [info] > git status -z -uall [700ms]
+2026-11-26 06:59:48.651 [info] > git show --textconv :project/starter/src/utils/index.ts [34ms]
+2026-11-26 06:59:48.662 [info] > git ls-files --stage -- project/starter/src/utils/index.ts [25ms]
+2026-11-26 06:59:48.710 [info] > git cat-file -s d036517e8d6a2f462ff8b65cb2fb468a156ee74b [24ms]
+2026-11-26 07:00:06.857 [info] > git blame --root --incremental fb145dbd38eea15e8cec7250a212017b6451df5f -- project/starter/src/utils/index.ts [213ms]
+2026-11-26 07:00:11.264 [info] > git config --get commit.template [17ms]
+2026-11-26 07:00:11.306 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [43ms]
+2026-11-26 07:00:11.405 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [62ms]
+2026-11-26 07:00:11.464 [info] > git status -z -uall [137ms]
+2026-11-26 07:00:12.919 [info] > git show --textconv :project/starter/src/utils/logger.ts [30ms]
+2026-11-26 07:00:12.924 [info] > git ls-files --stage -- project/starter/src/utils/logger.ts [18ms]
+2026-11-26 07:00:12.982 [info] > git cat-file -s 9bc65c7b49586fd7a9d5f89dede1f282d1950236 [31ms]
+2026-11-26 07:01:50.684 [info] > git ls-files --stage -- project/starter/src/utils/rate-limiter.ts [28ms]
+2026-11-26 07:01:50.713 [info] > git show --textconv :project/starter/src/utils/rate-limiter.ts [79ms]
+2026-11-26 07:01:50.757 [info] > git cat-file -s 542e8a90cda7928abb06848dcbf40b26247d700c [46ms]
+2026-11-26 07:02:43.232 [info] > git blame --root --incremental fb145dbd38eea15e8cec7250a212017b6451df5f -- project/starter/src/utils/rate-limiter.ts [201ms]
+2026-11-26 07:03:11.443 [info] > git ls-files --stage -- project/starter/src/utils/report-generator.ts [25ms]
+2026-11-26 07:03:11.469 [info] > git show --textconv :project/starter/src/utils/report-generator.ts [69ms]
+2026-11-26 07:03:11.504 [info] > git cat-file -s 74941f12002ac7262536294a51f360e297f755e7 [36ms]
+2026-11-26 07:03:46.921 [info] > git config --get commit.template [20ms]
+2026-11-26 07:03:47.001 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [81ms]
+2026-11-26 07:03:47.130 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [89ms]
+2026-11-26 07:03:47.711 [info] > git status -z -uall [689ms]
+2026-11-26 07:03:50.347 [info] > git show --textconv :project/starter/src/main.ts [29ms]
+2026-11-26 07:03:50.353 [info] > git ls-files --stage -- project/starter/src/main.ts [18ms]
+2026-11-26 07:03:50.400 [info] > git cat-file -s 085ce9a0d01b0ee91c19576bb02dfdafee265ac5 [30ms]
+2026-11-26 07:04:07.477 [info] > git blame --root --incremental fb145dbd38eea15e8cec7250a212017b6451df5f -- project/starter/src/main.ts [179ms]
+2026-11-26 07:04:11.880 [info] > git config --get commit.template [22ms]
+2026-11-26 07:04:11.936 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [58ms]
+2026-11-26 07:04:12.051 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [60ms]
+2026-11-26 07:04:12.097 [info] > git status -z -uall [131ms]
+2026-11-26 07:04:27.320 [info] > git show --textconv :project/starter/src/orchestrator.ts [29ms]
+2026-11-26 07:04:27.321 [info] > git ls-files --stage -- project/starter/src/orchestrator.ts [17ms]
+2026-11-26 07:04:27.374 [info] > git cat-file -s a7a237714250b97599c1441db11d0c4bc0f5a8cd [32ms]
+2026-11-26 07:04:38.624 [info] > git blame --root --incremental fb145dbd38eea15e8cec7250a212017b6451df5f -- project/starter/src/orchestrator.ts [154ms]
+2026-11-26 07:04:43.004 [info] > git config --get commit.template [19ms]
+2026-11-26 07:04:43.050 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [49ms]
+2026-11-26 07:04:43.158 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2026-11-26 07:04:43.188 [info] > git status -z -uall [117ms]
+2026-11-26 07:04:53.012 [info] > git config --get commit.template [17ms]
+2026-11-26 07:04:53.064 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [53ms]
+2026-11-26 07:04:53.169 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [68ms]
+2026-11-26 07:04:53.765 [info] > git status -z -uall [680ms]
+2026-11-26 07:04:56.316 [info] > git check-ignore -v -z --stdin [24ms]
+2026-11-26 07:05:30.987 [info] > git check-ignore -v -z --stdin [82ms]
+2026-11-26 07:05:31.359 [info] > git config --get commit.template [24ms]
+2026-11-26 07:05:31.421 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [65ms]
+2026-11-26 07:05:31.539 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [71ms]
+2026-11-26 07:05:31.597 [info] > git status -z -uall [148ms]
+2026-11-26 07:05:31.835 [info] > git show --textconv :project/starter/tests/main.test.ts [19ms]
+2026-11-26 07:05:31.842 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/tests/main.test.ts.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Ftests%2Fmain.test.ts%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:05:31.851 [info] > git ls-files --stage -- project/starter/tests/main.test.ts [20ms]
+2026-11-26 07:05:31.855 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/tests/main.test.ts.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Ftests%2Fmain.test.ts%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:05:47.885 [info] > git config --get commit.template [24ms]
+2026-11-26 07:05:47.934 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [51ms]
+2026-11-26 07:05:48.041 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [65ms]
+2026-11-26 07:05:48.062 [info] > git status -z -uall [106ms]
+2026-11-26 07:05:53.824 [info] > git config --get commit.template [29ms]
+2026-11-26 07:05:53.875 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [57ms]
+2026-11-26 07:05:53.984 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [67ms]
+2026-11-26 07:05:54.572 [info] > git status -z -uall [673ms]
+2026-11-26 07:06:08.885 [info] > git config --get commit.template [17ms]
+2026-11-26 07:06:08.945 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [62ms]
+2026-11-26 07:06:09.055 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [61ms]
+2026-11-26 07:06:09.073 [info] > git status -z -uall [100ms]
+2026-11-26 07:06:10.619 [info] > git show --textconv :project/starter/tests/orchestrator.test.ts [28ms]
+2026-11-26 07:06:10.626 [info] > git ls-files --stage -- project/starter/tests/orchestrator.test.ts [23ms]
+2026-11-26 07:06:10.675 [info] > git cat-file -s 85d9a57730b9153c1b0a6837ece09d5106a46c56 [28ms]
+2026-11-26 07:06:21.353 [info] > git blame --root --incremental fb145dbd38eea15e8cec7250a212017b6451df5f -- project/starter/tests/orchestrator.test.ts [192ms]
+2026-11-26 07:06:28.070 [info] > git config --get commit.template [20ms]
+2026-11-26 07:06:28.116 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [47ms]
+2026-11-26 07:06:28.211 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [58ms]
+2026-11-26 07:06:28.232 [info] > git status -z -uall [94ms]
+2026-11-26 07:06:31.973 [info] > git check-ignore -v -z --stdin [28ms]
+2026-11-26 07:06:50.976 [info] > git check-ignore -v -z --stdin [20ms]
+2026-11-26 07:06:56.779 [info] > git ls-files --stage -- project/starter/.claude/skills/javascript-best-practices/SKILL.md [21ms]
+2026-11-26 07:06:56.803 [info] > git show --textconv :project/starter/.claude/skills/javascript-best-practices/SKILL.md [61ms]
+2026-11-26 07:06:56.833 [info] > git cat-file -s 09bf330ad888cb56284b5942e80afa273590b6f6 [32ms]
+2026-11-26 07:07:16.118 [info] > git show --textconv :project/starter/.claude/skills/README.md [26ms]
+2026-11-26 07:07:16.126 [info] > git ls-files --stage -- project/starter/.claude/skills/README.md [17ms]
+2026-11-26 07:07:16.171 [info] > git cat-file -s 6f2d17e85de4bda1b0cb72ec90c41d73516cdc74 [30ms]
+2026-11-26 07:10:39.843 [info] > git config --get commit.template [27ms]
+2026-11-26 07:10:39.927 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [86ms]
+2026-11-26 07:10:40.093 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [116ms]
+2026-11-26 07:10:40.607 [info] > git check-ignore -v -z --stdin [25ms]
+2026-11-26 07:10:40.625 [info] > git status -z -uall [674ms]
+2026-11-26 07:10:44.152 [info] > git check-ignore -v -z --stdin [22ms]
+2026-11-26 07:12:32.898 [info] > git config --get commit.template [24ms]
+2026-11-26 07:12:33.014 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [118ms]
+2026-11-26 07:12:33.195 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [142ms]
+2026-11-26 07:12:34.270 [info] > git status -z -uall [1234ms]
+2026-11-26 07:12:39.334 [info] > git config --get commit.template [22ms]
+2026-11-26 07:12:39.398 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [64ms]
+2026-11-26 07:12:39.581 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [92ms]
+2026-11-26 07:12:39.691 [info] > git status -z -uall [230ms]
+2026-11-26 07:12:44.741 [info] > git config --get commit.template [18ms]
+2026-11-26 07:12:44.791 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [51ms]
+2026-11-26 07:12:44.917 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [79ms]
+2026-11-26 07:12:44.941 [info] > git status -z -uall [126ms]
+2026-11-26 07:12:46.712 [info] > git check-ignore -v -z --stdin [33ms]
+2026-11-26 07:13:14.786 [info] > git config --get commit.template [58ms]
+2026-11-26 07:13:14.861 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [80ms]
+2026-11-26 07:13:14.997 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [69ms]
+2026-11-26 07:13:15.876 [info] > git status -z -uall [977ms]
+2026-11-26 07:13:18.338 [info] > git check-ignore -v -z --stdin [108ms]
+2026-11-26 07:13:21.098 [info] > git config --get commit.template [112ms]
+2026-11-26 07:13:21.204 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [116ms]
+2026-11-26 07:13:21.459 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [146ms]
+2026-11-26 07:13:21.641 [info] > git status -z -uall [394ms]
+2026-11-26 07:13:45.107 [info] > git rev-parse --show-toplevel [189ms]
+2026-11-26 07:13:45.112 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:13:45.458 [info] > git rev-parse --show-toplevel [224ms]
+2026-11-26 07:13:45.462 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:13:45.785 [info] > git rev-parse --show-toplevel [227ms]
+2026-11-26 07:13:45.789 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:13:46.038 [info] > git rev-parse --show-toplevel [176ms]
+2026-11-26 07:13:46.042 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:13:46.220 [info] > git rev-parse --show-toplevel [107ms]
+2026-11-26 07:13:46.224 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:13:46.306 [info] > git rev-parse --show-toplevel [42ms]
+2026-11-26 07:13:46.310 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:13:46.485 [info] > git rev-parse --show-toplevel [90ms]
+2026-11-26 07:13:46.491 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:13:46.618 [info] > git rev-parse --show-toplevel [66ms]
+2026-11-26 07:13:46.623 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:13:46.876 [info] > git rev-parse --show-toplevel [160ms]
+2026-11-26 07:13:46.879 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:13:47.032 [info] > git rev-parse --show-toplevel [88ms]
+2026-11-26 07:13:47.037 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:13:47.303 [info] > git rev-parse --show-toplevel [161ms]
+2026-11-26 07:13:47.308 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:13:47.561 [info] > git rev-parse --show-toplevel [187ms]
+2026-11-26 07:13:47.565 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:23.821 [info] > git rev-parse --show-toplevel [52ms]
+2026-11-26 07:14:23.821 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:23.886 [info] > git rev-parse --show-toplevel [25ms]
+2026-11-26 07:14:23.890 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:23.960 [info] > git rev-parse --show-toplevel [21ms]
+2026-11-26 07:14:23.966 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:24.010 [info] > git rev-parse --show-toplevel [18ms]
+2026-11-26 07:14:24.015 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:24.055 [info] > git rev-parse --show-toplevel [14ms]
+2026-11-26 07:14:24.059 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:24.131 [info] > git rev-parse --show-toplevel [25ms]
+2026-11-26 07:14:24.136 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:24.239 [info] > git rev-parse --show-toplevel [38ms]
+2026-11-26 07:14:24.243 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:24.351 [info] > git rev-parse --show-toplevel [47ms]
+2026-11-26 07:14:24.356 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:24.496 [info] > git rev-parse --show-toplevel [85ms]
+2026-11-26 07:14:24.500 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:24.604 [info] > git rev-parse --show-toplevel [33ms]
+2026-11-26 07:14:24.608 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:24.659 [info] > git rev-parse --show-toplevel [21ms]
+2026-11-26 07:14:24.663 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:24.707 [info] > git rev-parse --show-toplevel [18ms]
+2026-11-26 07:14:24.711 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:24.762 [info] > git rev-parse --show-toplevel [25ms]
+2026-11-26 07:14:24.767 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:24.836 [info] > git rev-parse --show-toplevel [38ms]
+2026-11-26 07:14:24.841 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:24.955 [info] > git rev-parse --show-toplevel [43ms]
+2026-11-26 07:14:24.962 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:25.049 [info] > git rev-parse --show-toplevel [41ms]
+2026-11-26 07:14:25.055 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:25.139 [info] > git rev-parse --show-toplevel [23ms]
+2026-11-26 07:14:25.143 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:25.202 [info] > git rev-parse --show-toplevel [13ms]
+2026-11-26 07:14:25.207 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:25.240 [info] > git rev-parse --show-toplevel [12ms]
+2026-11-26 07:14:25.244 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:25.305 [info] > git rev-parse --show-toplevel [19ms]
+2026-11-26 07:14:25.310 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:25.393 [info] > git rev-parse --show-toplevel [36ms]
+2026-11-26 07:14:25.397 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:52.326 [info] > git rev-parse --show-toplevel [182ms]
+2026-11-26 07:14:52.331 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:52.496 [info] > git rev-parse --show-toplevel [111ms]
+2026-11-26 07:14:52.499 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:54.021 [info] > git config --get commit.template [169ms]
+2026-11-26 07:14:54.869 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [965ms]
+2026-11-26 07:14:55.101 [info] > git rev-parse --show-toplevel [119ms]
+2026-11-26 07:14:55.105 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:14:56.114 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [1174ms]
+2026-11-26 07:15:19.355 [info] > git status -z -uall [24452ms]
+2026-11-26 07:15:34.354 [info] > git rev-parse --show-toplevel [94ms]
+2026-11-26 07:15:34.354 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-26 07:15:35.265 [info] > git config --get commit.template [30ms]
+2026-11-26 07:15:35.343 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [82ms]
+2026-11-26 07:15:36.140 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [735ms]
+2026-11-26 07:15:37.212 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/get-proto/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/get-proto/'
+2026-11-26 07:15:37.264 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/call-bound/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/call-bound/'
+2026-11-26 07:15:37.316 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/dunder-proto/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/dunder-proto/'
+2026-11-26 07:15:37.348 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/get-intrinsic/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/get-intrinsic/'
+2026-11-26 07:15:37.417 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/es-object-atoms/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/es-object-atoms/'
+2026-11-26 07:15:37.465 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/es-define-property/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/es-define-property/'
+2026-11-26 07:15:37.525 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/call-bind-apply-helpers/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/call-bind-apply-helpers/'
+2026-11-26 07:15:37.582 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.gopd-xAaFRP0Z/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.gopd-xAaFRP0Z/'
+2026-11-26 07:15:37.646 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.hasown-hFG5nWno/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.hasown-hFG5nWno/'
+2026-11-26 07:15:37.673 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/gopd/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/gopd/'
+2026-11-26 07:15:37.714 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/hasown/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/hasown/'
+2026-11-26 07:15:37.774 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.es-errors-7bG1hNPK/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.es-errors-7bG1hNPK/'
+2026-11-26 07:15:37.840 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.get-proto-ZO72sTa4/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.get-proto-ZO72sTa4/'
+2026-11-26 07:15:37.894 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.has-symbols-ydQwXpBr/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.has-symbols-ydQwXpBr/'
+2026-11-26 07:15:37.950 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/es-errors/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/es-errors/'
+2026-11-26 07:15:37.992 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.dunder-proto-oqGasSOQ/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.dunder-proto-oqGasSOQ/'
+2026-11-26 07:15:38.035 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.side-channel-LZG0QL0d/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.side-channel-LZG0QL0d/'
+2026-11-26 07:15:38.078 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.function-bind-3G7DrFXC/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.function-bind-3G7DrFXC/'
+2026-11-26 07:15:38.117 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.get-intrinsic-MkiEAbSj/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.get-intrinsic-MkiEAbSj/'
+2026-11-26 07:15:38.157 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/has-symbols/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/has-symbols/'
+2026-11-26 07:15:38.194 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.object-inspect-RPYIhpug/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.object-inspect-RPYIhpug/'
+2026-11-26 07:15:38.264 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/side-channel/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/side-channel/'
+2026-11-26 07:15:38.301 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.es-object-atoms-s54dndVC/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.es-object-atoms-s54dndVC/'
+2026-11-26 07:15:38.350 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.math-intrinsics-4BeFXnIt/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.math-intrinsics-4BeFXnIt/'
+2026-11-26 07:15:38.388 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/function-bind/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/function-bind/'
+2026-11-26 07:15:38.439 [info] > git status -z -uall [3057ms]
+2026-11-26 07:15:38.444 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.side-channel-map-M0nw5dJV/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.side-channel-map-M0nw5dJV/'
+2026-11-26 07:15:38.509 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/object-inspect/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/object-inspect/'
+2026-11-26 07:15:38.548 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.side-channel-list-4Ney73kP/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.side-channel-list-4Ney73kP/'
+2026-11-26 07:15:38.587 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/math-intrinsics/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/math-intrinsics/'
+2026-11-26 07:15:38.685 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.es-define-property-usCpG8C9/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.es-define-property-usCpG8C9/'
+2026-11-26 07:15:38.745 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/side-channel-map/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/side-channel-map/'
+2026-11-26 07:15:38.789 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/side-channel-list/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/side-channel-list/'
+2026-11-26 07:15:38.858 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.side-channel-weakmap-hGogSigi/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.side-channel-weakmap-hGogSigi/'
+2026-11-26 07:15:38.953 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/side-channel-weakmap/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/side-channel-weakmap/'
+2026-11-26 07:15:39.026 [warning] [Model][getRepositoryExact] Failed to get repository realpath for: "/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.call-bind-apply-helpers-gC7NiAXS/". Error:Error: ENOENT: no such file or directory, realpath '/voc/work/.npm/_npx/917ffaa823e769de/node_modules/.call-bind-apply-helpers-gC7NiAXS/'
+2026-11-26 07:15:47.181 [info] > git config --get commit.template [34ms]
+2026-11-26 07:15:47.266 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [89ms]
+2026-11-26 07:15:47.506 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [175ms]
+2026-11-26 07:15:49.393 [info] > git status -z -uall [2090ms]
+2026-11-26 07:16:43.041 [info] > git config --get commit.template [37ms]
+2026-11-26 07:16:43.136 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [102ms]
+2026-11-26 07:16:43.445 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [223ms]
+2026-11-26 07:16:45.292 [info] > git status -z -uall [2105ms]
+2026-11-26 07:16:50.416 [info] > git config --get commit.template [68ms]
+2026-11-26 07:16:50.495 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [87ms]
+2026-11-26 07:16:50.742 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [180ms]
+2026-11-26 07:16:50.961 [info] > git status -z -uall [435ms]
+2026-11-26 07:16:59.677 [info] > git config --get commit.template [31ms]
+2026-11-26 07:16:59.803 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [132ms]
+2026-11-26 07:17:00.175 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [242ms]
+2026-11-26 07:17:01.794 [info] > git status -z -uall [1912ms]
+2026-11-26 07:17:18.655 [info] > git config --get commit.template [76ms]
+2026-11-26 07:17:18.779 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [133ms]
+2026-11-26 07:17:19.095 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [249ms]
+2026-11-26 07:17:21.207 [info] > git status -z -uall [2390ms]
+2026-11-26 07:17:33.494 [info] > git config --get commit.template [35ms]
+2026-11-26 07:17:33.619 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [133ms]
+2026-11-26 07:17:34.009 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [272ms]
+2026-11-26 07:17:36.593 [info] > git status -z -uall [2916ms]
+2026-11-26 07:17:43.268 [info] > git config --get commit.template [17ms]
+2026-11-26 07:17:43.322 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [55ms]
+2026-11-26 07:17:43.484 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [102ms]
+2026-11-26 07:17:43.511 [info] > git status -z -uall [152ms]
+2026-11-26 07:18:45.329 [info] > git config --get commit.template [24ms]
+2026-11-26 07:18:45.402 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [75ms]
+2026-11-26 07:18:45.685 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [211ms]
+2026-11-26 07:18:47.027 [info] > git status -z -uall [1581ms]
+2026-11-26 07:19:00.776 [info] > git config --get commit.template [24ms]
+2026-11-26 07:19:00.838 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [66ms]
+2026-11-26 07:19:00.926 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [54ms]
+2026-11-26 07:19:00.961 [info] > git status -z -uall [103ms]
+2026-11-26 07:19:08.647 [info] > git config --get commit.template [41ms]
+2026-11-26 07:19:08.745 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [106ms]
+2026-11-26 07:19:08.892 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2026-11-26 07:19:08.927 [info] > git status -z -uall [135ms]
+2026-11-26 07:20:16.682 [info] > git config --get commit.template [19ms]
+2026-11-26 07:20:16.748 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [67ms]
+2026-11-26 07:20:16.903 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [117ms]
+2026-11-26 07:20:18.271 [info] > git status -z -uall [1500ms]
+2026-11-26 07:20:19.865 [info] > git check-ignore -v -z --stdin [21ms]
+2026-11-26 07:22:40.315 [info] > git check-ignore -v -z --stdin [33ms]
+2026-11-26 07:32:43.517 [info] > git show --textconv :project/starter/reports/octocat_Hello-World_1.html [25ms]
+2026-11-26 07:32:43.519 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/octocat_Hello-World_1.html.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Foctocat_Hello-World_1.html%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:32:43.523 [info] > git ls-files --stage -- project/starter/reports/octocat_Hello-World_1.html [16ms]
+2026-11-26 07:32:43.531 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/octocat_Hello-World_1.html.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Foctocat_Hello-World_1.html%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:32:46.649 [info] > git show --textconv :project/starter/reports/octocat_Hello-World_1.json [31ms]
+2026-11-26 07:32:46.654 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/octocat_Hello-World_1.json.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Foctocat_Hello-World_1.json%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:32:46.659 [info] > git ls-files --stage -- project/starter/reports/octocat_Hello-World_1.json [25ms]
+2026-11-26 07:32:46.677 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/octocat_Hello-World_1.json.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Foctocat_Hello-World_1.json%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:32:51.917 [info] > git show --textconv :project/starter/reports/octocat_Hello-World_1.md [18ms]
+2026-11-26 07:32:51.926 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/octocat_Hello-World_1.md.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Foctocat_Hello-World_1.md%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:32:51.939 [info] > git ls-files --stage -- project/starter/reports/octocat_Hello-World_1.md [23ms]
+2026-11-26 07:32:51.949 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/octocat_Hello-World_1.md.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Foctocat_Hello-World_1.md%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:33:13.127 [info] > git config --get commit.template [40ms]
+2026-11-26 07:33:13.222 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [97ms]
+2026-11-26 07:33:13.519 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [224ms]
+2026-11-26 07:33:14.543 [info] > git status -z -uall [1275ms]
+2026-11-26 07:33:53.800 [info] > git config --get commit.template [19ms]
+2026-11-26 07:33:53.838 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [40ms]
+2026-11-26 07:33:53.930 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [48ms]
+2026-11-26 07:33:54.702 [info] > git status -z -uall [838ms]
+2026-11-26 07:34:09.009 [info] > git check-ignore -v -z --stdin [19ms]
+2026-11-26 07:34:12.607 [info] > git show --textconv :project/starter/reports/airaamane_simple-todo-app_1.html [18ms]
+2026-11-26 07:34:12.616 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/airaamane_simple-todo-app_1.html.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Fairaamane_simple-todo-app_1.html%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:34:12.625 [info] > git ls-files --stage -- project/starter/reports/airaamane_simple-todo-app_1.html [19ms]
+2026-11-26 07:34:12.632 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/airaamane_simple-todo-app_1.html.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Fairaamane_simple-todo-app_1.html%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:35:22.106 [info] > git config --get commit.template [24ms]
+2026-11-26 07:35:22.189 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [85ms]
+2026-11-26 07:35:22.372 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [118ms]
+2026-11-26 07:35:23.027 [info] > git status -z -uall [801ms]
+2026-11-26 07:35:46.611 [info] > git config --get commit.template [45ms]
+2026-11-26 07:35:46.691 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [100ms]
+2026-11-26 07:35:46.853 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [113ms]
+2026-11-26 07:35:48.522 [info] > git status -z -uall [1799ms]
+2026-11-26 07:36:11.722 [info] > git config --get commit.template [43ms]
+2026-11-26 07:36:11.763 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [58ms]
+2026-11-26 07:36:11.986 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [142ms]
+2026-11-26 07:36:12.077 [info] > git status -z -uall [272ms]
+2026-11-26 07:36:38.623 [info] > git config --get commit.template [19ms]
+2026-11-26 07:36:38.672 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [51ms]
+2026-11-26 07:36:38.807 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [79ms]
+2026-11-26 07:36:39.799 [info] > git status -z -uall [1092ms]
+2026-11-26 07:36:48.722 [info] > git config --get commit.template [31ms]
+2026-11-26 07:36:48.776 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [58ms]
+2026-11-26 07:36:48.911 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [57ms]
+2026-11-26 07:36:48.934 [info] > git status -z -uall [107ms]
+2026-11-26 07:40:41.121 [info] > git config --get commit.template [21ms]
+2026-11-26 07:40:41.219 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [100ms]
+2026-11-26 07:40:41.352 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [85ms]
+2026-11-26 07:40:42.525 [info] > git status -z -uall [1275ms]
+2026-11-26 07:40:57.445 [info] > git check-ignore -v -z --stdin [21ms]
+2026-11-26 07:41:00.967 [info] > git check-ignore -v -z --stdin [27ms]
+2026-11-26 07:41:02.729 [info] > git check-ignore -v -z --stdin [19ms]
+2026-11-26 07:41:40.803 [info] > git show --textconv :project/starter/reports/shinshin86_todo-opfs-sqlite_1.html [35ms]
+2026-11-26 07:41:40.804 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/shinshin86_todo-opfs-sqlite_1.html.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Fshinshin86_todo-opfs-sqlite_1.html%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:41:40.820 [info] > git ls-files --stage -- project/starter/reports/shinshin86_todo-opfs-sqlite_1.html [23ms]
+2026-11-26 07:41:40.828 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/shinshin86_todo-opfs-sqlite_1.html.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Fshinshin86_todo-opfs-sqlite_1.html%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:41:47.645 [info] > git show --textconv :project/starter/reports/shinshin86_todo-opfs-sqlite_1.json [19ms]
+2026-11-26 07:41:47.655 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/shinshin86_todo-opfs-sqlite_1.json.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Fshinshin86_todo-opfs-sqlite_1.json%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:41:47.665 [info] > git ls-files --stage -- project/starter/reports/shinshin86_todo-opfs-sqlite_1.json [21ms]
+2026-11-26 07:41:47.673 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/shinshin86_todo-opfs-sqlite_1.json.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Fshinshin86_todo-opfs-sqlite_1.json%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:41:49.093 [info] > git show --textconv :project/starter/reports/shinshin86_todo-opfs-sqlite_1.md [18ms]
+2026-11-26 07:41:49.102 [warning] [GitFileSystemProvider][readFile] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/shinshin86_todo-opfs-sqlite_1.md.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Fshinshin86_todo-opfs-sqlite_1.md%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:41:49.111 [info] > git ls-files --stage -- project/starter/reports/shinshin86_todo-opfs-sqlite_1.md [21ms]
+2026-11-26 07:41:49.120 [warning] [GitFileSystemProvider][stat] File not found - git:/voc/work/cd14715-claude-code-classroom/project/starter/reports/shinshin86_todo-opfs-sqlite_1.md.git?%7B%22path%22%3A%22%2Fvoc%2Fwork%2Fcd14715-claude-code-classroom%2Fproject%2Fstarter%2Freports%2Fshinshin86_todo-opfs-sqlite_1.md%22%2C%22ref%22%3A%22%22%7D
+2026-11-26 07:43:13.443 [info] > git config --get commit.template [36ms]
+2026-11-26 07:43:13.525 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [83ms]
+2026-11-26 07:43:13.748 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [147ms]
+2026-11-26 07:43:14.392 [info] > git status -z -uall [832ms]
+2026-11-26 07:45:54.499 [info] > git config --get commit.template [22ms]
+2026-11-26 07:45:54.565 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [68ms]
+2026-11-26 07:45:54.703 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [98ms]
+2026-11-26 07:45:55.598 [info] > git status -z -uall [1008ms]
+2026-11-26 07:46:03.979 [info] > git check-ignore -v -z --stdin [31ms]
+2026-11-26 07:46:31.356 [info] > git config --get commit.template [28ms]
+2026-11-26 07:46:31.403 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [48ms]
+2026-11-26 07:46:31.543 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [89ms]
+2026-11-26 07:46:31.722 [info] > git status -z -uall [288ms]
+2026-11-26 07:54:11.644 [info] > git config --get commit.template [17ms]
+2026-11-26 07:54:11.719 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [76ms]
+2026-11-26 07:54:11.858 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [99ms]
+2026-11-26 07:54:12.927 [info] > git status -z -uall [1184ms]
+2026-11-26 07:54:14.577 [info] > git check-ignore -v -z --stdin [18ms]

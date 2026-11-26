@@ -1,0 +1,110 @@
+2026-11-26 06:35:19.390 [info] Extension host with pid 72 started
+2026-11-26 06:35:19.390 [error] Error: EEXIST: file already exists, open '/voc/work/.local/share/code-server/User/workspaceStorage/-7ef26ffb/vscode.lock'
+2026-11-26 06:35:19.394 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/-7ef26ffb/vscode.lock': Could not acquire lock, checking if the file is stale.
+2026-11-26 06:35:19.399 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/-7ef26ffb/vscode.lock': The pid 58 appears to be gone.
+2026-11-26 06:35:19.403 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/-7ef26ffb/vscode.lock': Deleting a stale lock.
+2026-11-26 06:35:19.443 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/-7ef26ffb/vscode.lock': Lock acquired.
+2026-11-26 06:35:19.947 [info] ExtensionService#_doActivateExtension formulahendry.auto-close-tag, startup: true, activationEvent: '*'
+2026-11-26 06:35:19.953 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-11-26 06:35:19.957 [info] ExtensionService#_doActivateExtension synedra.auto-run-command, startup: true, activationEvent: '*'
+2026-11-26 06:35:20.286 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-11-26 06:35:20.291 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-11-26 06:35:22.179 [info] Eager extensions activated
+2026-11-26 06:35:22.180 [info] ExtensionService#_doActivateExtension Anthropic.claude-code, startup: false, activationEvent: 'onStartupFinished'
+2026-11-26 06:35:22.184 [info] ExtensionService#_doActivateExtension PKief.material-icon-theme, startup: false, activationEvent: 'onStartupFinished'
+2026-11-26 06:35:22.188 [info] ExtensionService#_doActivateExtension cweijan.vscode-database-client2, startup: false, activationEvent: 'onStartupFinished'
+2026-11-26 06:35:22.192 [info] ExtensionService#_doActivateExtension dbaeumer.vscode-eslint, startup: false, activationEvent: 'onStartupFinished'
+2026-11-26 06:35:22.197 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-11-26 06:35:22.201 [info] ExtensionService#_doActivateExtension ecmel.vscode-html-css, startup: false, activationEvent: 'onStartupFinished'
+2026-11-26 06:35:22.205 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-11-26 06:35:22.208 [info] ExtensionService#_doActivateExtension ms-dotnettools.vscode-dotnet-runtime, startup: false, activationEvent: 'onStartupFinished'
+2026-11-26 06:35:24.165 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-11-26 06:35:24.368 [warning] [Decorations] CAPPING events from decorations provider vscode.git 341
+2026-11-26 06:35:24.719 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-11-26 06:35:24.876 [warning] [Decorations] CAPPING events from decorations provider vscode.git 341
+2026-11-26 06:35:24.910 [error] Error: Extension dbclient-jdbc not found!
+	at r.upgradeJDBC (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/cweijan.vscode-database-client2-8.4.0/out/extension.js:177276:13)
+	at r.initTreeView (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/cweijan.vscode-database-client2-8.4.0/out/extension.js:187998:8)
+	at r.init (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/cweijan.vscode-database-client2-8.4.0/out/extension.js:187995:52)
+	at _Lr (/usr/local/lib/code-server-4.103.2/lib/vscode/extensions/cweijan.vscode-database-client2-8.4.0/out/extension.js:188948:10)
+	at vy.kb (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:116:15342)
+	at vy.jb (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:116:15087)
+	at file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:116:13245
+	at async Lb.n (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:13382)
+	at async Lb.m (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:13345)
+	at async Lb.l (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/vs/workbench/api/node/extensionHostProcess.js:112:12801)
+2026-11-26 06:35:24.948 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-11-26 06:35:24.966 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-11-26 06:35:24.970 [info] ExtensionService#_doActivateExtension vscode.typescript-language-features, startup: false, activationEvent: 'onLanguage:jsonc'
+2026-11-26 06:35:25.463 [warning] DiagnosticCollection with name 'eslint' does already exist.
+2026-11-26 06:39:34.871 [info] ExtensionService#_doActivateExtension vscode.terminal-suggest, startup: false, activationEvent: 'onTerminalShellIntegration:*'
+2026-11-26 06:40:52.547 [warning] [Decorations] CAPPING events from decorations provider vscode.git 341
+2026-11-26 06:44:29.744 [warning] [Decorations] CAPPING events from decorations provider vscode.git 341
+2026-11-26 06:46:42.703 [warning] [Decorations] CAPPING events from decorations provider vscode.git 342
+2026-11-26 06:47:10.833 [warning] [Decorations] CAPPING events from decorations provider vscode.git 343
+2026-11-26 06:47:31.858 [warning] [Decorations] CAPPING events from decorations provider vscode.git 344
+2026-11-26 06:47:58.241 [warning] [Decorations] CAPPING events from decorations provider vscode.git 344
+2026-11-26 06:48:18.851 [warning] [Decorations] CAPPING events from decorations provider vscode.git 344
+2026-11-26 06:48:24.594 [warning] [Decorations] CAPPING events from decorations provider vscode.git 344
+2026-11-26 06:48:30.456 [warning] [Decorations] CAPPING events from decorations provider vscode.git 344
+2026-11-26 06:48:38.608 [warning] [Decorations] CAPPING events from decorations provider vscode.git 344
+2026-11-26 06:49:01.156 [warning] [Decorations] CAPPING events from decorations provider vscode.git 344
+2026-11-26 06:50:07.538 [warning] [Decorations] CAPPING events from decorations provider vscode.git 344
+2026-11-26 06:50:12.811 [warning] [Decorations] CAPPING events from decorations provider vscode.git 344
+2026-11-26 06:51:22.906 [warning] [Decorations] CAPPING events from decorations provider vscode.git 345
+2026-11-26 06:51:56.987 [warning] [Decorations] CAPPING events from decorations provider vscode.git 346
+2026-11-26 06:53:57.179 [warning] [Decorations] CAPPING events from decorations provider vscode.git 346
+2026-11-26 06:54:28.668 [warning] [Decorations] CAPPING events from decorations provider vscode.git 347
+2026-11-26 06:55:02.541 [warning] [Decorations] CAPPING events from decorations provider vscode.git 348
+2026-11-26 06:56:35.094 [warning] [Decorations] CAPPING events from decorations provider vscode.git 348
+2026-11-26 06:56:40.374 [warning] [Decorations] CAPPING events from decorations provider vscode.git 348
+2026-11-26 06:59:47.388 [warning] [Decorations] CAPPING events from decorations provider vscode.git 348
+2026-11-26 07:00:11.475 [warning] [Decorations] CAPPING events from decorations provider vscode.git 348
+2026-11-26 07:03:47.718 [warning] [Decorations] CAPPING events from decorations provider vscode.git 348
+2026-11-26 07:04:12.105 [warning] [Decorations] CAPPING events from decorations provider vscode.git 348
+2026-11-26 07:04:43.197 [warning] [Decorations] CAPPING events from decorations provider vscode.git 348
+2026-11-26 07:04:53.774 [warning] [Decorations] CAPPING events from decorations provider vscode.git 348
+2026-11-26 07:05:31.607 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:05:48.074 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:05:54.583 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:06:09.083 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:06:28.239 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:06:55.081 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:markdown'
+2026-11-26 07:06:55.082 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onLanguage:markdown'
+2026-11-26 07:06:56.317 [info] ExtensionService#_doActivateExtension vscode.markdown-math, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2026-11-26 07:08:35.592 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onTerminalQuickFixRequest:ms-vscode.npm-command'
+2026-11-26 07:10:40.633 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:12:34.279 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:12:39.703 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:12:44.949 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:13:15.896 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:13:21.654 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:15:19.363 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:15:38.501 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:15:49.400 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:16:45.300 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:16:50.973 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:17:01.805 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:17:21.218 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:17:36.605 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:17:43.519 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:18:47.036 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:19:00.969 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:19:08.937 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:20:18.283 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:32:41.996 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2026-11-26 07:33:14.558 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:33:54.716 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:35:23.043 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:35:48.535 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:36:12.094 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:36:39.811 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:36:48.946 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:40:42.541 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:43:14.408 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:45:55.609 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:46:31.737 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 07:54:12.939 [warning] [Decorations] CAPPING events from decorations provider vscode.git 349
+2026-11-26 08:27:43.182 [info] Extension host terminating: received terminate message from renderer
+2026-11-26 08:27:43.184 [info] Lock '/voc/work/.local/share/code-server/User/workspaceStorage/-7ef26ffb/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2026-11-26 08:27:43.304 [info] Extension host with pid 72 exiting with code 0

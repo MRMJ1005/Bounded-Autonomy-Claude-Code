@@ -1,0 +1,128 @@
+2026-11-24 10:41:49.543 [info] [main] Log level: Info
+2026-11-24 10:41:49.543 [info] [main] Validating found git in: "git"
+2026-11-24 10:41:49.548 [info] [main] Using git "2.25.1" from "git"
+2026-11-24 10:41:49.552 [info] [Model][doInitialScan] Initial repository scan started
+2026-11-24 10:41:49.556 [info] > git rev-parse --show-toplevel [19ms]
+2026-11-24 10:41:49.560 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-24 10:41:49.565 [info] > git rev-parse --show-toplevel [12ms]
+2026-11-24 10:41:49.570 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-24 10:41:49.574 [info] > git rev-parse --show-toplevel [14ms]
+2026-11-24 10:41:49.579 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-24 10:41:49.584 [info] > git rev-parse --show-toplevel [16ms]
+2026-11-24 10:41:49.589 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-24 10:41:49.594 [info] > git rev-parse --show-toplevel [14ms]
+2026-11-24 10:41:49.599 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-24 10:41:49.605 [info] > git rev-parse --show-toplevel [12ms]
+2026-11-24 10:41:49.610 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-24 10:41:49.613 [info] > git rev-parse --show-toplevel [14ms]
+2026-11-24 10:41:49.618 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-24 10:41:49.638 [info] > git rev-parse --show-toplevel [128ms]
+2026-11-24 10:41:49.642 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-24 10:41:49.681 [info] > git rev-parse --show-toplevel [16ms]
+2026-11-24 10:41:49.686 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-24 10:41:49.810 [info] > git rev-parse --show-toplevel [103ms]
+2026-11-24 10:41:49.870 [info] > git rev-parse --git-dir --git-common-dir --show-superproject-working-tree [35ms]
+2026-11-24 10:41:49.885 [info] [Model][openRepository] Opened repository (path): /voc/work/cd14715-claude-code-classroom
+2026-11-24 10:41:49.890 [info] [Model][openRepository] Opened repository (real path): /voc/work/cd14715-claude-code-classroom
+2026-11-24 10:41:49.895 [info] [Model][openRepository] Opened repository (kind): repository
+2026-11-24 10:41:49.914 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2026-11-24 10:41:49.976 [info] > git config --get commit.template [24ms]
+2026-11-24 10:41:51.662 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [1690ms]
+2026-11-24 10:41:51.745 [info] > git check-ignore -v -z --stdin [87ms]
+2026-11-24 10:41:52.085 [info] > git status -z -uall [401ms]
+2026-11-24 10:41:52.582 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [885ms]
+2026-11-24 10:41:52.655 [info] > git config --get commit.template [24ms]
+2026-11-24 10:41:52.672 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [56ms]
+2026-11-24 10:41:52.732 [info] > git config --get --local branch.main.vscode-merge-base [42ms]
+2026-11-24 10:41:52.749 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [96ms]
+2026-11-24 10:41:52.782 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [33ms]
+2026-11-24 10:41:52.850 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [70ms]
+2026-11-24 10:41:52.855 [info] > git merge-base refs/heads/main refs/remotes/origin/main [54ms]
+2026-11-24 10:41:52.884 [info] > git status -z -uall [116ms]
+2026-11-24 10:41:52.952 [info] > git merge-base refs/heads/main refs/remotes/origin/main [43ms]
+2026-11-24 10:41:52.969 [info] > git diff --name-status -z --diff-filter=ADMR 6820a25f893292bacf37063bd7f43e2d5df73f3b...refs/remotes/origin/main [96ms]
+2026-11-24 10:41:53.037 [info] > git diff --name-status -z --diff-filter=ADMR 6820a25f893292bacf37063bd7f43e2d5df73f3b...refs/remotes/origin/main [70ms]
+2026-11-24 10:41:59.945 [info] > git check-ignore -v -z --stdin [28ms]
+2026-11-24 10:42:13.010 [info] > git check-ignore -v -z --stdin [25ms]
+2026-11-24 10:42:19.116 [info] > git rev-parse --show-toplevel [7ms]
+2026-11-24 10:42:19.121 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-24 10:42:19.944 [info] > git rev-parse --show-toplevel [9ms]
+2026-11-24 10:42:19.947 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-24 10:42:24.206 [info] > git rev-parse --show-toplevel [9ms]
+2026-11-24 10:42:24.206 [info] fatal: not a git repository (or any parent up to mount point /voc)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+2026-11-24 10:44:00.237 [info] > git config --get commit.template [21ms]
+2026-11-24 10:44:00.317 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [84ms]
+2026-11-24 10:44:00.446 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [94ms]
+2026-11-24 10:44:00.884 [info] > git status -z -uall [547ms]
+2026-11-24 10:54:58.244 [info] > git check-ignore -v -z --stdin [43ms]
+2026-11-24 10:55:03.471 [info] > git check-ignore -v -z --stdin [31ms]
+2026-11-24 10:55:17.820 [info] > git check-ignore -v -z --stdin [36ms]
+2026-11-24 10:55:21.319 [info] > git check-ignore -v -z --stdin [72ms]
+2026-11-24 10:57:12.873 [info] > git ls-files --stage -- project/starter/.env.example [23ms]
+2026-11-24 10:57:12.953 [info] > git cat-file -s 1e507d47248418d909f35c9591bbcad342a6357c [64ms]
+2026-11-24 10:57:12.976 [info] > git show --textconv :project/starter/.env.example [147ms]
+2026-11-24 10:57:19.747 [info] > git blame --root --incremental fb145dbd38eea15e8cec7250a212017b6451df5f -- project/starter/.env.example [2213ms]
+2026-11-24 10:57:20.630 [info] > git config --get commit.template [31ms]
+2026-11-24 10:57:20.696 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [70ms]
+2026-11-24 10:57:20.981 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [202ms]
+2026-11-24 10:57:21.593 [info] > git status -z -uall [851ms]
+2026-11-24 10:57:26.645 [info] > git config --get commit.template [20ms]
+2026-11-24 10:57:26.702 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [59ms]
+2026-11-24 10:57:26.867 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [117ms]
+2026-11-24 10:57:26.957 [info] > git status -z -uall [229ms]
+2026-11-24 10:57:32.079 [info] > git config --get commit.template [31ms]
+2026-11-24 10:57:32.139 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [62ms]
+2026-11-24 10:57:32.252 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2026-11-24 10:57:32.294 [info] > git status -z -uall [133ms]
+2026-11-24 10:58:56.164 [info] > git config --get commit.template [25ms]
+2026-11-24 10:58:56.258 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [101ms]
+2026-11-24 10:58:56.412 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [107ms]
+2026-11-24 10:58:57.091 [info] > git status -z -uall [805ms]
+2026-11-24 10:59:55.531 [info] > git show --textconv :project/starter/src/main.ts [130ms]
+2026-11-24 10:59:55.601 [info] > git ls-files --stage -- project/starter/src/main.ts [148ms]
+2026-11-24 10:59:55.781 [info] > git cat-file -s 085ce9a0d01b0ee91c19576bb02dfdafee265ac5 [95ms]
+2026-11-24 11:00:23.794 [info] > git ls-files --stage -- project/starter/tests/orchestrator.test.ts [26ms]
+2026-11-24 11:00:23.816 [info] > git show --textconv :project/starter/tests/orchestrator.test.ts [83ms]
+2026-11-24 11:00:23.849 [info] > git cat-file -s 85d9a57730b9153c1b0a6837ece09d5106a46c56 [35ms]
+2026-11-24 11:00:44.423 [info] > git check-ignore -v -z --stdin [26ms]
+2026-11-24 11:00:49.164 [info] > git ls-files --stage -- project/starter/.claude/skills/README.md [36ms]
+2026-11-24 11:00:49.191 [info] > git show --textconv :project/starter/.claude/skills/README.md [88ms]
+2026-11-24 11:00:49.225 [info] > git cat-file -s 6f2d17e85de4bda1b0cb72ec90c41d73516cdc74 [38ms]
+2026-11-24 11:07:30.357 [info] > git check-ignore -v -z --stdin [36ms]
+2026-11-24 11:07:32.712 [info] > git ls-files --stage -- project/starter/src/agents/index.ts [30ms]
+2026-11-24 11:07:32.748 [info] > git show --textconv :project/starter/src/agents/index.ts [95ms]
+2026-11-24 11:07:32.792 [info] > git cat-file -s c26677746b538f3bb233056478d9a2277dbff086 [47ms]
+2026-11-24 11:07:55.691 [info] > git check-ignore -v -z --stdin [23ms]
+2026-11-24 11:07:58.316 [info] > git check-ignore -v -z --stdin [24ms]
+2026-11-24 11:08:01.534 [info] > git check-ignore -v -z --stdin [32ms]
+2026-11-24 11:08:05.104 [info] > git show --textconv :lesson-10-multi-agent-orchestration/demo/src/index.ts [71ms]
+2026-11-24 11:08:05.111 [info] > git ls-files --stage -- lesson-10-multi-agent-orchestration/demo/src/index.ts [32ms]
+2026-11-24 11:08:05.181 [info] > git cat-file -s e772c342355c6eeb07aef2c36d7b226bfc49d116 [43ms]
+2026-11-24 11:17:19.646 [info] > git ls-files --stage -- project/starter/src/agents/index.ts [37ms]
+2026-11-24 11:17:19.681 [info] > git show --textconv :project/starter/src/agents/index.ts [102ms]
+2026-11-24 11:17:19.734 [info] > git cat-file -s c26677746b538f3bb233056478d9a2277dbff086 [60ms]
+2026-11-24 11:17:22.787 [info] > git show --textconv :project/starter/src/agents/index.ts [71ms]
+2026-11-24 11:17:22.816 [info] > git ls-files --stage -- project/starter/src/agents/index.ts [46ms]
+2026-11-24 11:17:22.924 [info] > git cat-file -s c26677746b538f3bb233056478d9a2277dbff086 [55ms]
+2026-11-24 11:17:25.370 [info] > git show --textconv :lesson-10-multi-agent-orchestration/demo/src/index.ts [60ms]
+2026-11-24 11:17:25.395 [info] > git ls-files --stage -- lesson-10-multi-agent-orchestration/demo/src/index.ts [40ms]
+2026-11-24 11:17:25.472 [info] > git cat-file -s e772c342355c6eeb07aef2c36d7b226bfc49d116 [45ms]
+2026-11-24 11:17:29.189 [info] > git show --textconv :project/starter/src/agents/index.ts [29ms]
+2026-11-24 11:17:29.195 [info] > git ls-files --stage -- project/starter/src/agents/index.ts [20ms]
+2026-11-24 11:17:29.256 [info] > git cat-file -s c26677746b538f3bb233056478d9a2277dbff086 [35ms]
+2026-11-24 11:17:44.647 [info] > git check-ignore -v -z --stdin [50ms]
+2026-11-24 11:17:47.878 [info] > git show --textconv :project/starter/src/config/mcp.config.ts [91ms]
+2026-11-24 11:17:47.911 [info] > git ls-files --stage -- project/starter/src/config/mcp.config.ts [50ms]
+2026-11-24 11:17:48.032 [info] > git cat-file -s fc1cb7ce34c0f2711fa04aa10630c711c4e11e0f [67ms]

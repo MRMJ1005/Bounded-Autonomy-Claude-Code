@@ -1,0 +1,120 @@
+2026-11-26 08:33:20.563 [info] Claude code extension is now active?
+2026-11-26 08:33:20.563 [info] MCP Server running on port 11914 (localhost only)
+2026-11-26 08:43:37.210 [info] Creating new Claude terminal
+2026-11-26 08:43:39.793 [info] Terminal shell integration available
+2026-11-26 08:43:46.931 [info] New WS connection from: /
+2026-11-26 08:43:46.931 [info] MCP server connected to transport
+2026-11-26 08:43:46.936 [info] [DiagnosticStreamManager] Started streaming diagnostics
+2026-11-26 08:43:46.941 [info] Registered diagnostic client: client_0
+2026-11-26 08:43:47.433 [info] Logging event: run_claude_command undefined
+2026-11-26 08:43:52.194 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 08:43:52.688 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 08:43:53.156 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 08:44:16.415 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 08:44:34.811 [info] Closing all diff tabs in the editor...
+2026-11-26 08:44:34.811 [info] Closed 0 diff tabs.
+2026-11-26 08:46:12.902 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 08:49:41.563 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 08:49:41.911 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:46:55.401 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:46:55.860 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:00.128 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:06.754 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:07.302 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:07.901 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:08.472 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:26.658 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:30.909 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:35.431 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:37.993 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:39.922 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:40.297 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:45.342 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:49.777 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:47:56.044 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:48:00.274 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:48:04.622 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:48:09.228 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:48:13.644 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:48:17.923 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:48:25.405 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:48:33.483 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:48:41.710 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:48:46.159 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:48:50.392 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:49:00.669 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:49:11.395 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:49:21.806 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:49:28.753 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:49:36.829 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:49:43.747 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:49:57.489 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:50:07.118 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 2 files
+2026-11-26 09:50:08.127 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:50:09.016 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:50:09.097 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:50:19.101 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:50:26.853 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:50:27.100 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:06.993 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 8 files
+2026-11-26 09:51:08.900 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:09.592 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:09.944 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:13.352 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:13.940 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:17.649 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:21.567 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:22.114 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:25.113 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:26.155 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:30.319 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:33.145 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:34.197 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:38.466 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:41.413 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:42.687 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:45.855 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:46.745 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:50.099 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:51:56.755 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:52:01.103 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:52:01.652 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:52:11.109 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:52:21.523 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:52:28.449 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:52:36.535 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:52:43.478 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:52:58.100 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:53:09.143 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:53:19.093 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:53:27.102 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:54:14.108 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:54:22.123 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 2 files
+2026-11-26 09:54:26.097 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:54:48.046 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 5 files
+2026-11-26 09:54:56.474 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:55:01.367 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:56:39.421 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:56:39.563 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 2 files
+2026-11-26 09:58:36.007 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 09:58:36.084 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 2 files
+2026-11-26 10:06:41.793 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 10:09:35.728 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 10:27:36.333 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 10:29:12.191 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 10:29:51.372 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 10:30:12.537 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 10:30:33.858 [info] [DiagnosticStreamManager] Notifying 1 clients about diagnostics change for 1 files
+2026-11-26 10:51:18.373 [info] New WS connection from: /
+2026-11-26 10:51:18.374 [info] Disconnecting previous WebSocket client
+2026-11-26 10:51:18.381 [info] [DiagnosticStreamManager] Unregistered client client_0. Total clients: 0
+2026-11-26 10:51:18.386 [info] [DiagnosticStreamManager] Stopped streaming diagnostics
+2026-11-26 10:51:18.389 [info] Unregistered previous diagnostic client: client_0
+2026-11-26 10:51:18.393 [info] MCP server connected to transport
+2026-11-26 10:51:18.397 [info] [DiagnosticStreamManager] Started streaming diagnostics
+2026-11-26 10:51:18.401 [info] Registered diagnostic client: client_1
+2026-11-26 10:51:18.412 [info] WS client disconnected
+2026-11-26 10:51:18.414 [info] [DiagnosticStreamManager] Unregistered client client_1. Total clients: 0
+2026-11-26 10:51:18.418 [info] [DiagnosticStreamManager] Stopped streaming diagnostics
+2026-11-26 10:51:18.423 [info] Unregistered diagnostic client: client_1
+2026-11-26 10:51:18.426 [info] WS client disconnected

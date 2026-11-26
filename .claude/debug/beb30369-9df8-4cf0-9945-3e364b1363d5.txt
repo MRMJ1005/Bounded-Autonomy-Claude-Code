@@ -1,0 +1,1 @@
+2026-11-26T07:45:52.749Z [DEBUG] [Query.readMessages] First result received for single-turn query, closing stdin
