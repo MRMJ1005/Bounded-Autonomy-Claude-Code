@@ -26,3 +26,6 @@ Error: Trying to add a disposable to a DisposableStore that has already been dis
     at h1.D (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/server-main.js:67:8049)
     at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
 File not found: /usr/local/lib/code-server-4.103.2/lib/vscode/node_modules/vscode-regexp-languagedetection/dist/index.js
+File not found: /usr/local/lib/code-server-4.103.2/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /usr/local/lib/code-server-4.103.2/lib/vscode/node_modules/vsda/rust/web/vsda.js
+File not found: /usr/local/lib/code-server-4.103.2/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm

@@ -1,5 +1,5 @@
 {
-  "numStartups": 5,
+  "numStartups": 6,
   "customApiKeyResponses": {
     "approved": [
       "a8f7acd2361.85701705"
@@ -189,7 +189,14 @@
         "README.md",
         "package-lock.json"
       ],
-      "exampleFilesGeneratedAt": 1795677552566
+      "exampleFilesGeneratedAt": 1795677552566,
+      "reactVulnerabilityCache": {
+        "detected": false,
+        "package": null,
+        "packageName": null,
+        "version": null,
+        "packageManager": null
+      }
     }
   },
   "officialMarketplaceAutoInstallAttempted": true,
