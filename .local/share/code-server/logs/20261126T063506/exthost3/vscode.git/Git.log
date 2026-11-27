@@ -1602,3 +1602,197 @@ Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
 2026-11-26 10:59:50.285 [warning] [Git][getBranch] No such branch: master
 2026-11-26 10:59:50.368 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [45ms]
 2026-11-26 10:59:59.325 [info] > git status -z -uall [9018ms]
+2026-11-26 11:00:00.607 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:00:00.608 [info] > git config --get commit.template [21ms]
+2026-11-26 11:00:00.617 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [11ms]
+2026-11-26 11:00:00.621 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:00:00.706 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [44ms]
+2026-11-26 11:00:02.143 [info] > git ls-files --stage -- .gitignore [75ms]
+2026-11-26 11:00:02.246 [info] > git cat-file -s 7bacecfe7b3fea25def5bd1b7b882f4726593167 [74ms]
+2026-11-26 11:00:02.619 [info] > git show --textconv :.gitignore [71ms]
+2026-11-26 11:00:06.064 [info] > git status -z -uall [5418ms]
+2026-11-26 11:00:07.473 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:00:07.482 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [1279ms]
+2026-11-26 11:00:07.482 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:00:07.491 [info] > git config --get commit.template [1315ms]
+2026-11-26 11:00:07.657 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [81ms]
+2026-11-26 11:00:12.836 [info] > git status -z -uall [5299ms]
+2026-11-26 11:00:17.955 [info] > git config --get commit.template [18ms]
+2026-11-26 11:00:17.955 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:00:17.971 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [18ms]
+2026-11-26 11:00:17.972 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:00:18.069 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [56ms]
+2026-11-26 11:00:27.806 [info] > git status -z -uall [9808ms]
+2026-11-26 11:00:44.529 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:00:44.530 [info] > git config --get commit.template [35ms]
+2026-11-26 11:00:44.552 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [25ms]
+2026-11-26 11:00:44.553 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:00:44.699 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [86ms]
+2026-11-26 11:00:54.984 [info] > git status -z -uall [10396ms]
+2026-11-26 11:01:00.127 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:01:00.220 [info] > git config --get commit.template [134ms]
+2026-11-26 11:01:00.243 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [119ms]
+2026-11-26 11:01:00.243 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:01:00.381 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [72ms]
+2026-11-26 11:01:11.720 [info] > git status -z -uall [11436ms]
+2026-11-26 11:01:16.839 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:01:16.840 [info] > git config --get commit.template [22ms]
+2026-11-26 11:01:16.853 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [15ms]
+2026-11-26 11:01:16.858 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:01:16.994 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [95ms]
+2026-11-26 11:01:26.615 [info] > git status -z -uall [9734ms]
+2026-11-26 11:01:31.782 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:01:31.785 [info] > git config --get commit.template [26ms]
+2026-11-26 11:01:31.806 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [25ms]
+2026-11-26 11:01:31.806 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:01:31.932 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [63ms]
+2026-11-26 11:01:41.140 [info] > git status -z -uall [9299ms]
+2026-11-26 11:01:46.331 [info] > git config --get commit.template [20ms]
+2026-11-26 11:01:46.338 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:01:46.366 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [37ms]
+2026-11-26 11:01:46.366 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:01:46.492 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [84ms]
+2026-11-26 11:01:56.302 [info] > git status -z -uall [9911ms]
+2026-11-26 11:02:01.649 [info] > git config --get commit.template [33ms]
+2026-11-26 11:02:01.661 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:02:01.677 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [32ms]
+2026-11-26 11:02:01.678 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:02:01.779 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [61ms]
+2026-11-26 11:02:11.173 [info] > git status -z -uall [9473ms]
+2026-11-26 11:02:16.297 [info] > git config --get commit.template [20ms]
+2026-11-26 11:02:16.308 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:02:16.318 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [24ms]
+2026-11-26 11:02:16.318 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:02:16.416 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [58ms]
+2026-11-26 11:02:25.991 [info] > git status -z -uall [9649ms]
+2026-11-26 11:02:31.112 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:02:31.113 [info] > git config --get commit.template [23ms]
+2026-11-26 11:02:31.140 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [29ms]
+2026-11-26 11:02:31.141 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:02:31.276 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [82ms]
+2026-11-26 11:02:40.734 [info] > git status -z -uall [9563ms]
+2026-11-26 11:02:45.847 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:02:45.849 [info] > git config --get commit.template [24ms]
+2026-11-26 11:02:45.865 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [18ms]
+2026-11-26 11:02:45.865 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:02:45.972 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [69ms]
+2026-11-26 11:02:54.690 [info] > git status -z -uall [8803ms]
+2026-11-26 11:02:57.108 [info] > git check-ignore -v -z --stdin [14ms]
+2026-11-26 11:02:58.722 [info] > git check-ignore -v -z --stdin [13ms]
+2026-11-26 11:02:59.816 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:02:59.818 [info] > git config --get commit.template [31ms]
+2026-11-26 11:02:59.838 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [23ms]
+2026-11-26 11:02:59.838 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:02:59.939 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [60ms]
+2026-11-26 11:03:02.526 [info] > git check-ignore -v -z --stdin [139ms]
+2026-11-26 11:03:04.928 [info] > git check-ignore -v -z --stdin [222ms]
+2026-11-26 11:03:05.427 [info] > git check-ignore -v -z --stdin [42ms]
+2026-11-26 11:03:10.190 [info] > git status -z -uall [10330ms]
+2026-11-26 11:03:14.154 [info] > git check-ignore -v -z --stdin [33ms]
+2026-11-26 11:03:15.322 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:03:15.323 [info] > git config --get commit.template [23ms]
+2026-11-26 11:03:15.333 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [13ms]
+2026-11-26 11:03:15.338 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:03:15.423 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [39ms]
+2026-11-26 11:03:24.539 [info] > git status -z -uall [9173ms]
+2026-11-26 11:03:29.655 [info] > git config --get commit.template [23ms]
+2026-11-26 11:03:29.674 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:03:29.681 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [28ms]
+2026-11-26 11:03:29.682 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:03:29.782 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [54ms]
+2026-11-26 11:03:38.443 [info] > git status -z -uall [8737ms]
+2026-11-26 11:03:43.550 [info] > git config --get commit.template [18ms]
+2026-11-26 11:03:43.552 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:03:43.575 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [27ms]
+2026-11-26 11:03:43.575 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:03:43.674 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [53ms]
+2026-11-26 11:03:48.330 [info] > git check-ignore -v -z --stdin [151ms]
+2026-11-26 11:03:52.991 [info] > git status -z -uall [9387ms]
+2026-11-26 11:03:55.822 [info] > git check-ignore -v -z --stdin [12ms]
+2026-11-26 11:03:58.181 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:03:58.182 [info] > git config --get commit.template [29ms]
+2026-11-26 11:03:58.215 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [36ms]
+2026-11-26 11:03:58.215 [warning] [Git][getBranch] No such branch: master
+2026-11-26 11:03:58.305 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [48ms]
+2026-11-26 11:04:17.989 [info] > git ls-files --stage -- project/starter/reports/octocat_Hello-World_1.html [35ms]
+2026-11-26 11:04:18.072 [info] > git show --textconv :project/starter/reports/octocat_Hello-World_1.html [148ms]
+2026-11-26 11:04:18.093 [info] > git cat-file -s 7e46308a02bc545c7c83fbabdf35c756dc931bba [76ms]
+2026-11-26 11:04:23.586 [info] > git status -z -uall [25346ms]
+2026-11-26 11:04:28.650 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:04:28.678 [info] > git config --get commit.template [36ms]
+2026-11-26 11:04:28.701 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [26ms]
+2026-11-26 11:04:28.908 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [138ms]
+2026-11-26 11:04:36.030 [info] > git status -z -uall [7296ms]
+2026-11-26 11:04:41.076 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:04:41.077 [info] > git config --get commit.template [22ms]
+2026-11-26 11:04:41.126 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [51ms]
+2026-11-26 11:04:41.244 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [83ms]
+2026-11-26 11:04:47.696 [info] > git status -z -uall [6554ms]
+2026-11-26 11:04:59.060 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:04:59.087 [info] > git config --get commit.template [31ms]
+2026-11-26 11:04:59.115 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [30ms]
+2026-11-26 11:04:59.281 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [118ms]
+2026-11-26 11:05:06.406 [info] > git status -z -uall [7265ms]
+2026-11-26 11:05:17.358 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:05:17.360 [info] > git config --get commit.template [28ms]
+2026-11-26 11:05:17.398 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [40ms]
+2026-11-26 11:05:17.559 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [110ms]
+2026-11-26 11:05:24.950 [info] > git status -z -uall [7525ms]
+2026-11-26 11:05:27.849 [info] > git config --get commit.template [19ms]
+2026-11-26 11:05:27.849 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:05:27.874 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [27ms]
+2026-11-26 11:05:28.003 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [93ms]
+2026-11-26 11:05:34.278 [info] > git status -z -uall [6387ms]
+2026-11-26 11:05:39.322 [info] > git config --get commit.template [21ms]
+2026-11-26 11:05:39.338 [info] [Git][getRemotes] No remotes found in the git config file
+2026-11-26 11:05:39.371 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [51ms]
+2026-11-26 11:05:39.508 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [82ms]
+2026-11-26 11:05:45.507 [info] > git ls-files --stage -- project/starter/reports/octocat_Hello-World_1.html [38ms]
+2026-11-26 11:05:45.591 [info] > git cat-file -s 7e46308a02bc545c7c83fbabdf35c756dc931bba [65ms]
+2026-11-26 11:05:45.886 [info] > git show --textconv :project/starter/reports/octocat_Hello-World_1.html [34ms]
+2026-11-26 11:05:46.566 [info] > git status -z -uall [7168ms]
+2026-11-26 11:05:52.644 [info] > git config --get commit.template [26ms]
+2026-11-26 11:05:52.666 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/master refs/remotes/master [25ms]
+2026-11-26 11:05:52.782 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [82ms]
+2026-11-26 11:05:59.828 [info] > git status -z -uall [7147ms]
+2026-11-26 11:05:59.887 [info] > git config --get commit.template [26ms]
+2026-11-26 11:05:59.918 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [34ms]
+2026-11-26 11:06:00.034 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [68ms]
+2026-11-26 11:06:00.699 [info] > git ls-files --stage -- project/starter/reports/octocat_Hello-World_1.html [95ms]
+2026-11-26 11:06:00.870 [info] > git cat-file -s 7e46308a02bc545c7c83fbabdf35c756dc931bba [138ms]
+2026-11-26 11:06:01.350 [info] > git show --textconv :project/starter/reports/octocat_Hello-World_1.html [136ms]
+2026-11-26 11:06:07.169 [info] > git status -z -uall [7225ms]
+2026-11-26 11:06:07.236 [info] > git config --get commit.template [23ms]
+2026-11-26 11:06:07.236 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [46ms]
+2026-11-26 11:06:07.273 [info] > git config --get --local branch.main.vscode-merge-base [12ms]
+2026-11-26 11:06:07.273 [warning] [Git][config] git config failed: Failed to execute git
+2026-11-26 11:06:07.301 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [69ms]
+2026-11-26 11:06:07.352 [info] > git reflog main --grep-reflog=branch: Created from *. [53ms]
+2026-11-26 11:06:07.410 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [63ms]
+2026-11-26 11:06:07.435 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [52ms]
+2026-11-26 11:06:07.435 [info] fatal: ref refs/remotes/origin/HEAD is not a symbolic ref
+2026-11-26 11:06:07.443 [warning] [Repository][getDefaultBranch] Failed to get default branch details: Failed to execute git.
+2026-11-26 11:06:14.166 [info] > git status -z -uall [6843ms]
+2026-11-26 11:06:19.215 [info] > git config --get commit.template [30ms]
+2026-11-26 11:06:19.256 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [45ms]
+2026-11-26 11:06:19.380 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [90ms]
+2026-11-26 11:06:28.493 [info] > git status -z -uall [9220ms]
+2026-11-26 11:06:33.543 [info] > git config --get commit.template [26ms]
+2026-11-26 11:06:33.595 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [54ms]
+2026-11-26 11:06:33.753 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [122ms]
+2026-11-26 11:06:42.940 [info] > git status -z -uall [9326ms]
+2026-11-26 11:06:46.324 [info] > git check-ignore -v -z --stdin [49ms]
+2026-11-26 11:06:47.996 [info] > git config --get commit.template [32ms]
+2026-11-26 11:06:48.038 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [44ms]
+2026-11-26 11:06:48.238 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [153ms]
+2026-11-26 11:06:57.390 [info] > git status -z -uall [9330ms]
+2026-11-26 11:07:12.858 [info] > git config --get commit.template [29ms]
+2026-11-26 11:07:12.903 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [49ms]
+2026-11-26 11:07:13.066 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [122ms]
+2026-11-26 11:07:22.428 [info] > git status -z -uall [9507ms]
+2026-11-26 11:08:41.588 [info] > git config --get commit.template [22ms]
+2026-11-26 11:08:41.632 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [46ms]
+2026-11-26 11:08:41.711 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [38ms]
+2026-11-26 11:09:09.404 [info] > git status -z -uall [27753ms]
+2026-11-26 11:09:09.477 [info] > git merge-base refs/heads/main refs/remotes/origin/main [50ms]
+2026-11-26 11:09:09.529 [info] > git diff --name-status -z --diff-filter=ADMR 4f63618a8a557f2178fd286a5ec62ee643c0b30a...refs/remotes/origin/main [37ms]

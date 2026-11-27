@@ -18,3 +18,11 @@ File not found: /usr/local/lib/code-server-4.103.2/lib/vscode/node_modules/vsda/
 File not found: /usr/local/lib/code-server-4.103.2/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
 File not found: /usr/local/lib/code-server-4.103.2/lib/vscode/node_modules/vscode-textmate/release/main.js.map
 File not found: /usr/local/lib/code-server-4.103.2/lib/vscode/node_modules/vscode-textmate/release/main.js.map
+File not found: /usr/local/lib/code-server-4.103.2/lib/vscode/node_modules/vsda/rust/web/vsda_bg.wasm
+File not found: /usr/local/lib/code-server-4.103.2/lib/vscode/node_modules/vsda/rust/web/vsda.js
+Error: Trying to add a disposable to a DisposableStore that has already been disposed of. The added object will be leaked!
+    at aR.add (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/server-main.js:25:737)
+    at h1.B (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/server-main.js:25:1305)
+    at h1.D (file:///usr/local/lib/code-server-4.103.2/lib/vscode/out/server-main.js:67:8049)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+File not found: /usr/local/lib/code-server-4.103.2/lib/vscode/node_modules/vscode-regexp-languagedetection/dist/index.js
